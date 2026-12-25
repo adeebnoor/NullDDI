@@ -1,0 +1,44 @@
+### Which documented null results concern the drugs this patient takes?
+#
+# Matches a patient's medication administrations against the NullDDI nanopublications
+# on the active-moiety portions, and returns the null results with the direction in
+# which each was studied. Nothing in the query mentions "non-interaction": a null
+# result is a judgement produced by an assessment of a study outcome.
+#
+# The patterns run over the union of the graphs, because an annotation nanopublication
+# may add the direction of a study stated in an earlier one (NDDI-00841). ?nanopub
+# names the graph that states the judgement.
+
+PREFIX sulo:   <https://w3id.org/sulo/>
+PREFIX pro:    <https://w3id.org/ontostart/pro/>
+PREFIX ddi:    <https://w3id.org/ontostart/ddi/>
+PREFIX obo:    <http://purl.obolibrary.org/obo/>
+
+SELECT DISTINCT ?patient ?precipitant ?objectDrug ?nanopub
+WHERE {
+  # --- what the patient takes ---------------------------------------------
+  ?useA a ddi:DrugAdministration ;
+        sulo:hasParticipant [ a obo:OMRSE_00000011 ; sulo:isFeatureOf ?patient ] ,
+                            [ a pro:ConsumedRole ; sulo:isFeatureOf ?prepA ] .
+  ?useB a ddi:DrugAdministration ;
+        sulo:hasParticipant [ a obo:OMRSE_00000011 ; sulo:isFeatureOf ?patient ] ,
+                            [ a pro:ConsumedRole ; sulo:isFeatureOf ?prepB ] .
+  FILTER( ?useA != ?useB )
+  ?prepA sulo:hasPart ?ingA . ?ingA a ?precipitant ; sulo:hasFeature [ a ddi:ActiveIngredientRole ] .
+  ?prepB sulo:hasPart ?ingB . ?ingB a ?objectDrug  ; sulo:hasFeature [ a ddi:ActiveIngredientRole ] .
+  FILTER( ?precipitant != ?objectDrug )
+  FILTER( STRSTARTS( STR(?precipitant), "http://purl.bioontology.org/ontology/RXNORM/" ) )
+  FILTER( STRSTARTS( STR(?objectDrug),  "http://purl.bioontology.org/ontology/RXNORM/" ) )
+
+  # --- a documented null result for that ordered pair ----------------------
+  ?study a ddi:DDIStudy ;
+         sulo:hasParticipant [ a ddi:PrecipitantRole ; sulo:isFeatureOf ?studyPrecipPrep ] ,
+                             [ a ddi:ObjectDrugRole  ; sulo:isFeatureOf ?studyObjectPrep ] .
+  ?studyPrecipPrep sulo:hasPart [ a ?precipitant ] .
+  ?studyObjectPrep sulo:hasPart [ a ?objectDrug ] .
+
+  GRAPH ?nanopub { ?judgement a ddi:NoClinicallyMeaningfulChange ; sulo:refersTo ?judged }
+  # the judgement is about the study itself (a sentence with no measured parameter)
+  # or about a quantity the study's measurement produced
+  ?study (sulo:hasPart/sulo:hasParticipant/sulo:isFeatureOf)? ?judged .
+}

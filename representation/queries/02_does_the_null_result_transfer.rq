@@ -1,0 +1,82 @@
+### Does the documented null result cover what this patient actually does?
+#
+# For every null result that concerns the patient's pair, compare the regimen AS STUDIED
+# with the regimen AS TAKEN, and report each difference. The query asks only about facts
+# the label states; it uses none of the condition flags of NullDDI v1.0, and no
+# interpretation ("outside normal use") is needed for the differences to show up.
+#
+# On the example graphs:
+#   P1  rifampin -> sotorasib    dose count: one dose studied, the patient takes a course
+#   P2  cimetidine -> tiotropium route: studied intravenously, the patient inhales it
+#   P3  rifampin -> alectinib    measured analyte: alectinib plus M4, not alectinib alone
+#
+# ?nanopub names the graph that states the judgement; the regimen facts may come from an
+# annotation nanopublication of the same study. The ontology must be loaded with the data:
+# route subclasses are matched through rdfs:subClassOf*.
+
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX sulo:   <https://w3id.org/sulo/>
+PREFIX pro:    <https://w3id.org/ontostart/pro/>
+PREFIX ddi:    <https://w3id.org/ontostart/ddi/>
+PREFIX obo:    <http://purl.obolibrary.org/obo/>
+
+SELECT DISTINCT ?patient ?precipitant ?objectDrug ?nanopub ?doseCountDifference ?routeDifference ?analyteDifference
+WHERE {
+  # --- what the patient takes ---------------------------------------------
+  ?useA a ddi:DrugAdministration ;
+        sulo:hasParticipant [ a obo:OMRSE_00000011 ; sulo:isFeatureOf ?patient ] ,
+                            [ a pro:ConsumedRole ; sulo:isFeatureOf ?prepA ] .
+  ?useB a ddi:DrugAdministration ;
+        sulo:hasParticipant [ a obo:OMRSE_00000011 ; sulo:isFeatureOf ?patient ] ,
+                            [ a pro:ConsumedRole ; sulo:isFeatureOf ?prepB ] .
+  FILTER( ?useA != ?useB )
+  ?prepA sulo:hasPart ?ingA . ?ingA a ?precipitant ; sulo:hasFeature [ a ddi:ActiveIngredientRole ] .
+  ?prepB sulo:hasPart ?ingB . ?ingB a ?objectDrug  ; sulo:hasFeature [ a ddi:ActiveIngredientRole ] .
+  FILTER( ?precipitant != ?objectDrug )
+  FILTER( STRSTARTS( STR(?precipitant), "http://purl.bioontology.org/ontology/RXNORM/" ) )
+  FILTER( STRSTARTS( STR(?objectDrug),  "http://purl.bioontology.org/ontology/RXNORM/" ) )
+
+  # --- the null result and the regimen as studied --------------------------
+  ?study a ddi:DDIStudy ;
+         sulo:hasParticipant [ a ddi:PrecipitantRole ; sulo:isFeatureOf ?studyPrecipPrep ] ,
+                             [ a ddi:ObjectDrugRole  ; sulo:isFeatureOf ?studyObjectPrep ] .
+  ?studyPrecipPrep sulo:hasPart [ a ?precipitant ] .
+  ?studyObjectPrep sulo:hasPart [ a ?objectDrug ] .
+  GRAPH ?nanopub { ?judgement a ddi:NoClinicallyMeaningfulChange ; sulo:refersTo ?judged }
+  ?study (sulo:hasPart/sulo:hasParticipant/sulo:isFeatureOf)? ?judged .
+
+  ?study sulo:hasPart ?studyPrecipAdmin , ?studyObjectAdmin .
+  ?studyPrecipAdmin a ddi:DrugAdministration ;
+    sulo:hasParticipant [ a pro:ConsumedRole ; sulo:isFeatureOf ?studyPrecipPrep ] .
+  ?studyObjectAdmin a ddi:DrugAdministration ;
+    sulo:hasParticipant [ a pro:ConsumedRole ; sulo:isFeatureOf ?studyObjectPrep ] .
+
+  OPTIONAL { ?studyPrecipAdmin sulo:hasFeature [ a ddi:NumberOfDoses ; sulo:hasValue ?studyPrecipDoses ] }
+  OPTIONAL { ?studyObjectAdmin sulo:hasFeature ?studyRouteInstance .
+             ?studyRouteInstance a ?studyObjectRoute . ?studyObjectRoute rdfs:subClassOf* ddi:RouteOfAdministration }
+  OPTIONAL { ?study sulo:hasPart ?measurement .
+             ?measurement a ddi:ExposureMeasurement ;
+                          sulo:hasParticipant [ a ddi:AnalyteRole ; sulo:isFeatureOf ?analyte ] .
+             ?analyte sulo:hasPart ?part1 , ?part2 . FILTER( ?part1 != ?part2 )
+             BIND( true AS ?combinedAnalyte ) }
+
+  # --- the regimen as taken -------------------------------------------------
+  OPTIONAL { ?useA sulo:hasFeature [ a ddi:NumberOfDoses ; sulo:hasValue ?patientPrecipDoses ] }
+  OPTIONAL { ?useB sulo:hasFeature ?patientRouteInstance .
+             ?patientRouteInstance a ?patientObjectRoute . ?patientObjectRoute rdfs:subClassOf* ddi:RouteOfAdministration }
+
+  # --- the differences ------------------------------------------------------
+  # One row per patient, pair and nanopublication; an empty column means no difference
+  # of that kind. (Written with BIND rather than UNION so that the comparison is a
+  # property of the match, not three separate matches.)
+  BIND( IF( BOUND(?studyPrecipDoses) && BOUND(?patientPrecipDoses) && ?studyPrecipDoses < ?patientPrecipDoses,
+            CONCAT( "studied with ", STR(?studyPrecipDoses), " dose(s) of the precipitant; the patient takes ",
+                    STR(?patientPrecipDoses) ), "" ) AS ?doseCountDifference )
+  BIND( IF( BOUND(?studyObjectRoute) && BOUND(?patientObjectRoute) && ?studyObjectRoute != ?patientObjectRoute,
+            CONCAT( "object drug studied by ", STRAFTER( STR(?studyObjectRoute), "https://w3id.org/ontostart/ddi/" ),
+                    "; the patient takes it by ", STRAFTER( STR(?patientObjectRoute), "https://w3id.org/ontostart/ddi/" ) ), "" ) AS ?routeDifference )
+  BIND( IF( BOUND(?combinedAnalyte),
+            "a combined portion (parent plus metabolite) was measured, not the parent alone", "" ) AS ?analyteDifference )
+
+  FILTER( ?doseCountDifference != "" || ?routeDifference != "" || ?analyteDifference != "" )
+}

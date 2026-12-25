@@ -1,0 +1,9 @@
+{
+ "script_version": "1.0",
+ "model": "claude-sonnet-5-5",
+ "units": 3652,
+ "statements": 1032,
+ "prompt_sha256": "ea69f308f8ac96578ac04bccd9713d58430fc776bf28dd6b4d192129d660ea90",
+ "statements_sha256": "6e1df4cd24b568a32594aefe3f86c4403f394850e64a379ad187f6cff154ddba",
+ "units_sha256": "3c10e7291ea1c41c02235e3d34334398aa2110927185b810d4648135ac44b97f"
+}

@@ -1,0 +1,18 @@
+{
+  "training": {
+    "membership_changed_in_seeds": 0,
+    "order_or_membership_changed_in_seeds": 5
+  },
+  "test": {
+    "membership_changed_in_seeds": 0,
+    "order_or_membership_changed_in_seeds": 5
+  },
+  "drug_matched": {
+    "membership_changed_in_seeds": 5,
+    "order_or_membership_changed_in_seeds": 5
+  },
+  "degree": {
+    "membership_changed_in_seeds": 0,
+    "order_or_membership_changed_in_seeds": 5
+  }
+}

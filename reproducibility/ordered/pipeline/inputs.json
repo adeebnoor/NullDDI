@@ -1,0 +1,34 @@
+{
+  "data/interim/v1_2/candidates.jsonl": {
+    "bytes": 126247688,
+    "sha256": "6f5038030b8b624099d931ad396ac559982d166d756fc70b7315136da23e2a35"
+  },
+  "data/interim/v1_2/condition/nullddi_nulls_condition_llm.jsonl": {
+    "bytes": 12533521,
+    "sha256": "1c1a25dd75f089606818fa096063925687aa9e5fbedd61f5e14688b3cd4ea3db"
+  },
+  "data/interim/v1_2/tables_v1_1/table_records.jsonl": {
+    "bytes": 44723815,
+    "sha256": "b4afcd8ec0ce68efaf5e477e0381ae6534dded2dddd54c3b02be87428b9286bf"
+  },
+  "data/raw/fda_ddi_tables/fda_ddi_clinical_examples_table_245rows_20261118.json": {
+    "bytes": 30208,
+    "sha256": "a346be88855ca5d10c0fc0c2daff1e003986eeb652e600ee4227b2375b97431d"
+  },
+  "data/raw/fda_ddi_tables/fda_ddi_table_development_20261118.json": {
+    "bytes": 657429,
+    "sha256": "8f835058eb640069c3d9ecbe552ce8aa5bf14648a93fe5347914bc7eca27d284"
+  },
+  "data/raw/rxnorm/dailymed_rxnorm_mappings_20261117.zip": {
+    "bytes": 7140933,
+    "sha256": "6ec550dc5e381d6de7c0324b838c30c27ff9ff424ea0a40c0825697af2fb9b32"
+  },
+  "data/raw/rxnorm/rxnorm_ingredients_IN_PIN_MIN_20261117.json": {
+    "bytes": 1499654,
+    "sha256": "edc4a99cc2e5edf65910880887845167c6b974c697530f2501db13958da3f20d"
+  },
+  "data/raw/wikidata/wikidata_rxnorm_smiles_atc_20261120.json": {
+    "bytes": 942366,
+    "sha256": "a021b87e998c96429360404d8f00017c49a911beadf2e02d6c94ee04a0b55037"
+  }
+}

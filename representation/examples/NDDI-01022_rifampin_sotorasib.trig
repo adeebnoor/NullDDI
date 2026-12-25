@@ -1,0 +1,117 @@
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix np:     <http://www.nanopub.org/nschema#> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix pav:    <http://purl.org/pav/> .
+@prefix orcid:  <https://orcid.org/> .
+@prefix sulo:   <https://w3id.org/sulo/> .
+@prefix pro:    <https://w3id.org/ontostart/pro/> .
+@prefix ddi:    <https://w3id.org/ontostart/ddi/> .
+@prefix rxnorm: <http://purl.bioontology.org/ontology/RXNORM/> .
+@prefix nullddi: <https://w3id.org/nullddi/> .
+
+# Nanopublication 1: the study report behind NDDI-01022 (as stated in the label sentence)
+@prefix this: <https://w3id.org/nullddi/np/NDDI-01022> .
+@prefix sub:  <https://w3id.org/nullddi/np/NDDI-01022#> .
+
+sub:Head {
+  this: a np:Nanopublication ;
+    np:hasAssertion sub:assertion ;
+    np:hasProvenance sub:provenance ;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  # the study and its parts
+  sub:study a ddi:DDIStudy ;
+    sulo:hasPart sub:rifampinAdministration , sub:sotorasibAdministration , sub:measurement ;
+    sulo:hasParticipant sub:precipitantRole , sub:objectDrugRole .            # PRO
+
+  sub:precipitantRole a ddi:PrecipitantRole ; sulo:isFeatureOf sub:rifampinPreparation .
+  sub:objectDrugRole  a ddi:ObjectDrugRole  ; sulo:isFeatureOf sub:sotorasibPreparation .
+
+  # what was given: preparations (product not stated) with their active ingredients
+  sub:rifampinPreparation a ddi:PharmaceuticalPreparation ; sulo:hasPart sub:rifampinIngredient .
+  sub:rifampinIngredient  a rxnorm:9384 ; sulo:hasFeature sub:rifampinActiveIngredientRole .
+  sub:rifampinActiveIngredientRole a ddi:ActiveIngredientRole .
+  sub:sotorasibPreparation a ddi:PharmaceuticalPreparation ; sulo:hasPart sub:sotorasibIngredient .
+  sub:sotorasibIngredient  a rxnorm:2550714 ; sulo:hasFeature sub:sotorasibActiveIngredientRole .
+  sub:sotorasibActiveIngredientRole a ddi:ActiveIngredientRole .
+
+  # the regimen as stated: "a single dose of rifampin"
+  sub:rifampinAdministration a ddi:DrugAdministration ;
+    sulo:hasParticipant sub:rifampinConsumedRole ;
+    sulo:hasFeature sub:rifampinNumberOfDoses .
+  sub:rifampinConsumedRole a pro:ConsumedRole ; sulo:isFeatureOf sub:rifampinPreparation .
+  sub:rifampinNumberOfDoses a ddi:NumberOfDoses ; sulo:hasValue 1 .                          # SOLID
+
+  sub:sotorasibAdministration a ddi:DrugAdministration ;
+    sulo:hasParticipant sub:sotorasibConsumedRole .
+  sub:sotorasibConsumedRole a pro:ConsumedRole ; sulo:isFeatureOf sub:sotorasibPreparation .
+
+  # what was measured: exposure of sotorasib (parent); no ratio value stated
+  sub:measurement a ddi:ExposureMeasurement ;
+    sulo:hasParticipant sub:analyteRole , sub:ratioOutputRole .
+  sub:analyteRole a ddi:AnalyteRole ; sulo:isFeatureOf sub:analyte .
+  sub:analyte a ddi:MoietyPortion , rxnorm:2550714 ; sulo:hasFeature sub:exposure .
+  sub:exposure a ddi:SystemicExposure .
+  sub:ratioOutputRole a pro:OutputRole ; sulo:isFeatureOf sub:exposureRatio .
+  sub:exposureRatio a ddi:ExposureRatio ; sulo:refersTo sub:exposure .
+
+  # the regulator's judgement, as output of an assessment
+  sub:assessment a ddi:ClinicalRelevanceAssessment ;
+    sulo:hasParticipant sub:fdaAgentRole , sub:judgementOutputRole .
+  sub:fdaAgentRole a pro:AgentRole ; sulo:isFeatureOf nullddi:FDA .
+  nullddi:FDA a ddi:RegulatoryAgency .
+  sub:judgementOutputRole a pro:OutputRole ; sulo:isFeatureOf sub:judgement .
+  sub:judgement a ddi:NoClinicallyMeaningfulChange ; sulo:refersTo sub:exposureRatio .
+}
+
+sub:provenance {
+  sub:assertion prov:wasDerivedFrom sub:sentence ;
+    prov:wasGeneratedBy nullddi:extraction-v1.0 .
+  sub:sentence a ddi:LabelText ;
+    sulo:hasValue "No clinically meaningful effect on the exposure of sotorasib was observed following coadministration of LUMAKRAS with itraconazole (a combined strong CYP3A4 and P-gp inhibitor) and a single dose of rifampin (an OATP1B1/1B3 inhibitor), or metformin (a MATE1/MATE2-K substrate)." ;
+    sulo:isPartOf sub:labelSection .
+  sub:labelSection a ddi:LabelText ; dct:title "12.3 Pharmacokinetics" ; sulo:isPartOf sub:label .
+  sub:label a ddi:LabelText ;
+    dct:identifier "c80a362c-7ac3-4894-a076-0691e68ef8c1" ; pav:version "20" ;
+    dct:date "2026-11-03"^^xsd:date ;
+    dct:source <https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c80a362c-7ac3-4894-a076-0691e68ef8c1> .
+}
+
+sub:pubinfo {
+  this: dct:created "2026-11-27"^^xsd:date ;
+    dct:creator orcid:0000-0002-8251-1853 , orcid:0000-0003-4727-9435 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    prov:wasDerivedFrom nullddi:NDDI-01022 .
+}
+
+# Nanopublication 2: a separate interpretation of the regimen, with its own provenance
+@prefix this2: <https://w3id.org/nullddi/np/NDDI-01022-normal-use> .
+@prefix sub2:  <https://w3id.org/nullddi/np/NDDI-01022-normal-use#> .
+
+sub2:Head {
+  this2: a np:Nanopublication ;
+    np:hasAssertion sub2:assertion ;
+    np:hasProvenance sub2:provenance ;
+    np:hasPublicationInfo sub2:pubinfo .
+}
+
+sub2:assertion {
+  sub2:regimenAssessment a ddi:DepartsFromNormalUse ;
+    sulo:refersTo sub:rifampinAdministration ;
+    sulo:hasValue "A single dose of rifampin tests OATP1B inhibition, not CYP3A induction; rifampin is used as repeated daily doses." .
+}
+
+sub2:provenance {
+  sub2:assertion prov:wasGeneratedBy nullddi:normal-use-rule-v1.2 ;     # step 25a-25c; a pharmacist review would be a further nanopub
+    prov:wasDerivedFrom this: .
+}
+
+sub2:pubinfo {
+  this2: dct:created "2026-11-27"^^xsd:date ;
+    dct:creator orcid:0000-0002-8251-1853 , orcid:0000-0003-4727-9435 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> .
+}

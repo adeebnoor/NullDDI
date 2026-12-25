@@ -1,0 +1,5 @@
+statement_id,perpetrator_rxcui,victim_rxcui,perpetrator,victim,expert_decision,basis
+NDDI-00843,6915,135775,metoclopramide,zolmitriptan,normal_use,"Reviewer A (written judgment): both drugs are taken per acute migraine episode, so a single dose of metoclopramide is how they are used together; co-author review agrees"
+NDDI-00259,2002,623400,carbamazepine,lacosamide,normal_use,"In the random sample: reviewers A and B differed; the third pharmacist judged a usual 400 mg/day carbamazepine study not a material restriction; co-author review agrees"
+NDDI-00304,2198944,6960,lefamulin,midazolam,restriction,"Reviewers A and B both judge it material: the null is for the injection, while oral lefamulin raises midazolam AUC about 2-fold; co-author review agrees"
+NDDI-00091,1291301,17767,avanafil,amlodipine,normal_use,"Reviewer A (written judgment): on-demand drug, dose in range; co-author review agrees (the rule already gives normal use)"

@@ -1,0 +1,1067 @@
+{
+ "script": "31_pharmacist_review_v1_2.py",
+ "sample": 200,
+ "strata": {
+  "strong": 80,
+  "other": 120
+ },
+ "disagreements_adjudicated": 27,
+ "direction_correct": {
+  "reviewer_A": {
+   "strong": {
+    "x": 74,
+    "n": 80,
+    "pct": 92.5,
+    "wilson95": [
+     84.6,
+     96.5
+    ]
+   },
+   "other": {
+    "x": 106,
+    "n": 120,
+    "pct": 88.3,
+    "wilson95": [
+     81.4,
+     92.9
+    ]
+   },
+   "weighted_pct": 88.9,
+   "weighted95": [
+    84.0,
+    93.9
+   ]
+  },
+  "reviewer_B": {
+   "strong": {
+    "x": 76,
+    "n": 80,
+    "pct": 95.0,
+    "wilson95": [
+     87.8,
+     98.0
+    ]
+   },
+   "other": {
+    "x": 103,
+    "n": 120,
+    "pct": 85.8,
+    "wilson95": [
+     78.5,
+     91.0
+    ]
+   },
+   "weighted_pct": 87.2,
+   "weighted95": [
+    81.8,
+    92.5
+   ]
+  },
+  "agreement_uncertain_as_category": {
+   "n": 200,
+   "agree": 188,
+   "raw_pct": 94.0,
+   "kappa": 0.67
+  },
+  "agreement_uncertain_excluded": {
+   "n": 174,
+   "agree": 174,
+   "raw_pct": 100.0,
+   "kappa": null
+  },
+  "final": {
+   "strong": {
+    "x": 76,
+    "n": 80,
+    "pct": 95.0,
+    "wilson95": [
+     87.8,
+     98.0
+    ]
+   },
+   "other": {
+    "x": 105,
+    "n": 120,
+    "pct": 87.5,
+    "wilson95": [
+     80.4,
+     92.3
+    ]
+   },
+   "weighted_pct": 88.6,
+   "weighted95": [
+    83.5,
+    93.7
+   ]
+  },
+  "final_counts": {
+   "strong": {
+    "yes": 76,
+    "uncertain": 4
+   },
+   "other": {
+    "yes": 105,
+    "uncertain": 13,
+    "no": 2
+   }
+  },
+  "final_not_symmetric_phrasing": {
+   "strong": {
+    "x": 76,
+    "n": 79,
+    "pct": 96.2,
+    "wilson95": [
+     89.4,
+     98.7
+    ]
+   },
+   "other": {
+    "x": 104,
+    "n": 108,
+    "pct": 96.3,
+    "wilson95": [
+     90.9,
+     98.6
+    ]
+   },
+   "weighted_pct": 96.3,
+   "weighted95": [
+    93.2,
+    99.4
+   ]
+  },
+  "symmetric_phrasing_in_sample": {
+   "n": 13,
+   "final": {
+    "uncertain": 11,
+    "yes": 1,
+    "no": 1
+   }
+  }
+ },
+ "material_condition": {
+  "reviewer_A": {
+   "strong": {
+    "x": 18,
+    "n": 80,
+    "pct": 22.5,
+    "wilson95": [
+     14.7,
+     32.8
+    ]
+   },
+   "other": {
+    "x": 5,
+    "n": 120,
+    "pct": 4.2,
+    "wilson95": [
+     1.8,
+     9.4
+    ]
+   },
+   "weighted_pct": 6.8,
+   "weighted95": [
+    3.5,
+    10.2
+   ]
+  },
+  "reviewer_B": {
+   "strong": {
+    "x": 14,
+    "n": 80,
+    "pct": 17.5,
+    "wilson95": [
+     10.7,
+     27.3
+    ]
+   },
+   "other": {
+    "x": 3,
+    "n": 120,
+    "pct": 2.5,
+    "wilson95": [
+     0.9,
+     7.1
+    ]
+   },
+   "weighted_pct": 4.7,
+   "weighted95": [
+    2.0,
+    7.4
+   ]
+  },
+  "agreement_uncertain_as_category": {
+   "n": 200,
+   "agree": 181,
+   "raw_pct": 90.5,
+   "kappa": 0.51
+  },
+  "agreement_uncertain_excluded": {
+   "n": 197,
+   "agree": 181,
+   "raw_pct": 91.9,
+   "kappa": 0.56
+  },
+  "final": {
+   "strong": {
+    "x": 16,
+    "n": 80,
+    "pct": 20.0,
+    "wilson95": [
+     12.7,
+     30.0
+    ]
+   },
+   "other": {
+    "x": 5,
+    "n": 120,
+    "pct": 4.2,
+    "wilson95": [
+     1.8,
+     9.4
+    ]
+   },
+   "weighted_pct": 6.5,
+   "weighted95": [
+    3.2,
+    9.8
+   ]
+  },
+  "final_counts": {
+   "strong": {
+    "no": 64,
+    "yes": 16
+   },
+   "other": {
+    "no": 115,
+    "yes": 5
+   }
+  }
+ },
+ "rule_vs_final_strong": {
+  "needs_review|material_no": 15,
+  "needs_review|material_yes": 6,
+  "normal_use|material_no": 25,
+  "normal_use|material_yes": 3,
+  "restriction|material_no": 24,
+  "restriction|material_yes": 7
+ },
+ "rule_upper_vs_final_material": {
+  "n": 80,
+  "agree": 38,
+  "raw_pct": 47.5,
+  "kappa": 0.11
+ },
+ "rule_lower_vs_final_material": {
+  "n": 80,
+  "agree": 47,
+  "raw_pct": 58.8,
+  "kappa": 0.05
+ },
+ "rule_single_dose_restrictions_vs_final": {
+  "no": 18,
+  "yes": 5
+ },
+ "final_values": {
+  "NDDI-00018": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00023": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00029": {
+   "direction_correct": "uncertain",
+   "material_condition": "no"
+  },
+  "NDDI-00031": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00036": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00042": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00046": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00047": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00053": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00054": {
+   "direction_correct": "uncertain",
+   "material_condition": "no"
+  },
+  "NDDI-00070": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00073": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00076": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00082": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00087": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00088": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00089": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00091": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00103": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00111": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00113": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00115": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00116": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00117": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00133": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00143": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00146": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00150": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00151": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00174": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00176": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00187": {
+   "direction_correct": "uncertain",
+   "material_condition": "yes"
+  },
+  "NDDI-00191": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00214": {
+   "direction_correct": "uncertain",
+   "material_condition": "no"
+  },
+  "NDDI-00215": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00217": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00218": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00219": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00226": {
+   "direction_correct": "uncertain",
+   "material_condition": "no"
+  },
+  "NDDI-00232": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00235": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00237": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00245": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00246": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00250": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00251": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00259": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00260": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00261": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00274": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00276": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00284": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00288": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00290": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00299": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00300": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00303": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00304": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00313": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00314": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00324": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00331": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00336": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00337": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00342": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00343": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00355": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00357": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00363": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00365": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00367": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00368": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00369": {
+   "direction_correct": "uncertain",
+   "material_condition": "yes"
+  },
+  "NDDI-00376": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00377": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00381": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00385": {
+   "direction_correct": "uncertain",
+   "material_condition": "no"
+  },
+  "NDDI-00387": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00388": {
+   "direction_correct": "uncertain",
+   "material_condition": "yes"
+  },
+  "NDDI-00389": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00394": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00410": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00413": {
+   "direction_correct": "uncertain",
+   "material_condition": "yes"
+  },
+  "NDDI-00418": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00433": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00443": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00449": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00450": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00455": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00464": {
+   "direction_correct": "no",
+   "material_condition": "no"
+  },
+  "NDDI-00465": {
+   "direction_correct": "uncertain",
+   "material_condition": "no"
+  },
+  "NDDI-00466": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00467": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00470": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00472": {
+   "direction_correct": "uncertain",
+   "material_condition": "yes"
+  },
+  "NDDI-00482": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00488": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00489": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00496": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00500": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00501": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00504": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00525": {
+   "direction_correct": "uncertain",
+   "material_condition": "no"
+  },
+  "NDDI-00526": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00534": {
+   "direction_correct": "uncertain",
+   "material_condition": "no"
+  },
+  "NDDI-00540": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00550": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00551": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00560": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00572": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00573": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00576": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00579": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00582": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00583": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00584": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00585": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00588": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00590": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00591": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00601": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00612": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00614": {
+   "direction_correct": "uncertain",
+   "material_condition": "no"
+  },
+  "NDDI-00615": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00628": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00631": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00634": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00645": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00660": {
+   "direction_correct": "uncertain",
+   "material_condition": "no"
+  },
+  "NDDI-00661": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00664": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00668": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00671": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00676": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00680": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00687": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00689": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00693": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00696": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00702": {
+   "direction_correct": "uncertain",
+   "material_condition": "no"
+  },
+  "NDDI-00704": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00707": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00708": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00715": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00720": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00726": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00734": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00748": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00750": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00753": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00758": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00767": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00771": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00776": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00777": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00778": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00781": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00784": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00788": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00791": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00793": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00795": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00805": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00807": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00808": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00809": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00815": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00825": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00826": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00834": {
+   "direction_correct": "uncertain",
+   "material_condition": "yes"
+  },
+  "NDDI-00837": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00841": {
+   "direction_correct": "no",
+   "material_condition": "no"
+  },
+  "NDDI-00843": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00844": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00852": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00857": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00861": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00869": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00888": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00904": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00905": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00910": {
+   "direction_correct": "yes",
+   "material_condition": "yes"
+  },
+  "NDDI-00912": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00926": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00937": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00940": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00950": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00957": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00965": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00971": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00973": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00974": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00977": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00980": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00985": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-00994": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-01011": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-01015": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-01020": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  },
+  "NDDI-01027": {
+   "direction_correct": "yes",
+   "material_condition": "no"
+  }
+ }
+}

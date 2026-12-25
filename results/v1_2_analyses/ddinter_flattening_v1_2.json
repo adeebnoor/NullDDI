@@ -1,0 +1,119 @@
+{
+ "script": "06c_ddinter_flattening_v1_2.py",
+ "version": "1.2.0",
+ "input_sha256": {
+  "nullddi_pairs.csv": "6167fbaad0e49c9f75112f23e91fe137c2aaa45d27e998055019691567b42b7a",
+  "nullddi_statements.csv": "0e4947250e958b9614bb910aa60158a261247205968737e85b560eb57c493257"
+ },
+ "ddinter_pairs_mapped": 127908,
+ "overall": {
+  "pairs": 955,
+  "both_drugs_in_ddinter": 735,
+  "listed": 251,
+  "listed_share": 0.3415
+ },
+ "by_status": {
+  "N2": {
+   "both_drugs_in_ddinter": 116,
+   "listed": 36
+  },
+  "N1": {
+   "both_drugs_in_ddinter": 572,
+   "listed": 201
+  },
+  "N0": {
+   "both_drugs_in_ddinter": 47,
+   "listed": 14
+  }
+ },
+ "by_class": {
+  "covered_both_directions_pk_and_pd": {
+   "pairs": 7,
+   "both_drugs_in_ddinter": 6,
+   "listed": 3,
+   "listed_share": 0.5,
+   "levels": {
+    "Unknown": 1,
+    "Minor": 1,
+    "Moderate": 1
+   }
+  },
+  "pd_not_covered": {
+   "pairs": 129,
+   "both_drugs_in_ddinter": 110,
+   "listed": 33,
+   "listed_share": 0.3,
+   "levels": {
+    "Unknown": 11,
+    "Minor": 3,
+    "Major": 4,
+    "Moderate": 15
+   }
+  },
+  "reverse_not_documented__no_path": {
+   "pairs": 102,
+   "both_drugs_in_ddinter": 81,
+   "listed": 33,
+   "listed_share": 0.4074,
+   "levels": {
+    "Minor": 6,
+    "Moderate": 6,
+    "Major": 8,
+    "Unknown": 13
+   }
+  },
+  "reverse_not_documented__path_expected": {
+   "pairs": 11,
+   "both_drugs_in_ddinter": 9,
+   "listed": 5,
+   "listed_share": 0.5556,
+   "levels": {
+    "Moderate": 2,
+    "Major": 1,
+    "Minor": 2
+   }
+  },
+  "reverse_not_documented__path_possible": {
+   "pairs": 3,
+   "both_drugs_in_ddinter": 2,
+   "listed": 1,
+   "listed_share": 0.5,
+   "levels": {
+    "Moderate": 1
+   }
+  },
+  "reverse_not_documented__undetermined": {
+   "pairs": 644,
+   "both_drugs_in_ddinter": 480,
+   "listed": 162,
+   "listed_share": 0.3375,
+   "levels": {
+    "Moderate": 65,
+    "Unknown": 66,
+    "Major": 14,
+    "Minor": 17
+   }
+  },
+  "undirected_only": {
+   "pairs": 59,
+   "both_drugs_in_ddinter": 47,
+   "listed": 14,
+   "listed_share": 0.2979,
+   "levels": {
+    "Moderate": 3,
+    "Minor": 1,
+    "Unknown": 10
+   }
+  }
+ },
+ "listed_by_documented_dimension": {
+  "PK": 200,
+  "PD+PK": 27,
+  "PD": 6,
+  "": 14,
+  "not_stated": 3,
+  "PK+not_stated": 1
+ },
+ "listings_conflicting_with_labels": 3,
+ "listings_flattening": 248
+}

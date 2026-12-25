@@ -1,0 +1,7 @@
+{
+ "script_version": "1.1",
+ "model": "openai/gpt-oss-120b",
+ "base": "https://api.runpod.ai/v2/gpt-oss-120b/openai/v1",
+ "prompt_sha256": "7018c06db370145af1e2ca7a472c3344b359efa019112828ec939142d929a207",
+ "contexts_sha256": "90b8cff1491c018d8a2693386717d12f91b59cffd907c2c45dad0cac6c2ce6a6"
+}

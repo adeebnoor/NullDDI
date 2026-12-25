@@ -1,0 +1,11 @@
+{
+  "modes": [
+    "archive",
+    "from_csv"
+  ],
+  "identical_pairs": 955,
+  "identical_builder_rows": 1104,
+  "builder_sha256": "a6fe70b8276c955ddcbb71dfb70a842235025a622224cfd4922b7e756e29e65c",
+  "differences": 0,
+  "table_sha256": "b4afcd8ec0ce68efaf5e477e0381ae6534dded2dddd54c3b02be87428b9286bf"
+}

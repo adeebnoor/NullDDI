@@ -1,0 +1,9 @@
+{
+ "script": "27a_reverse_context_v1_2.py",
+ "version": "1.2.0",
+ "units": 743,
+ "pairs_sha256": "6167fbaad0e49c9f75112f23e91fe137c2aaa45d27e998055019691567b42b7a",
+ "with_both_named": 328,
+ "with_v_as_perp": 645,
+ "with_nothing": 13
+}

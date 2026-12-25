@@ -1,0 +1,62 @@
+{
+  "pk": {
+    "archived": {
+      "metrics_checked": 39,
+      "folds_checked": 75,
+      "relative_reduction": {
+        "pair": 0.216,
+        "cold": -0.1717,
+        "strict": -0.7363
+      },
+      "documented_higher_than_drug_matched": {
+        "logreg": 5,
+        "gboost": 5,
+        "ssp_mlp": 5
+      }
+    },
+    "ordered": {
+      "metrics_checked": 39,
+      "folds_checked": 75,
+      "relative_reduction": {
+        "pair": 0.216,
+        "cold": -0.1717,
+        "strict": -0.7363
+      },
+      "documented_higher_than_drug_matched": {
+        "logreg": 5,
+        "gboost": 5,
+        "ssp_mlp": 5
+      }
+    }
+  },
+  "ddinter": {
+    "archived": {
+      "metrics_checked": 39,
+      "folds_checked": 75,
+      "relative_reduction": {
+        "pair": 0.2966,
+        "cold": 0.129,
+        "strict": -0.0336
+      },
+      "documented_higher_than_drug_matched": {
+        "logreg": 5,
+        "gboost": 5,
+        "ssp_mlp": 5
+      }
+    },
+    "ordered": {
+      "metrics_checked": 39,
+      "folds_checked": 75,
+      "relative_reduction": {
+        "pair": 0.2874,
+        "cold": 0.1418,
+        "strict": 0.0054
+      },
+      "documented_higher_than_drug_matched": {
+        "logreg": 5,
+        "gboost": 5,
+        "ssp_mlp": 5
+      }
+    }
+  }
+}

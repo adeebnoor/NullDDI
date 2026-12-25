@@ -1,0 +1,72 @@
+[
+ {
+  "mode": "pk",
+  "task": "gboost",
+  "seed": 0,
+  "implementation": "stock-2",
+  "reference": "stock-255",
+  "n": 6672,
+  "max_error": 0.0,
+  "label_changes": 0,
+  "iterations": [
+   300,
+   300
+  ]
+ },
+ {
+  "mode": "pk",
+  "task": "strict0",
+  "seed": 0,
+  "implementation": "stock-2",
+  "reference": "stock-255",
+  "n": 684,
+  "max_error": 0.0,
+  "label_changes": 0,
+  "iterations": [
+   300,
+   300
+  ]
+ },
+ {
+  "mode": "ddinter",
+  "task": "gboost",
+  "seed": 0,
+  "implementation": "stock-2",
+  "reference": "stock-255",
+  "n": 18036,
+  "max_error": 0.0,
+  "label_changes": 0,
+  "iterations": [
+   300,
+   300
+  ]
+ },
+ {
+  "mode": "ddinter",
+  "task": "gboost",
+  "seed": 0,
+  "implementation": "binary-compact",
+  "reference": "stock-255",
+  "n": 18036,
+  "max_error": 0.0,
+  "label_changes": 0,
+  "iterations": [
+   300,
+   300
+  ]
+ },
+ {
+  "mode": "ddinter",
+  "task": "strict0",
+  "seed": 0,
+  "implementation": "binary-compact",
+  "reference": "stock-255",
+  "n": 12048,
+  "max_error": 0.0,
+  "label_changes": 0,
+  "iterations": [
+   300,
+   300
+  ]
+ }
+]

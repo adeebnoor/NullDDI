@@ -1,0 +1,67 @@
+Parsing:
+  ok   sulo.ttl
+  ok   pro.ttl
+  ok   pro-output-role.ttl
+  ok   ddi.ttl
+  ok   mappings.ttl
+  ok   NDDI-00841_tiotropium_cimetidine.trig
+  ok   NDDI-01016_rifampin_alectinib.trig
+  ok   NDDI-01022_rifampin_sotorasib.trig
+  ok   patient-graph.trig
+  1154 quads
+
+=== 01_documented_nulls_for_a_patient.rq ===
+  (0.01s, 3 rows)
+  patient3 | 9384 | 1727455 | NDDI-01016#assertion
+  patient2 | 2541 | 69120 | NDDI-00841#assertion
+  patient1 | 9384 | 2550714 | NDDI-01022#assertion
+
+=== 02_does_the_null_result_transfer.rq ===
+  (0.02s, 3 rows)
+  patient3 | 9384 | 1727455 | NDDI-01016#assertion |  |  | a combined portion (parent plus metabolite) was measured, not the parent alone
+  patient2 | 2541 | 69120 | NDDI-00841#assertion |  | object drug studied by IntravenousRoute; the patient takes it by InhalationRoute | 
+  patient1 | 9384 | 2550714 | NDDI-01022#assertion | studied with 1 dose(s) of the precipitant; the patient takes 28 |  | 
+
+Reasoning over 88 classes and 146 individuals
+  consistent; unsatisfiable classes: none
+{
+  "files": {
+    "README.md": "95b4784abc1f7d5c801ce924cae9da8d20a927cf25d61d58ecffba6793e56c2a",
+    "check.py": "2ee456c750b792721084763b9244f12759ac8f1bc2ea2ce3f415723bbca4408c",
+    "control_results.json": "9225b4ff6378711ae5eb30ee2053606c777f64de8cb1fdb19792d06b0ede3d7a",
+    "controls.py": "884cabd1b2b69f91bd3967fc4fd54c7b9af46f62510902693cf517b7c8e82dca",
+    "examples/NDDI-00841_tiotropium_cimetidine.trig": "5c4754c32a87280fd3c256d5577175b3d061e3941bf2fb49107dedbd1f8128bc",
+    "examples/NDDI-01016_rifampin_alectinib.trig": "f421820883335a17594ee0c0fef14374ad790fa3e2f28d767400d5e1ff91577c",
+    "examples/NDDI-01022_rifampin_sotorasib.trig": "1447f98409402d9fe719ef0d6c7a7ffd385eeb17138e166ca6ae36bb60dbe682",
+    "imports/pro.ttl": "88bc87eeb3b9ccbb4bb9cae4915aa9daabe2e9d5f65cfed6ec3454f47c25c2ab",
+    "imports/sulo.ttl": "433c83980ff2c37f241f8150d5525b84caeed9fa87825ff30341716c93c25a5e",
+    "label_verification.json": "964931fab001342298daa18d56935fce67cfa753e5146fc7c15ccc4b193b4100",
+    "ontology/ddi.ttl": "f3ef17a1f74d31d6a9b8179f43f9fc74699b1127aec074f4b89ebe961a709754",
+    "ontology/mappings.ttl": "f37b9cdd73f3231bb04b4b5f28c51011360337f842de0150ecedc357c2f66f66",
+    "ontology/pro-output-role.ttl": "d889857a7879e09a73f8c438540a5961c678e999b3bec11f047748804a598625",
+    "patients/patient-graph.trig": "97135c71fd790c1b96ba0f54dd1e7cea65210d27deb0a1edfe7dd855319fc023",
+    "queries/01_documented_nulls_for_a_patient.rq": "2bd3b17baa648fc11b5ba9afbd8880c5105ddfd7ff454eb403c8ddffd3c07024",
+    "queries/02_does_the_null_result_transfer.rq": "054ab4879e7356e82a616bae58f1962c7a0be2a16e26d597745c8b8a9d257cb3",
+    "requirements.txt": "bd495a4e31deed8b5663c91940fdb1afe0f049e607a9c4e1827dbc990851f6c2",
+    "rivastigmine_versions.json": "713379da475501cca84f6beb64294752e8cc638b80e507fdd65ecc0958d945f3",
+    "validation.txt": "1c83ff78acbc139b5f0dd33d3e5d08ee4867a81e1263f4b3ccb6bff47690606a",
+    "verify_labels.py": "f6870b4d6f2b6d5ef8dff753b1cf4c2fe42bfb8b59627c697ad04595e44f01f1"
+  },
+  "tiotropium_sources": [
+    [
+      "910fae46-5eaf-427f-b137-e4e775b065c7",
+      "3832"
+    ],
+    [
+      "910fae46-5eaf-427f-b137-e4e775b065c7",
+      "3832"
+    ]
+  ],
+  "different_sets": false,
+  "source_facts_checked": [
+    "dose count",
+    "route",
+    "measured analyte"
+  ],
+  "query_engine": "verified two queries and three expected matches each"
+}

@@ -1,0 +1,87 @@
+{
+ "script_version": "1.3",
+ "stats": {
+  "lexicon_in_pin_names": 18406,
+  "allowed_partner_ingredients_in": 2660,
+  "indexed_partner_names": 3559,
+  "labels": 264800,
+  "labels_no_own_ingredient": 103885,
+  "labels_own_from_both": 61089,
+  "neg_sentences": 293100,
+  "sentences_with_partner": 134250,
+  "long_sentences_flagged": 2650,
+  "table_like_sentences_flagged": 9085,
+  "own_not_mentioned_flagged": 12719,
+  "positive_cue_flagged": 4803,
+  "endogenous_context_flagged": 3318,
+  "poppk_sentences_flagged": 936,
+  "partial_parameter_flagged": 758,
+  "direction_both": 19691,
+  "regimen_partner_flagged": 1184,
+  "candidates": 234292,
+  "no_partner": 152913,
+  "labels_own_from_rxnorm_map": 41751,
+  "direction_label_drug_affects_partner": 61032,
+  "labels_own_from_openfda": 18312,
+  "labels_own_from_spl_elements": 39763,
+  "direction_unspecified": 77376,
+  "direction_partner_affects_label_drug": 76193,
+  "sentences_contrast_clause_filtered": 7316,
+  "labels_no_own_ingredient_with_negation": 359,
+  "speculative_excluded": 5937,
+  "deferred_table_blocks_with_negation": 2846
+ },
+ "records_per_file": {
+  "drug-label-0001-of-0014.json.zip": 20000,
+  "drug-label-0002-of-0014.json.zip": 20000,
+  "drug-label-0003-of-0014.json.zip": 20000,
+  "drug-label-0004-of-0014.json.zip": 20000,
+  "drug-label-0005-of-0014.json.zip": 20000,
+  "drug-label-0006-of-0014.json.zip": 20000,
+  "drug-label-0007-of-0014.json.zip": 20000,
+  "drug-label-0008-of-0014.json.zip": 20000,
+  "drug-label-0009-of-0014.json.zip": 20000,
+  "drug-label-0010-of-0014.json.zip": 20000,
+  "drug-label-0011-of-0014.json.zip": 20000,
+  "drug-label-0012-of-0014.json.zip": 20000,
+  "drug-label-0013-of-0014.json.zip": 20000,
+  "drug-label-0014-of-0014.json.zip": 4800
+ },
+ "inputs": {
+  "lexicon": {
+   "file": "rxnorm_ingredients_IN_PIN_MIN_20261117.json",
+   "sha256": "edc4a99cc2e5edf65910880887845167c6b974c697530f2501db13958da3f20d",
+   "rxnav_version": {
+    "version": "02-Nov-2026",
+    "apiVersion": "3.1.357"
+   }
+  },
+  "dailymed_mapping": {
+   "file": "dailymed_rxnorm_mappings_20261117.zip",
+   "sha256": "6ec550dc5e381d6de7c0324b838c30c27ff9ff424ea0a40c0825697af2fb9b32"
+  }
+ },
+ "analyte_stoplist": [
+  "air",
+  "albumin",
+  "bicarbonate",
+  "bilirubin",
+  "chloride",
+  "cholesterol",
+  "creatinine",
+  "glucose",
+  "hemoglobin",
+  "insulin human",
+  "oxygen",
+  "placebo",
+  "potassium",
+  "prothrombin",
+  "sodium",
+  "urea",
+  "water"
+ ],
+ "deferred_sections": [
+  "drug_interactions_table",
+  "pharmacokinetics_table"
+ ]
+}

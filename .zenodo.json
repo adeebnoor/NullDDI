@@ -1,0 +1,17 @@
+{
+  "title": "NullDDI: documented drug non-interactions from US drug labels (reference, representation examples and analysis code)",
+  "upload_type": "dataset",
+  "version": "1.2.0",
+  "license": "cc-by-4.0",
+  "creators": [
+    {"name": "Noor, Adeeb", "affiliation": "King Abdulaziz University", "orcid": "0000-0002-8251-1853"},
+    {"name": "Dumontier, Michel", "affiliation": "Maastricht University", "orcid": "0000-0003-4727-9435"}
+  ],
+  "description": "<p>An open, sentence-traceable reference of regulator-documented drug non-interactions extracted from 264,800 US FDA drug labels without human curation: 1,032 directional and 72 undirected statements over 955 pairs and 509 ingredients, each carrying direction, dimension, a numeric grade where the label gives one, conditions and full provenance to the sentence and label version.</p><p>This deposit accompanies the manuscript <em>Documented drug non-interactions are directional and conditional claims that resources and models flatten</em> (prepared for PNAS). It contains: the frozen v1.0 data release (CC BY 4.0); the v1.2 supplementary record fields, sensitivity analyses, aggregate pharmacist-review results, wording contrasts, reverse-direction search specifications and survey sensitivity analyses; three worked TriG examples with the representation module, patient graph and SPARQL queries; the full extraction and analysis pipeline (MIT); and the input manifest and replay instructions for the reference builder.</p><p>Identifiable review worksheets are not included. No record from DDInter, D3, PK-DDI DB or NHANES is redistributed; the scripts that compare NullDDI with those resources expect you to obtain them from their providers under their own licences.</p>",
+  "keywords": ["drug-drug interactions", "negative knowledge", "negative results", "drug labels", "pharmacokinetics", "FAIR data", "nanopublications", "language models"],
+  "language": "eng",
+  "access_right": "open",
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.24193754", "relation": "references", "scheme": "doi"}
+  ]
+}

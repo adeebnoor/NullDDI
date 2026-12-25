@@ -1,0 +1,531 @@
+{
+  "matched_graph_excerpts": [
+    [
+      "NDDI-00841",
+      "7.3",
+      "910fae46-5eaf-427f-b137-e4e775b065c7",
+      "3832"
+    ],
+    [
+      "NDDI-00841",
+      "12.3",
+      "910fae46-5eaf-427f-b137-e4e775b065c7",
+      "3832"
+    ],
+    [
+      "NDDI-01016",
+      "12.3",
+      "42c49deb-713b-427a-9670-08af08adcffb",
+      "29"
+    ],
+    [
+      "NDDI-01022",
+      "12.3",
+      "c80a362c-7ac3-4894-a076-0691e68ef8c1",
+      "20"
+    ]
+  ],
+  "rivastigmine_sets": 51,
+  "symmetric_forms": 3,
+  "explicit_fluoxetine_to_rivastigmine_metabolism": [
+    "719ef928-c061-49d3-83d3-6e7482462679",
+    "fead084a-a376-4d57-bdf0-aa7ed3655505"
+  ],
+  "source_records": [
+    {
+      "set_id": "910fae46-5eaf-427f-b137-e4e775b065c7",
+      "version": "3832",
+      "document_id": "327c6a1c-c62d-40b0-b591-5e5c7b79d44c",
+      "effective_time": "20170920",
+      "purpose": "NDDI-00841 7.3",
+      "xml_sha256": "2e3864370446a4f3e3b18798522812e1330c794aeca756c21788dc059ad34ee4",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=910fae46-5eaf-427f-b137-e4e775b065c7"
+    },
+    {
+      "set_id": "910fae46-5eaf-427f-b137-e4e775b065c7",
+      "version": "3832",
+      "document_id": "327c6a1c-c62d-40b0-b591-5e5c7b79d44c",
+      "effective_time": "20170920",
+      "purpose": "NDDI-00841 12.3",
+      "xml_sha256": "2e3864370446a4f3e3b18798522812e1330c794aeca756c21788dc059ad34ee4",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=910fae46-5eaf-427f-b137-e4e775b065c7"
+    },
+    {
+      "set_id": "42c49deb-713b-427a-9670-08af08adcffb",
+      "version": "29",
+      "document_id": "3159555e-f227-4168-9e96-96f5b705fad2",
+      "effective_time": "20260821",
+      "purpose": "NDDI-01016 12.3",
+      "xml_sha256": "c5387367cbe651787b3d8f85e231e5288604595831c98ca44b0d7d9ac291eb4a",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=42c49deb-713b-427a-9670-08af08adcffb"
+    },
+    {
+      "set_id": "c80a362c-7ac3-4894-a076-0691e68ef8c1",
+      "version": "20",
+      "document_id": "ebc15d56-7b8c-4ef7-a94e-fe01ab42b913",
+      "effective_time": "20261103",
+      "purpose": "NDDI-01022 12.3",
+      "xml_sha256": "7c9e66cc1005c4baddf0727012a6c06345ca10ecb5e69fd37dc23ec1ef9c1be6",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=c80a362c-7ac3-4894-a076-0691e68ef8c1"
+    },
+    {
+      "set_id": "0044f1d7-613c-4611-8481-13032c8cb390",
+      "version": "1",
+      "document_id": "0044f1d7-613c-4611-8481-13032c8cb390",
+      "effective_time": "20220321",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "f141aa36ee2149765ffb6fda3876bffced6f28250c7f2ef91729055ae6f6915f",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=0044f1d7-613c-4611-8481-13032c8cb390"
+    },
+    {
+      "set_id": "07c12e14-bbd5-4ec8-84e4-fbe7b5ba10e0",
+      "version": "30",
+      "document_id": "9b5555ca-d9a2-4f50-8037-abbf702d0a27",
+      "effective_time": "20240508",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "45477ac75b8fb7ec219fa4cd079cfcad21df91eae258f6ae51075cc2aaf7aef0",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=07c12e14-bbd5-4ec8-84e4-fbe7b5ba10e0"
+    },
+    {
+      "set_id": "0e20124c-725a-0145-996c-2ff908703162",
+      "version": "9",
+      "document_id": "b6b13871-d413-7582-bd37-090b800d61f0",
+      "effective_time": "20190123",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "9cc0cad26aaa911ef9d026b8100d5727ba4ea6bf6f5fc69645cd7f1e575fedeb",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=0e20124c-725a-0145-996c-2ff908703162"
+    },
+    {
+      "set_id": "11d4ef03-33d2-359e-2053-4102630b27ba",
+      "version": "20",
+      "document_id": "ad82abeb-915c-6e19-58bf-2b740f35bf33",
+      "effective_time": "20241101",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "403b5fb62987f54421a4f418ce9f6b99503ebc1a8d624907f3c831a645fedc93",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=11d4ef03-33d2-359e-2053-4102630b27ba"
+    },
+    {
+      "set_id": "1ebeb8ec-5348-4bb1-ab3d-834690351094",
+      "version": "100",
+      "document_id": "99b5f8a0-5111-41c7-841b-cfa7ff27b4f4",
+      "effective_time": "20241224",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "c08523206952d53248a3188348190d0326ca46d89ebc12b99bc6c331af0c8c2c",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=1ebeb8ec-5348-4bb1-ab3d-834690351094"
+    },
+    {
+      "set_id": "209f3b02-0acf-46e9-b355-91c918a20eb3",
+      "version": "2",
+      "document_id": "27f32649-68c4-4f16-abaf-35cba6ac6b75",
+      "effective_time": "20221228",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "d9837fb45e9447a2a33b847e9388c861c3e64a15b4c5b1177e55c92f893bd075",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=209f3b02-0acf-46e9-b355-91c918a20eb3"
+    },
+    {
+      "set_id": "235ed234-6f38-4825-bcea-94914bbd7486",
+      "version": "5",
+      "document_id": "726fbb96-1526-420f-b962-d31058c434a9",
+      "effective_time": "20220829",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "5834ee902e6879d3fdca4807aa55a731b237b62696f65c9e035a4731bf91f323",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=235ed234-6f38-4825-bcea-94914bbd7486"
+    },
+    {
+      "set_id": "29481887-34eb-460a-bd7f-b8755473065a",
+      "version": "2",
+      "document_id": "7cccdc96-0f15-4755-9d18-9d74f55a815c",
+      "effective_time": "20100222",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "6b9ebfd8acee05f48ce420acbd759107b3ea295c11970faaf46a4ce4e765b555",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=29481887-34eb-460a-bd7f-b8755473065a"
+    },
+    {
+      "set_id": "2bb5e0d6-f677-4021-9888-3ff90979ef7d",
+      "version": "2",
+      "document_id": "070bd281-9772-c587-e063-6294a90a04a2",
+      "effective_time": "20231006",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "e93ba51063c95d4c8198d056cc296c7c40d3d32343882393c6b2b4f4a61d7550",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=2bb5e0d6-f677-4021-9888-3ff90979ef7d"
+    },
+    {
+      "set_id": "33e6a772-382d-45f5-9d45-966c07759367",
+      "version": "3",
+      "document_id": "1ff4407e-25ad-4fa7-95dd-859e6589d5d1",
+      "effective_time": "20230116",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "ef845fd3db7dd07869640afed9a660099ff78bbfd0092b10595c86f1fb0f7a2d",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=33e6a772-382d-45f5-9d45-966c07759367"
+    },
+    {
+      "set_id": "36b4f524-90e6-415c-8c0c-8983da2c7fd4",
+      "version": "19",
+      "document_id": "b7365bec-a71e-4aa8-a5ee-26b9c5ff9058",
+      "effective_time": "20190331",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "7cf70a844ced15df87b42692bd4e40a92aaa2483ffe4a8affdaff9ae5e2473a6",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=36b4f524-90e6-415c-8c0c-8983da2c7fd4"
+    },
+    {
+      "set_id": "39aadc39-0f4f-44f7-88de-83a0ea2ac332",
+      "version": "4",
+      "document_id": "65cfb382-8f01-4ee8-8235-8ce2f5d3beec",
+      "effective_time": "20250303",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "4221b1d1c79ea6880cc75c5e1b07f2b47266d4001df505e965c41f2035a9a54a",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getArchivalFile.cfm?archive_id=877949"
+    },
+    {
+      "set_id": "3d257f22-b504-4707-9b29-5ce9032667ca",
+      "version": "7",
+      "document_id": "68bc0bb6-5493-438c-b2e4-1faf98b0d09a",
+      "effective_time": "20180219",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "61dc69270db3a55d22eb4f52698a0a3db3517110b7778da896ccad98d27ed490",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=3d257f22-b504-4707-9b29-5ce9032667ca"
+    },
+    {
+      "set_id": "4364f6ef-a8da-4805-be0d-aabbe8ca2d21",
+      "version": "7",
+      "document_id": "3ac90f1e-d2a5-4645-972b-0d627e4cc860",
+      "effective_time": "20220824",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "feebddd8bf4af26d6d8be874f3abef0c10f4e0511368acbfd3daa77335c4bc3f",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=4364f6ef-a8da-4805-be0d-aabbe8ca2d21"
+    },
+    {
+      "set_id": "4ab335d1-19ee-4cd9-9776-8086645d19e4",
+      "version": "10",
+      "document_id": "c1d8c8a9-87e9-4ca1-ba70-4a7467205fd4",
+      "effective_time": "20240921",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "4697022868bb53000e4382f20847ac2e56fd5a7a033fd0dcb56d3be13876058a",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=4ab335d1-19ee-4cd9-9776-8086645d19e4"
+    },
+    {
+      "set_id": "4bc043db-2590-4ebe-8923-e5f2bbbce5e9",
+      "version": "5",
+      "document_id": "c1e752f9-af13-4279-a66f-d8b07bd04c37",
+      "effective_time": "20170526",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "cf6261d6054680ee1a2f06edab64367b2bb21dd2dfbf707c0e90986a2e9f72db",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=4bc043db-2590-4ebe-8923-e5f2bbbce5e9"
+    },
+    {
+      "set_id": "4e775022-4b71-4716-bc9b-f374edaf9edb",
+      "version": "3",
+      "document_id": "9d8b5657-a21c-4f85-bc7a-fe16b15d6b39",
+      "effective_time": "20131001",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "8014009944416459e310f00a22cee1c3221c2d0fe41da3aa3868d9e9c668f15e",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=4e775022-4b71-4716-bc9b-f374edaf9edb"
+    },
+    {
+      "set_id": "52781229-ee82-43f9-a113-4419a611978d",
+      "version": "2",
+      "document_id": "4352c1c1-8fb2-d457-e063-6294a90ab64b",
+      "effective_time": "20251111",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "063d7bc2e377d002ba54b3126124799ad8112fcd6032e645f373f241d7ae7184",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=52781229-ee82-43f9-a113-4419a611978d"
+    },
+    {
+      "set_id": "53cf2d1c-ca51-47ac-af13-d78defd001b1",
+      "version": "3",
+      "document_id": "6e12279b-4ceb-78c6-e053-2a91aa0a9927",
+      "effective_time": "20180607",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "ed68c3b37f2df41cd91ee4c9631476637c605c5e052b9dadfd98ffdbf8db1cce",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=53cf2d1c-ca51-47ac-af13-d78defd001b1"
+    },
+    {
+      "set_id": "5cd5c434-ffd0-4aed-9eba-145c86b115bb",
+      "version": "111",
+      "document_id": "7dd9ff5a-6b39-4c61-88aa-dc7f97900a91",
+      "effective_time": "20250327",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "86a3a155cd0aa2315984328792249544422bc1f1628d86b4dd7d3f1d957629c5",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=5cd5c434-ffd0-4aed-9eba-145c86b115bb"
+    },
+    {
+      "set_id": "5d7c4d41-2df4-42d4-9a3d-0a567519bf2d",
+      "version": "1",
+      "document_id": "5d7c4d41-2df4-42d4-9a3d-0a567519bf2d",
+      "effective_time": "20101220",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "a0532dd0aca2e4b5a919961b477426c39f333558678b179d2d34e36d53f73a19",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=5d7c4d41-2df4-42d4-9a3d-0a567519bf2d"
+    },
+    {
+      "set_id": "5f83b0cf-50c5-4949-bf44-05260168b1a8",
+      "version": "5",
+      "document_id": "6eafdcf9-9b08-42c9-e053-2a91aa0a4194",
+      "effective_time": "20180615",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "a77e9246bbcc8b619236ceffad618c5a76e7af333a791abd2660276c98d60d6b",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=5f83b0cf-50c5-4949-bf44-05260168b1a8"
+    },
+    {
+      "set_id": "64dad603-2389-456b-8c18-d1d40b7e7419",
+      "version": "4",
+      "document_id": "7f578c0e-20d3-4f6d-bb1d-5e99b770ebf0",
+      "effective_time": "20240527",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "4eece5e9dd8997ed6fa633bae8d450751a747572bcb1b6052dfb62fb03c96320",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=64dad603-2389-456b-8c18-d1d40b7e7419"
+    },
+    {
+      "set_id": "6bddaf00-fb85-49e7-9aed-bc5efdfc4311",
+      "version": "4",
+      "document_id": "3fc6b4c1-eb67-4c34-8feb-d1563e689592",
+      "effective_time": "20160806",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "de9b15261c4b9313d763ec0a48aff966038f43e319ebb01026bc1c3b73462db9",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=6bddaf00-fb85-49e7-9aed-bc5efdfc4311"
+    },
+    {
+      "set_id": "6cc286d9-c5d4-4505-83bb-9015e3077851",
+      "version": "106",
+      "document_id": "e630022b-cdf9-4d31-93b6-13bc245df7c4",
+      "effective_time": "20250319",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "d8b1e02105c2ec14005a5d7a3baf9412a1290b614fe2c3d38693ff066a357d74",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=6cc286d9-c5d4-4505-83bb-9015e3077851"
+    },
+    {
+      "set_id": "719ef928-c061-49d3-83d3-6e7482462679",
+      "version": "1",
+      "document_id": "988e5b01-81d6-4f88-befc-895e755dfb77",
+      "effective_time": "20100628",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "46c405a1b9e8ae6cdc14bd0089aeef46e4d1a1e6805e85b3c37ee9adc8bfdcd2",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=719ef928-c061-49d3-83d3-6e7482462679"
+    },
+    {
+      "set_id": "7d8414f5-b51f-4ccb-b7a1-83b9ede5b266",
+      "version": "3",
+      "document_id": "8ce6f8ae-c5f5-4731-8efb-9a8c3d52942f",
+      "effective_time": "20221004",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "7f438e0e542261f81dae482cb636dc0cb2df1be63d3ef2123405de3f59bc7dc2",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=7d8414f5-b51f-4ccb-b7a1-83b9ede5b266"
+    },
+    {
+      "set_id": "7d97556a-d954-434e-9a95-e22dc869a229",
+      "version": "4",
+      "document_id": "b7160e5a-072a-50e5-e053-2a95a90ae4bc",
+      "effective_time": "20201222",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "e878133a5ca081f1a7082a62f9b8a0e0863256fe2552e7e4ce45a04142861574",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=7d97556a-d954-434e-9a95-e22dc869a229"
+    },
+    {
+      "set_id": "82630f84-fb47-47ab-8ee2-1720a486de02",
+      "version": "108",
+      "document_id": "514cd09f-04ed-46b0-8d34-802d6c0d969d",
+      "effective_time": "20240819",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "47e06c81b41e98356cf8b7bb0e2f9e8ba6ecd6be85993ac4113f4c123d0fea89",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=82630f84-fb47-47ab-8ee2-1720a486de02"
+    },
+    {
+      "set_id": "83bd2ff6-1d8b-4cac-a37b-fd01dc3f34a1",
+      "version": "4",
+      "document_id": "ba9efad0-9bc5-49b6-8df5-ca7849b247c9",
+      "effective_time": "20260831",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "830ddd759c974c52a362a1af793f2eb09eb1bf5e1b6ad650553d0e3a6733f7aa",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=83bd2ff6-1d8b-4cac-a37b-fd01dc3f34a1"
+    },
+    {
+      "set_id": "8b671fc9-8cb0-4406-a9ee-7c95086d6200",
+      "version": "17",
+      "document_id": "cf03b1e8-cd2f-44ee-afab-2de64b435b45",
+      "effective_time": "20240702",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "5e456d91a4e01cee392376e41cfcfdb610ddded1d7cddbf7371f9fc63f6f1717",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=8b671fc9-8cb0-4406-a9ee-7c95086d6200"
+    },
+    {
+      "set_id": "8b809739-8381-4cc1-ab4a-5b17ab902a3d",
+      "version": "8",
+      "document_id": "d73584f8-b01b-4860-98b2-6528d9766e4d",
+      "effective_time": "20261030",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "6523546c69d56d4b8a92cbb3a0873442f3683a3f50e199a00e16c9b0daf6e18d",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=8b809739-8381-4cc1-ab4a-5b17ab902a3d"
+    },
+    {
+      "set_id": "8d8823c0-9339-4ec8-8a19-d13974b6614b",
+      "version": "102",
+      "document_id": "4ad5e43c-1d8c-46b6-a99c-a46d60a8f264",
+      "effective_time": "20250401",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "937b30b48117a151e2d37f8906204d1f458c463f44433b848cb8c98c742dff45",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=8d8823c0-9339-4ec8-8a19-d13974b6614b"
+    },
+    {
+      "set_id": "8dc97a13-c5eb-4421-ae86-7e0877186e2d",
+      "version": "13",
+      "document_id": "bd5adccc-d2ca-def8-e053-2a95a90a1843",
+      "effective_time": "20210312",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "98f3764f7374ce173634ceb15d904e90edd81e02ca853fb656ca77976334e7bb",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=8dc97a13-c5eb-4421-ae86-7e0877186e2d"
+    },
+    {
+      "set_id": "92a58ebb-748d-49f4-bf11-ecbcf5424152",
+      "version": "5",
+      "document_id": "3a8271f5-aade-457e-8016-ef0f73c38f78",
+      "effective_time": "20240508",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "f51ac5a639e086d2b360a2f27f3cc23f050839f81cc255c5bfdba9b36bf88960",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=92a58ebb-748d-49f4-bf11-ecbcf5424152"
+    },
+    {
+      "set_id": "9a250350-9e85-b152-e053-2a95a90ab97d",
+      "version": "5",
+      "document_id": "254e169e-7036-f5c4-e063-6294a90a31c4",
+      "effective_time": "20241025",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "9df275e38f059c71712493dc66b9b4f96791b2e064be2d6416cd9dd12049b58a",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=9a250350-9e85-b152-e053-2a95a90ab97d"
+    },
+    {
+      "set_id": "a68d70c9-19f2-47db-bf78-4da04a87a702",
+      "version": "107",
+      "document_id": "9f81d6c6-279f-4fb4-9020-ec20416947f1",
+      "effective_time": "20250320",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "e274f6a73654baf264e3fa7854b33ba00e500d78ffb023cf11d1454e1eb7fe8e",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=a68d70c9-19f2-47db-bf78-4da04a87a702"
+    },
+    {
+      "set_id": "a7f9328e-b6da-4474-ac93-3cdd4825e163",
+      "version": "102",
+      "document_id": "81f46b58-47d0-4178-a683-2a6c962c347b",
+      "effective_time": "20250401",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "34dd86e343e940b78736620485f64a7963d01fd504883d3a2d7320e565fa0d85",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=a7f9328e-b6da-4474-ac93-3cdd4825e163"
+    },
+    {
+      "set_id": "b201fe68-b5e5-4a6f-8cf1-069543f03e76",
+      "version": "7",
+      "document_id": "6c0c606b-108e-4837-8533-f485f9e4ee4b",
+      "effective_time": "20250115",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "fefcc81f6bd0cac69c28c9cb7fbf64b124d5888c0b547262ca6a57745d306983",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=b201fe68-b5e5-4a6f-8cf1-069543f03e76"
+    },
+    {
+      "set_id": "b6ed6d15-116d-4596-92ce-3414574d7ba0",
+      "version": "1",
+      "document_id": "b6ed6d15-116d-4596-92ce-3414574d7ba0",
+      "effective_time": "20240508",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "f859c542bc2b3f983eefb0939c2e2f5600c011be9f34bdb03aadd780d9dd33de",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=b6ed6d15-116d-4596-92ce-3414574d7ba0"
+    },
+    {
+      "set_id": "ba1d1186-8315-47da-ad8d-b6429d9f3639",
+      "version": "2",
+      "document_id": "f6e1c647-8111-b57b-e053-6394a90a40f7",
+      "effective_time": "20230314",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "3febcdce8030d3284cc6b5fa7b01a1c56ce3938fb74e44f2d46da6ac5314a378",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=ba1d1186-8315-47da-ad8d-b6429d9f3639"
+    },
+    {
+      "set_id": "bac9ca81-db70-41aa-82af-6c5bb8496846",
+      "version": "8",
+      "document_id": "a905f5ce-ae1b-4511-acd3-62883a3e3546",
+      "effective_time": "20190131",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "c6f06cbabfa6f9acaef22e68e73f5306978495b4b615c3424b38f5e3c312120c",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=bac9ca81-db70-41aa-82af-6c5bb8496846"
+    },
+    {
+      "set_id": "c246a0e5-1e77-41ee-a7b3-384f21f2f2e0",
+      "version": "9",
+      "document_id": "41507ad1-b7a7-40be-aa24-60a95b60f988",
+      "effective_time": "20240619",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "7516de3cac35786f3e658305a435f53a6d273b65ad246a91924841bb09aeae01",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=c246a0e5-1e77-41ee-a7b3-384f21f2f2e0"
+    },
+    {
+      "set_id": "c569f760-f311-42ba-909c-a36319622b35",
+      "version": "110",
+      "document_id": "728327eb-6899-4802-a7f2-a68bb7c97c3e",
+      "effective_time": "20240530",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "b4c172b4e80d4b8b30a7fe96e5d09dddc0e1c5ec6f7c20d5d84e695b5ec44621",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=c569f760-f311-42ba-909c-a36319622b35"
+    },
+    {
+      "set_id": "ca943349-53ea-2b6e-53c3-0265b1a81f8a",
+      "version": "14",
+      "document_id": "743b4dfd-6e02-3f73-262f-948b37d12978",
+      "effective_time": "20190710",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "396ed0551ef10721c5e3e9cba2f571e35b87dc19440a3b34e65aaba5d04ba4ac",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=ca943349-53ea-2b6e-53c3-0265b1a81f8a"
+    },
+    {
+      "set_id": "d2690b7a-94d7-42f9-acb5-9556f70fe364",
+      "version": "6",
+      "document_id": "a2dca76e-b37a-d886-e053-2a95a90a0613",
+      "effective_time": "20200409",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "60c588112e1e2a424f46cc3e9ec1f5d7e8229e4bc07e5d93f1b83e2cc07b78e5",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=d2690b7a-94d7-42f9-acb5-9556f70fe364"
+    },
+    {
+      "set_id": "d283e529-4738-4013-9bb0-7e77b1574225",
+      "version": "3",
+      "document_id": "eb6b0851-c4d1-363e-e053-2a95a90a5134",
+      "effective_time": "20221019",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "ac803b624c4843cf3e5a90a911b6bdcb550f4e0ed68ec9d7f3e1b0b6f1a2d537",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=d283e529-4738-4013-9bb0-7e77b1574225"
+    },
+    {
+      "set_id": "d4eda27a-0c99-48a2-a973-03c5267634da",
+      "version": "16",
+      "document_id": "e5ca7373-56f1-47e5-a7f9-28359ee55ee4",
+      "effective_time": "20220427",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "aca683ddd4a894edda5b0f9ae4ae2ce42b4b634212b95eb9b1c65b64690b59a5",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=d4eda27a-0c99-48a2-a973-03c5267634da"
+    },
+    {
+      "set_id": "e7e641fe-39bd-4681-a430-6dedeb6d6af5",
+      "version": "6",
+      "document_id": "862f0b42-695e-4170-983d-cfb848967cf3",
+      "effective_time": "20221229",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "524cf8c98760a6299f43e8daa9c8abe7903cae3094d02f4b9a56297ce87bcdfe",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=e7e641fe-39bd-4681-a430-6dedeb6d6af5"
+    },
+    {
+      "set_id": "f1e28b44-3897-4788-9659-f5d6bce4d91e",
+      "version": "20",
+      "document_id": "34e058f3-c690-4ddc-b73d-fa85d8a96f85",
+      "effective_time": "20201216",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "b9b2b5963bbefa196945eb49203df560b6c4af20a19668691892de9f2a4e8e53",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=f1e28b44-3897-4788-9659-f5d6bce4d91e"
+    },
+    {
+      "set_id": "fead084a-a376-4d57-bdf0-aa7ed3655505",
+      "version": "1",
+      "document_id": "7c89711c-07e8-404e-9946-bdaefdff3df1",
+      "effective_time": "20100609",
+      "purpose": "NDDI-00214",
+      "xml_sha256": "528fbd49d3e8c88192745aa59250941b1e2d6e13b17489341f6a409312c991b0",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=fead084a-a376-4d57-bdf0-aa7ed3655505"
+    }
+  ]
+}

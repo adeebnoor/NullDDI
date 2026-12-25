@@ -1,0 +1,138 @@
+{
+  "pk": {
+    "samples": [
+      {
+        "seed": 0,
+        "sets": 40,
+        "sample_manifest_sha256": "6b53aec7e0d5d1cf2b3259203c3d03894392212fbf06865535c28cbfe04b08f4",
+        "test_control_overlap": {
+          "degree": 1,
+          "matched": 0
+        },
+        "train_positives": 1272,
+        "test_positives": 318
+      },
+      {
+        "seed": 1,
+        "sets": 40,
+        "sample_manifest_sha256": "579fd28f9e386c8d42c7038934e46ec3cf0180237f6ebc3c00d6193c98c14350",
+        "test_control_overlap": {
+          "degree": 0,
+          "matched": 0
+        },
+        "train_positives": 1272,
+        "test_positives": 318
+      },
+      {
+        "seed": 2,
+        "sets": 40,
+        "sample_manifest_sha256": "191e69acba095e778e6192a2ba6bb0cae7e5f8e905a2790cf81d1fd8b9ea65a4",
+        "test_control_overlap": {
+          "degree": 0,
+          "matched": 1
+        },
+        "train_positives": 1272,
+        "test_positives": 318
+      },
+      {
+        "seed": 3,
+        "sets": 40,
+        "sample_manifest_sha256": "9e0449561aac314c95bb2f6b4b17033cd122cb8d9042d753f08a3ef52c55f18a",
+        "test_control_overlap": {
+          "degree": 0,
+          "matched": 0
+        },
+        "train_positives": 1272,
+        "test_positives": 318
+      },
+      {
+        "seed": 4,
+        "sets": 40,
+        "sample_manifest_sha256": "e7803f3aa5f0550140fff964dec995912fae6fa70dd2a01f290bb498de5fd510",
+        "test_control_overlap": {
+          "degree": 3,
+          "matched": 0
+        },
+        "train_positives": 1272,
+        "test_positives": 318
+      }
+    ],
+    "features": {
+      "M": "795ec1c9db19786d2feb81b34ab33d17e8ff9fab08b1a3144380ab1e81b44adb",
+      "S": "810ebe6a031ee1666a62dfad8d58d5ae011b733eb2227be9aef38ea457b5ca81"
+    },
+    "documented_status": {
+      "N0_undirected_only": 36,
+      "N1_one_direction": 289,
+      "N2_bidirectional": 71
+    }
+  },
+  "ddinter": {
+    "samples": [
+      {
+        "seed": 0,
+        "sets": 40,
+        "sample_manifest_sha256": "9a7e290ab536548206019f3d47f30ff4fe677fe01c8501c82f7559c741fd73bb",
+        "test_control_overlap": {
+          "degree": 16,
+          "matched": 12
+        },
+        "train_positives": 24000,
+        "test_positives": 6000
+      },
+      {
+        "seed": 1,
+        "sets": 40,
+        "sample_manifest_sha256": "2409b01ead0a0fbf0d437f35e6a6b262592df1c66ef6bde3a0799a754c7f6876",
+        "test_control_overlap": {
+          "degree": 18,
+          "matched": 16
+        },
+        "train_positives": 24000,
+        "test_positives": 6000
+      },
+      {
+        "seed": 2,
+        "sets": 40,
+        "sample_manifest_sha256": "92a408da11fdc5643ce150588b590f613cc49a0311747d97bcdc7e0dee390dc0",
+        "test_control_overlap": {
+          "degree": 19,
+          "matched": 20
+        },
+        "train_positives": 24000,
+        "test_positives": 6000
+      },
+      {
+        "seed": 3,
+        "sets": 40,
+        "sample_manifest_sha256": "381f70fd66e9d3287aecfdd5f3ce250b5deafd7a5686fb0b4facded729ea8e3a",
+        "test_control_overlap": {
+          "degree": 13,
+          "matched": 15
+        },
+        "train_positives": 24000,
+        "test_positives": 6000
+      },
+      {
+        "seed": 4,
+        "sets": 40,
+        "sample_manifest_sha256": "b03e267dbd64e0632c5c3c77e6e0530c8e0723eea039542a1bd5cce58f53b830",
+        "test_control_overlap": {
+          "degree": 15,
+          "matched": 11
+        },
+        "train_positives": 24000,
+        "test_positives": 6000
+      }
+    ],
+    "features": {
+      "M": "795ec1c9db19786d2feb81b34ab33d17e8ff9fab08b1a3144380ab1e81b44adb",
+      "S": "810ebe6a031ee1666a62dfad8d58d5ae011b733eb2227be9aef38ea457b5ca81"
+    },
+    "documented_status": {
+      "N0_undirected_only": 36,
+      "N1_one_direction": 289,
+      "N2_bidirectional": 71
+    }
+  }
+}

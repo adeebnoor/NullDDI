@@ -1,0 +1,18 @@
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sulo: <https://w3id.org/sulo/> .
+@prefix pro:  <https://w3id.org/ontostart/pro/> .
+
+# Proposed addition to PRO 1.0.2 (https://w3id.org/ontostart/pro/).
+# Pattern: 'has output' is expressed as  sulo:hasParticipant some pro:OutputRole,
+# with the role borne (sulo:isFeatureOf) by the output.
+
+pro:OutputRole a owl:Class ;
+    rdfs:label "output role"@en ;
+    rdfs:comment "A role borne by an entity that a process produces, generates or delivers as its result (e.g. a measured value produced by an assay, a judgement produced by an assessment)."@en ;
+    rdfs:subClassOf sulo:Role .
+
+# An entity that comes into existence as an outcome of a process is an output of it.
+# OutputRole is deliberately NOT added to PRO's disjointness axiom: an output may also be
+# a persisting entity (e.g. items delivered by a sorting process).
+pro:EmergingRole rdfs:subClassOf pro:OutputRole .

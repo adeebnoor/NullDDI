@@ -1,0 +1,27 @@
+{
+  "release_files": 6,
+  "accepted_units": 4547,
+  "candidate_rows": 115275,
+  "keys_used": 3750,
+  "projection_rows": 74126,
+  "evidence_rows": 77219,
+  "provenance_equal": true,
+  "condition_sha256": "1c1a25dd75f089606818fa096063925687aa9e5fbedd61f5e14688b3cd4ea3db",
+  "pairs": 955,
+  "pair_types": {
+    "N0_undirected_only": 59,
+    "N1_one_direction": 760,
+    "N2_bidirectional": 136
+  },
+  "directional": 1032,
+  "undirected": 72,
+  "PK": 961,
+  "strong": 150,
+  "multi_sentence": 483,
+  "grade": {
+    "None": 974,
+    "exposure_equivalent": 46,
+    "weak_change": 10,
+    "strong_change": 2
+  }
+}

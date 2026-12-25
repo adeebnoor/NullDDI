@@ -1,0 +1,1 @@
+All eight historical inputs verified. Corrupt file, plaintext URL and existing output rejected. Both patches reconstruct proposed copies.

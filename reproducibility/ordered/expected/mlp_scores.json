@@ -1,0 +1,52 @@
+[
+ {
+  "seed": 0,
+  "n": 16732,
+  "max_error": 0.0,
+  "label_changes": 0,
+  "iterations": [
+   60,
+   68
+  ]
+ },
+ {
+  "seed": 1,
+  "n": 16732,
+  "max_error": 0.0,
+  "label_changes": 0,
+  "iterations": [
+   60,
+   64
+  ]
+ },
+ {
+  "seed": 2,
+  "n": 16732,
+  "max_error": 0.0,
+  "label_changes": 0,
+  "iterations": [
+   49,
+   49
+  ]
+ },
+ {
+  "seed": 3,
+  "n": 16732,
+  "max_error": 0.0,
+  "label_changes": 0,
+  "iterations": [
+   60,
+   66
+  ]
+ },
+ {
+  "seed": 4,
+  "n": 16732,
+  "max_error": 0.0,
+  "label_changes": 0,
+  "iterations": [
+   44,
+   44
+  ]
+ }
+]

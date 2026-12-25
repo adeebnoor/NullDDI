@@ -1,0 +1,49 @@
+{
+ "units": 743,
+ "field_agreement": {
+  "reverse_status_agree": 0.8896,
+  "documented_direction_conflict_agree": 0.9812,
+  "evidence_type_agree": 0.8627,
+  "missing": 0.0013
+ },
+ "reverse_status": {
+  "not_addressed": 372,
+  "mechanism_suggests_unlikely": 110,
+  "interaction_documented": 55,
+  "uncertain": 81,
+  "no_interaction_documented": 94,
+  "mechanism_suggests_possible": 30,
+  "missing": 1
+ },
+ "documented_direction_conflicts": 10,
+ "by_fda_class": {
+  "no_path": {
+   "mechanism_suggests_unlikely": 19,
+   "uncertain": 12,
+   "not_addressed": 54,
+   "interaction_documented": 6,
+   "no_interaction_documented": 8,
+   "mechanism_suggests_possible": 3
+  },
+  "path_expected": {
+   "no_interaction_documented": 2,
+   "interaction_documented": 3,
+   "missing": 1,
+   "uncertain": 1,
+   "mechanism_suggests_possible": 2,
+   "not_addressed": 2
+  },
+  "path_possible": {
+   "interaction_documented": 2,
+   "mechanism_suggests_possible": 1
+  },
+  "undetermined": {
+   "not_addressed": 316,
+   "mechanism_suggests_unlikely": 91,
+   "interaction_documented": 44,
+   "uncertain": 68,
+   "no_interaction_documented": 84,
+   "mechanism_suggests_possible": 24
+  }
+ }
+}

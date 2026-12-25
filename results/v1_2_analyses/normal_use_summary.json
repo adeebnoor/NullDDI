@@ -1,0 +1,32 @@
+{
+ "script": "25b_normal_use_rule_v1_2.py",
+ "version": "1.2.1",
+ "condition_sha256": "1c1a25dd75f089606818fa096063925687aa9e5fbedd61f5e14688b3cd4ea3db",
+ "directional_statements": 1032,
+ "flagged_strong_v1_1": 150,
+ "share_v1_1": 0.1453,
+ "decisions": {
+  "normal_use": 50,
+  "restriction": 68,
+  "needs_review": 32
+ },
+ "share_after_rule_restriction_only": 0.0659,
+ "share_after_rule_if_all_review_are_restrictions": 0.0969,
+ "expert_overrides": [
+  "normal_use (NDDI-00091: rule gave normal_use, Reviewer A (written judgment): on-demand drug, dose in range, co-author review agrees (the rule already gives normal use))",
+  "normal_use (NDDI-00259: rule gave needs_review, In the random sample: reviewers A and B differed, the third pharmacist judged a usual 400 mg/day carbamazepine study not a material restriction, co-author review agrees)",
+  "restriction (NDDI-00304: rule gave needs_review, Reviewers A and B both judge it material: the null is for the injection, while oral lefamulin raises midazolam AUC about 2-fold, co-author review agrees)",
+  "normal_use (NDDI-00843: rule gave restriction, Reviewer A (written judgment): both drugs are taken per acute migraine episode, so a single dose of metoclopramide is how they are used together, co-author review agrees)"
+ ],
+ "by_type": {
+  "perpetrator_specific_product:needs_review": 16,
+  "perpetrator_specific_product:normal_use": 25,
+  "single_dose_perpetrator:normal_use": 2,
+  "single_dose_perpetrator:restriction": 54,
+  "specific_route:normal_use": 15,
+  "specific_route:restriction": 5,
+  "staggered_administration:restriction": 11,
+  "victim_specific_product:needs_review": 21,
+  "victim_specific_product:normal_use": 23
+ }
+}

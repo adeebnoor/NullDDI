@@ -1,0 +1,24 @@
+{
+ "script": "26_reverse_direction_screen_v1_2.py",
+ "version": "1.2.0",
+ "pairs_sha256": "6167fbaad0e49c9f75112f23e91fe137c2aaa45d27e998055019691567b42b7a",
+ "n1_pairs": 760,
+ "by_label_screen": {
+  "reverse_text_found": 293,
+  "no_other_mention": 404,
+  "reverse_change_stated": 63
+ },
+ "matrix_reverse_fda_x_label_screen": {
+  "no_path|no_other_mention": 49,
+  "no_path|reverse_change_stated": 14,
+  "no_path|reverse_text_found": 39,
+  "path_expected|no_other_mention": 3,
+  "path_expected|reverse_change_stated": 3,
+  "path_expected|reverse_text_found": 5,
+  "path_possible|reverse_change_stated": 2,
+  "path_possible|reverse_text_found": 1,
+  "undetermined|no_other_mention": 352,
+  "undetermined|reverse_change_stated": 44,
+  "undetermined|reverse_text_found": 248
+ }
+}

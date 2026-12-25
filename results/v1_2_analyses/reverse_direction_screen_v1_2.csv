@@ -1,0 +1,761 @@
+drug_a,drug_b,documented,reverse_fda,label_screen,n_other_sentences,example_sentence
+antipyrine,quetiapine,quetiapine->antipyrine,undetermined,reverse_text_found,47,"quetiapine at doses of 750 mg/day did not affect the single dose pharmacokinetics of antipyrine, lithium or lorazepam (table 18) [see drug interactions (7.2)]."
+antipyrine,lovastatin,lovastatin->antipyrine,undetermined,no_other_mention,0,
+tamoxifen,desvenlafaxine,desvenlafaxine->tamoxifen,undetermined,reverse_text_found,1,"clinical studies have shown that desvenlafaxine (100 mg daily) does not have a clinically relevant effect on tamoxifen and aripiprazole, compounds that are metabolized by a combination of both cyp2d6 and cyp3a4 enzymes (figure 2)."
+tamoxifen,anastrozole,anastrozole->tamoxifen,undetermined,reverse_change_stated,8,7.1 tamoxifen co-administration of anastrozole and tamoxifen in breast cancer patients reduced anastrozole plasma concentration by 27%.
+temazepam,ondansetron,ondansetron->temazepam,undetermined,no_other_mention,0,
+temazepam,duloxetine,temazepam->duloxetine,undetermined,no_other_mention,0,
+dabigatran etexilate,bosutinib,dabigatran etexilate->bosutinib,undetermined,no_other_mention,0,
+dabigatran etexilate,clarithromycin,dabigatran etexilate->clarithromycin,path_expected,reverse_text_found,4,"the use of the p-gp inhibitors verapamil, amiodarone, quinidine, clarithromycin, and ticagrelor does not require a dosage adjustment of dabigatran etexilate."
+dabigatran etexilate,relugolix,relugolix->dabigatran etexilate,undetermined,reverse_text_found,1,"no clinically significant differences in the pharmacokinetics of midazolam (sensitive cyp3a substrate), rosuvastatin (bcrp substrate), or dabigatran etexilate (p-gp substrate) were observed upon co-administration with relugolix."
+dabigatran etexilate,brincidofovir,brincidofovir->dabigatran etexilate,undetermined,no_other_mention,0,
+dabigatran etexilate,quizartinib,quizartinib->dabigatran etexilate,undetermined,no_other_mention,0,
+dabigatran etexilate,clopidogrel,dabigatran etexilate->clopidogrel,no_path,no_other_mention,0,
+dabigatran etexilate,diclofenac,dabigatran etexilate->diclofenac,undetermined,no_other_mention,0,
+dabigatran etexilate,digoxin,dabigatran etexilate->digoxin,no_path,no_other_mention,0,
+dabigatran etexilate,pantoprazole,dabigatran etexilate->pantoprazole,undetermined,no_other_mention,0,
+dabigatran etexilate,enoxaparin,enoxaparin->dabigatran etexilate,undetermined,no_other_mention,0,
+dabigatran etexilate,amiodarone,dabigatran etexilate->amiodarone,path_expected,reverse_text_found,5,dabigatran etexilate when taken concomitantly with oral amiodarone can result in elevated serum concentration of dabigatran.
+dabigatran etexilate,atorvastatin,dabigatran etexilate->atorvastatin,no_path,no_other_mention,0,
+dabigatran etexilate,ranitidine,dabigatran etexilate->ranitidine,no_path,no_other_mention,0,
+tetrabenazine,digoxin,tetrabenazine->digoxin,undetermined,no_other_mention,0,
+thalidomide,zoledronic acid,thalidomide->zoledronic acid,undetermined,reverse_text_found,9,7.4 thalidomide no dose adjustment for zoledronic acid 4 mg is needed when coadministered with thalidomide.
+theophylline,tegaserod,tegaserod->theophylline,undetermined,no_other_mention,0,
+theophylline,citalopram,citalopram->theophylline,undetermined,reverse_text_found,2,the effect of theophylline on the pharmacokinetics of citalopram was not evaluated.
+theophylline,colchicine,colchicine->theophylline,no_path,reverse_text_found,13,min - max) c max auc 0-t theophylline 300 mg (elixir) single dose 0.6 mg twice daily × 14 days 27 1.6 (-30.4 to 23.1) 1.6 (-28.5 to 27.1) ethinyl estradiol (ortho-novum 1/35) 21 day cycle (active treatment) + 7 day placebo 0.6 mg twice daily × 14 days 27 conducted in healthy adult females -6.7 (-40.3 to 44.7) -3.0 aucτ (-25.3 to 24.9) norethindrone (ortho-novum 1/35) 0.94 (-37.3 to 59.4) -1.6 † (-
+theophylline,tiagabine,tiagabine->theophylline,undetermined,no_other_mention,0,
+theophylline,tadalafil,tadalafil->theophylline,no_path,reverse_text_found,6,"when tadalafil was administered to subjects taking theophylline, a small augmentation (3 beats per minute) of the increase in heart rate associated with theophylline was observed."
+theophylline,rifabutin,rifabutin->theophylline,undetermined,reverse_text_found,10,"drugs that have been documented not to interact with theophylline or drugs that produce no clinically significant interaction with theophylline* albuterol, systemic and inhaled mebendazole amoxicillin medroxyprogesterone ampicillin, with or without methylprednisolone sulbactam metronidazole atenolol metoprolol azithromycin nadolol caffeine, dietary ingestion nifedipine cefaclor nizatidine co-trimo"
+theophylline,olanzapine,olanzapine->theophylline,undetermined,no_other_mention,0,
+theophylline,famciclovir,theophylline->famciclovir,undetermined,no_other_mention,0,
+theophylline,ropinirole,ropinirole->theophylline,undetermined,reverse_text_found,10,"administration of theophylline (300 mg twice daily), a substrate of cyp1a2, did not alter the steadystate pharmacokinetics of ropinirole (2 mg 3 times daily) in 12 patients with parkinson’s disease."
+theophylline,repaglinide,repaglinide->theophylline,no_path,no_other_mention,0,
+theophylline,dexlansoprazole,dexlansoprazole->theophylline,undetermined,reverse_text_found,2,"furthermore, in vivo studies showed that dexlansoprazole did not have an impact on the pharmacokinetics of coadministered phenytoin (cyp2c9 substrate) or theophylline (cyp1a2 substrate)."
+tesamorelin,simvastatin,tesamorelin->simvastatin,undetermined,no_other_mention,0,
+levothyroxine,omeprazole,omeprazole->levothyroxine,undetermined,no_other_mention,0,
+levothyroxine,selegiline,levothyroxine->selegiline,undetermined,no_other_mention,0,
+ticlopidine,brexpiprazole,ticlopidine->brexpiprazole,undetermined,no_other_mention,0,
+ticlopidine,phenobarbital,phenobarbital->ticlopidine,no_path,no_other_mention,0,
+timolol,quinidine,quinidine->timolol,undetermined,reverse_text_found,12,"potentiated systemic beta-blockade (e.g., decreased heart rate, depression) has been reported during combined treatment with cyp2d6 inhibitors (e.g. quinidine, ssris) and timolol."
+triamterene,memantine,triamterene->memantine,undetermined,reverse_text_found,3,"drugs eliminated via renal mechanisms because memantine is eliminated in part by tubular secretion, coadministration of drugs that use the same renal cationic system, including hydrochlorothiazide (hctz), triamterene (ta), metformin, cimetidine, ranitidine, quinidine, and nicotine, could potentially result in altered plasma levels of both agents."
+triazolam,citalopram,triazolam->citalopram,undetermined,no_other_mention,0,
+trimethoprim,patiromer,patiromer->trimethoprim,undetermined,no_other_mention,0,
+vilazodone,caffeine,vilazodone->caffeine,undetermined,no_other_mention,0,
+vilazodone,flurbiprofen,vilazodone->flurbiprofen,undetermined,no_other_mention,0,
+vilazodone,nifedipine,vilazodone->nifedipine,undetermined,reverse_text_found,1,impact of vilazodone on other drug pharmacokinetics aucp = area under plasma concentration-time curve of nifedipine;
+vandetanib,omeprazole,omeprazole->vandetanib,no_path,no_other_mention,0,
+abiraterone,ketoconazole,ketoconazole->abiraterone,no_path,reverse_text_found,1,coadministration of ketoconazole (strong cyp3a4 inhibitor) had no clinically meaningful effect on the pharmacokinetics of abiraterone.
+linagliptin,empagliflozin,empagliflozin->linagliptin,undetermined,reverse_text_found,18,12.3 pharmacokinetics trijardy xr administration of trijardy xr with food resulted in no change in overall exposure of empagliflozin or linagliptin.
+11118,levetiracetam,levetiracetam->11118,undetermined,no_other_mention,0,
+11118,fenfluramine,fenfluramine->11118,undetermined,no_other_mention,0,
+belatacept,caffeine,belatacept->caffeine,undetermined,no_other_mention,0,
+belatacept,dextromethorphan,belatacept->dextromethorphan,undetermined,no_other_mention,0,
+belatacept,losartan,belatacept->losartan,undetermined,no_other_mention,0,
+belatacept,midazolam,belatacept->midazolam,undetermined,no_other_mention,0,
+belatacept,omeprazole,belatacept->omeprazole,undetermined,no_other_mention,0,
+verapamil,patiromer,patiromer->verapamil,undetermined,no_other_mention,0,
+verapamil,bexagliflozin,verapamil->bexagliflozin,undetermined,no_other_mention,0,
+warfarin,ospemifene,ospemifene->warfarin,undetermined,reverse_change_stated,1,"the geometric mean ratio (90% ci) for s-warfarin with and without ospemifene for c max and auc 0-inf was 0.97 (0.92-1.02) and 0.96 (0.91-1.02), respectively."
+warfarin,tegaserod,tegaserod->warfarin,undetermined,no_other_mention,0,
+warfarin,riociguat,riociguat->warfarin,undetermined,reverse_text_found,1,concomitant administration of riociguat and warfarin did not alter prothrombin time.
+warfarin,macitentan,macitentan->warfarin,undetermined,reverse_change_stated,2,pbpk modeling and simulations based analysis showed that a moderate dual inhibitor of cyp3a4 and cyp2c9 such as fluconazole (400 mg once daily) is predicted to increase macitentan exposure approximately 4-fold without relevant effect on the exposure to its active metabolite [see drug interactions (7.3) ] . figure effect of macitentan on other drugs warfarin:
+warfarin,belinostat,belinostat->warfarin,undetermined,no_other_mention,0,
+warfarin,empagliflozin,empagliflozin->warfarin,undetermined,reverse_text_found,13,"empagliflozin pharmacokinetics were similar with and without coadministration of metformin, glimepiride, pioglitazone, sitagliptin, linagliptin, warfarin, verapamil, ramipril, and simvastatin in healthy volunteers and with or without coadministration of hydrochlorothiazide and torsemide in patients with type 2 diabetes (see figure 1)."
+warfarin,lansoprazole,lansoprazole->warfarin,no_path,reverse_text_found,7,in a study of healthy subjects neither the pharmacokinetics of warfarin enantiomers nor prothrombin time were affected following single or multiple 60 mg doses of lansoprazole.
+warfarin,patiromer,patiromer->warfarin,undetermined,no_other_mention,0,
+warfarin,ixekizumab,ixekizumab->warfarin,undetermined,no_other_mention,0,
+warfarin,amlodipine,amlodipine->warfarin,undetermined,reverse_text_found,21,coadministration of amlodipine with warfarin did not change the warfarin prothrombin response time.
+warfarin,carvedilol,carvedilol->warfarin,undetermined,no_other_mention,0,
+warfarin,sevelamer,sevelamer->warfarin,undetermined,reverse_text_found,11,sevelamer carbonate has been studied in human drug-drug interaction studies (9.6 g once daily with a meal) with warfarin and digoxin.
+warfarin,zanubrutinib,zanubrutinib->warfarin,no_path,no_other_mention,0,
+warfarin,cenobamate,cenobamate->warfarin,no_path,no_other_mention,0,
+warfarin,lanthanum carbonate,lanthanum carbonate->warfarin,undetermined,reverse_text_found,3,"clinical studies have shown that lanthanum carbonate (three doses of 1,000 mg on the day prior to exposure and one dose of 1,000 mg on the day of co-administration) administered 30 minutes earlier did not alter the pharmacokinetics of oral warfarin (10 mg), digoxin (0.5 mg), or metoprolol (100 mg)."
+warfarin,citalopram,citalopram->warfarin,undetermined,reverse_text_found,3,patients receiving warfarin therapy should be carefully monitored when citalopram is initiated or discontinued.
+warfarin,elacestrant,warfarin->elacestrant,undetermined,no_other_mention,0,
+warfarin,elafibranor,elafibranor->warfarin,undetermined,no_other_mention,0,
+warfarin,fondaparinux,warfarin->fondaparinux,undetermined,reverse_text_found,2,"in addition, fondaparinux sodium neither influenced the pharmacodynamics of warfarin, acetylsalicylic acid, piroxicam, and digoxin, nor the pharmacokinetics of digoxin at steady state."
+warfarin,aliskiren,warfarin->aliskiren,undetermined,no_other_mention,0,
+warfarin,pioglitazone,pioglitazone->warfarin,no_path,reverse_change_stated,7,effect of pioglitazone coadministration on systemic exposure of other drugs coadministered drug pioglitazone dosage regimen (mg) * name and dose regimens change in auc † change in c max † 45 mg (n = 12) warfarin ‡ daily loading then maintenance doses based pt and inr values quick’s value = 35 ± 5% r-warfarin ↓ 3% r-warfarin ↓ 2% s-warfarin ↓ 1% s-warfarin ↑ 1% 45 mg (n = 12) digoxin 0.2 mg twice d
+warfarin,lenalidomide,warfarin->lenalidomide,undetermined,reverse_text_found,2,"expected changes in laboratory assessments of pt and inr were observed after warfarin administration, but these changes were not affected by concomitant lenalidomide administration."
+warfarin,treprostinil,treprostinil->warfarin,undetermined,reverse_text_found,9,impact of co-administered drugs on the systemic exposure of treprostinil 1 mg compared to orenitram administered alone warfarin:
+warfarin,quinapril,quinapril->warfarin,undetermined,no_other_mention,0,
+warfarin,tolvaptan,tolvaptan->warfarin,no_path,reverse_text_found,1,"other drugs co-administration of tolvaptan does not appear to alter the pharmacokinetics of warfarin, furosemide, hydrochlorothiazide, or amiodarone (or its active metabolite, desethylamiodarone) to a clinically significant degree."
+warfarin,cinacalcet,cinacalcet->warfarin,no_path,reverse_text_found,13,cinacalcet dosing regimen co-administered drug name and dose mean change in auc (0-inf) mean change in c max 30 mg twice daily for 8 days 25 mg warfarin * tablet † ↑1% for r-warfarin ↓1% for s-warfarin ↓10% for r-warfarin ↓12% for s-warfarin 90 mg daily for 7 days to cyp2d6 extensive metabolizers 50 mg desipramine † ↑264% ↑75% 90 mg daily for 5 days 2 mg midazolam † ↑5% ↓5% 25 or 100 mg single dos
+warfarin,pravastatin,pravastatin->warfarin,no_path,reverse_text_found,20,od = once daily pravastatin dosing regimen name and dose change in auc change in cmax 20 mg bid for 6 days warfarin 5 mg od for 6 days change in mean prothrombin time ↑17% ↑0.4 sec ↑15% 20 mg od for 9 days digoxin 0.2 mg od for 9 days ↑4.6% ↑5.3% 20 mg bid for 4 weeks 10 mg bid for 4 weeks 5 mg bid for 4 weeks antipyrine 1.2 g single dose ↑3% ↑1.6% ↑ less than 1% not reported 20 mg od for 4 days k
+warfarin,eszopiclone,eszopiclone->warfarin,undetermined,no_other_mention,0,
+warfarin,galantamine,galantamine->warfarin,undetermined,reverse_text_found,1,the protein binding of warfarin was unaffected by galantamine.
+warfarin,dofetilide,dofetilide->warfarin,undetermined,no_other_mention,0,
+warfarin,losartan,losartan->warfarin,undetermined,reverse_text_found,5,"no clinically significant drug interactions have been found in studies of losartan potassium with hydrochlorothiazide, digoxin, warfarin, cimetidine and phenobarbital."
+warfarin,varenicline,varenicline->warfarin,undetermined,reverse_text_found,8,"drug interaction studies were performed with varenicline and digoxin, warfarin, transdermal nicotine, bupropion, cimetidine and metformin."
+warfarin,sitagliptin,sitagliptin->warfarin,undetermined,reverse_text_found,5,effect of sitagliptin on systemic exposure of coadministered drugs coadministered drug dose of coadministered drug * dose of sitagliptin* geometric mean ratio (ratio with/without sitagliptin) no effect = 1.00 auc † c max digoxin 0.25 mg ‡ once daily for 10 days 100 mg ‡ once daily for 10 days digoxin 1.11 § 1.18 glyburide 1.25 mg 200 mg ‡ once daily for 6 days glyburide 1.09 1.01 simvastatin 20 mg
+warfarin,alprostadil,alprostadil->warfarin,undetermined,reverse_text_found,1,"aspirin, warfarin, digoxin, glyburide several drug-drug interaction studies have been conducted with alprostadil alone or in combination with aspirin, digoxin or warfarin in healthy volunteers and with glyburide in subjects with stable, non-insulin dependent diabetes mellitus."
+warfarin,olanzapine,olanzapine->warfarin,undetermined,reverse_change_stated,3,"may increase olanzapine levels; a lower dose of the olanzapine component of olanzapine and fluoxetine capsules should be considered (7.6) drugs that interfere with hemostasis : (e.g., nsaids, aspirin, warfarin, etc.):"
+warfarin,nilotinib,nilotinib->warfarin,undetermined,reverse_text_found,2,"no clinically significant differences in the pharmacokinetics of the following drugs were observed when used concomitantly with nilotinib: oral midazolam (cyp3a substrate), imatinib, or warfarin (cyp2c9 substrate)."
+warfarin,memantine,memantine->warfarin,undetermined,reverse_text_found,5,pharmacokinetic studies evaluated the potential of memantine for interaction with warfarin and bupropion.
+warfarin,valsartan,warfarin->valsartan,undetermined,reverse_text_found,2,"dedicated drug interaction studies demonstrated that coadministration of furosemide, warfarin, digoxin, carvedilol, a combination of levonorgestrel/ethinyl estradiol, amlodipine, omeprazole, hydrochlorothiazide (hctz), metformin, atorvastatin, and sildenafil, did not alter the systemic exposure to sacubitril, lbq657 or valsartan."
+warfarin,duloxetine,duloxetine->warfarin,no_path,reverse_change_stated,1,"examples nsaids, aspirin, warfarin inhibitors of cyp2d6 clinical impact concomitant use of duloxetine with cyp2d6 inhibitors increase auc of duloxetine."
+warfarin,letrozole,letrozole->warfarin,undetermined,no_other_mention,0,
+warfarin,repaglinide,repaglinide->warfarin,no_path,no_other_mention,0,
+warfarin,febuxostat,febuxostat->warfarin,no_path,reverse_text_found,14,no dose adjustment is necessary for warfarin when coadministered with febuxostat.
+warfarin,zaleplon,zaleplon->warfarin,undetermined,reverse_text_found,2,"zaleplon has been shown to have minimal effects on the kinetics of warfarin (both r- and s-forms), imipramine, ethanol, ibuprofen, diphenhydramine, thioridazine, and digoxin."
+warfarin,dexlansoprazole,dexlansoprazole->warfarin,undetermined,no_other_mention,0,
+warfarin,atorvastatin,atorvastatin->warfarin,no_path,reverse_text_found,1,"co-administered amlodipine does not affect the exposure to atorvastatin, digoxin, ethanol and the warfarin prothrombin response time."
+warfarin,rosiglitazone,rosiglitazone->warfarin,no_path,no_other_mention,0,
+warfarin,ustekinumab,ustekinumab->warfarin,undetermined,no_other_mention,0,
+warfarin,anastrozole,anastrozole->warfarin,undetermined,no_other_mention,0,
+warfarin,aripiprazole,aripiprazole->warfarin,undetermined,reverse_text_found,8,"in addition, no dosage adjustment is necessary for substrates of cyp2d6 (e.g., dextromethorphan, fluoxetine, paroxetine, or venlafaxine), cyp2c9 (e.g., warfarin), cyp2c19 (e.g., omeprazole, warfarin), or cyp3a4 (e.g., dextromethorphan) when coadministered with aripiprazole."
+warfarin,selegiline,selegiline->warfarin,undetermined,no_other_mention,0,
+zidovudine,crofelemer,crofelemer->zidovudine,undetermined,no_other_mention,0,
+zidovudine,itraconazole,itraconazole->zidovudine,undetermined,no_other_mention,0,
+zidovudine,posaconazole,posaconazole->zidovudine,undetermined,no_other_mention,0,
+zidovudine,rifabutin,zidovudine->rifabutin,undetermined,reverse_change_stated,5,"zidovudine 100 or 200 mg every four hours 300 or 450 mg once a day hiv infected patients (16) ↓ auc by 32%, ↓ cmax by 48%, because zidovudine levels remained within the therapeutic range during coadministration of rifabutin, dosage adjustments are not necessary."
+zidovudine,maraviroc,maraviroc->zidovudine,undetermined,reverse_change_stated,4,treatment-experienced subjects with virologic success by c min quartile (q1 to q4) 150 mg twice daily (with cyp3a inhibitors) 300 mg twice daily (without cyp3a inhibitors) n median c min % subjects with virologic success n median c min % subjects with virologic success placebo 160 - 30.6 35 - 28.6 q1 78 33 52.6 22 13 50.0 q2 77 87 63.6 22 29 68.2 q3 78 166 78.2 22 46 63.6 q4 78 279 74.4 22 97 68.2
+indinavir,voriconazole,indinavir->voriconazole,path_expected,reverse_text_found,19,other hiv protease inhibitors (cyp3a4 inhibition) in vivo studies showed no significant effects on indinavir exposure no dosage adjustment for indinavir when coadministered with voriconazole.
+indinavir,azithromycin,azithromycin->indinavir,undetermined,reverse_text_found,1,"when used in therapeutic doses, azithromycin had a modest effect on the pharmacokinetics of atorvastatin, carbamazepine, cetirizine, didanosine, efavirenz, fluconazole, indinavir, midazolam, rifabutin, sildenafil, theophylline (intravenous and oral), triazolam, trimethoprim/sulfamethoxazole or zidovudine."
+indinavir,posaconazole,posaconazole->indinavir,no_path,no_other_mention,0,
+indinavir,rifapentine,indinavir->rifapentine,undetermined,reverse_text_found,2,clearance of indinavir increased by 3-fold in the presence of rifapentine tablets while half-life did not change.
+indinavir,venlafaxine,indinavir->venlafaxine,no_path,reverse_change_stated,7,"in a study of 9 healthy volunteers, venlafaxine administered under steady-state conditions at 150 mg/day resulted in a 28% decrease in the auc of a single 800 mg oral dose of indinavir and a 36% decrease in indinavir c max ."
+levetiracetam,carbamazepine,levetiracetam->carbamazepine,undetermined,reverse_change_stated,5,"however, there was about a 22% increase of apparent clearance of levetiracetam when it was coadministered with an enzyme-inducing aed (e.g. carbamazepine)."
+levetiracetam,topiramate,levetiracetam->topiramate,undetermined,reverse_text_found,1,"levetiracetam had no effect on plasma concentrations of carbamazepine, valproate, topiramate, or lamotrigine."
+levetiracetam,lacosamide,lacosamide->levetiracetam,undetermined,no_other_mention,0,
+levetiracetam,probenecid,probenecid->levetiracetam,undetermined,reverse_text_found,7,the effect of levetiracetam on probenecid was not studied.
+crizotinib,esomeprazole,esomeprazole->crizotinib,undetermined,no_other_mention,0,
+rabeprazole,vismodegib,rabeprazole->vismodegib,undetermined,no_other_mention,0,
+rabeprazole,acalabrutinib,rabeprazole->acalabrutinib,undetermined,no_other_mention,0,
+rabeprazole,encorafenib,rabeprazole->encorafenib,undetermined,no_other_mention,0,
+rabeprazole,asciminib,rabeprazole->asciminib,undetermined,no_other_mention,0,
+rabeprazole,deucravacitinib,rabeprazole->deucravacitinib,undetermined,no_other_mention,0,
+rabeprazole,fruquintinib,rabeprazole->fruquintinib,undetermined,no_other_mention,0,
+rabeprazole,vimseltinib,rabeprazole->vimseltinib,undetermined,no_other_mention,0,
+rabeprazole,dordaviprone,rabeprazole->dordaviprone,undetermined,no_other_mention,0,
+rabeprazole,zongertinib,rabeprazole->zongertinib,no_path,no_other_mention,0,
+rabeprazole,clopidogrel,rabeprazole->clopidogrel,no_path,reverse_text_found,14,no dose adjustment of clopidogrel is necessary when administered with an approved dose of rabeprazole sodium.
+ziprasidone,ethinyl estradiol,ziprasidone->ethinyl estradiol,undetermined,no_other_mention,0,
+ziprasidone,levonorgestrel,ziprasidone->levonorgestrel,undetermined,no_other_mention,0,
+aspirin,dimethyl fumarate,aspirin->dimethyl fumarate,undetermined,no_other_mention,0,
+aspirin,vericiguat,aspirin->vericiguat,undetermined,reverse_text_found,1,drug interaction studies no clinically significant differences on bleeding time or platelet aggregation were observed when a single dose of vericiguat 15 mg was used concomitantly with 500 mg of aspirin.
+aspirin,vonoprazan,aspirin->vonoprazan,undetermined,no_other_mention,0,
+aspirin,alprostadil,alprostadil->aspirin,undetermined,reverse_text_found,1,"aspirin, warfarin, digoxin, glyburide several drug-drug interaction studies have been conducted with alprostadil alone or in combination with aspirin, digoxin or warfarin in healthy volunteers and with glyburide in subjects with stable, non-insulin dependent diabetes mellitus."
+aspirin,pemetrexed,aspirin->pemetrexed,undetermined,no_other_mention,0,
+tolterodine,vibegron,tolterodine->vibegron,undetermined,reverse_text_found,1,"no clinically significant differences in the pharmacokinetics of the following drugs were observed when used concomitantly with vibegron: tolterodine, tolterodine 5-hydroxy metabolite, metoprolol, combined oral contraceptive (ethinyl estradiol, levonorgestrel), or warfarin."
+tolterodine,ethinyl estradiol,tolterodine->ethinyl estradiol,undetermined,reverse_text_found,5,"7.3 other interactions no clinically relevant interactions have been observed when tolterodine was co-administered with warfarin, with a combined oral contraceptive drug containing ethinyl estradiol and levonorgestrel, or with diuretics [see clinical pharmacology (12.3) ]."
+tolterodine,levonorgestrel,tolterodine->levonorgestrel,undetermined,reverse_text_found,5,"7.3 other interactions no clinically relevant interactions have been observed when tolterodine was co-administered with warfarin, with a combined oral contraceptive drug containing ethinyl estradiol and levonorgestrel, or with diuretics [see clinical pharmacology (12.3) ]."
+atenolol,moxifloxacin,moxifloxacin->atenolol,undetermined,reverse_text_found,4,the mean c max of single dose atenolol decreased by about 10% following co-administration with a single dose of moxifloxacin.
+rituximab,venetoclax,rituximab->venetoclax,undetermined,no_other_mention,0,
+rituximab,cyclophosphamide,cyclophosphamide->rituximab,undetermined,reverse_text_found,1,"in patients with cll, rituximab did not alter systemic exposure to fludarabine or cyclophosphamide."
+rituximab,methotrexate,methotrexate->rituximab,undetermined,no_other_mention,0,
+voriconazole,relugolix,voriconazole->relugolix,undetermined,no_other_mention,0,
+voriconazole,micafungin,voriconazole->micafungin,undetermined,reverse_text_found,4,"7.2 effect of micafungin on other drugs cyp3a4 substrates there was no effect of single or multiple doses of micafungin on cyclosporine, tacrolimus, prednisolone, voriconazole and fluconazole pharmacokinetics."
+voriconazole,mycophenolic acid,voriconazole->mycophenolic acid,undetermined,reverse_text_found,10,"mycophenolic acid (udp-glucuronyl transferase substrate) voriconazole (200 mg every 12 hours × 5 days) had no significant effect on the c max and auc τ of mycophenolic acid and its major metabolite, mycophenolic acid glucuronide after administration of a 1 gram single oral dose of mycophenolate mofetil."
+vismodegib,itraconazole,itraconazole->vismodegib,undetermined,no_other_mention,0,
+vismodegib,fluconazole,fluconazole->vismodegib,undetermined,no_other_mention,0,
+ivacaftor,ciprofloxacin,ciprofloxacin->ivacaftor,no_path,reverse_text_found,6,7.3 ciprofloxacin co-administration of symdeko with ciprofloxacin had no significant effect on the exposure of tezacaftor or ivacaftor.
+azacitidine,venetoclax,azacitidine->venetoclax,undetermined,no_other_mention,0,
+gemcitabine,carboplatin,carboplatin->gemcitabine,undetermined,no_other_mention,0,
+aztreonam,daptomycin,aztreonam->daptomycin,undetermined,no_other_mention,0,
+avanafil,amlodipine,avanafil->amlodipine,undetermined,reverse_change_stated,2,"concomitant amlodipine was associated with 22% and 70% increases in avanafil c max and auc, respectively."
+elvitegravir,maraviroc,maraviroc->elvitegravir,undetermined,no_other_mention,0,
+enzalutamide,caffeine,enzalutamide->caffeine,no_path,no_other_mention,0,
+enzalutamide,relugolix,enzalutamide->relugolix,undetermined,no_other_mention,0,
+enzalutamide,rosuvastatin,enzalutamide->rosuvastatin,no_path,no_other_mention,0,
+enzalutamide,dextromethorphan,enzalutamide->dextromethorphan,no_path,no_other_mention,0,
+enzalutamide,pioglitazone,enzalutamide->pioglitazone,no_path,no_other_mention,0,
+teriflunomide,bupropion,teriflunomide->bupropion,no_path,no_other_mention,0,
+teriflunomide,metoprolol,teriflunomide->metoprolol,no_path,no_other_mention,0,
+teriflunomide,midazolam,teriflunomide->midazolam,no_path,no_other_mention,0,
+teriflunomide,omeprazole,teriflunomide->omeprazole,no_path,no_other_mention,0,
+teriflunomide,rifampin,rifampin->teriflunomide,no_path,reverse_text_found,8,"for other substrates of bcrp (e.g., mitoxantrone) and drugs in the oatp family (e.g., methotrexate, rifampin), especially hmg-co reductase inhibitors (e.g., atorvastatin, nateglinide, pravastatin, repaglinide, and simvastatin), consider reducing the dose of these drugs and monitor patients closely for signs and symptoms of increased exposures to the drugs while patients are taking teriflunomide [s"
+nelfinavir,crofelemer,crofelemer->nelfinavir,undetermined,no_other_mention,0,
+rasagiline,carbidopa,carbidopa->rasagiline,undetermined,reverse_text_found,2,"the use of selective mao-b inhibitors (e.g., rasagiline and selegiline) with carbidopa and levodopa extended-release capsules may be associated with orthostatic hypotension."
+rasagiline,opicapone,rasagiline->opicapone,undetermined,reverse_text_found,1,"no clinically significant differences in the pharmacokinetics of the following drugs for the treatment of parkinson’s disease were observed when administered concomitantly with opicapone: rasagiline, selegiline, pramipexole, ropinirole, or amantadine."
+rasagiline,levodopa,levodopa->rasagiline,undetermined,reverse_text_found,2,"the use of selective mao-b inhibitors (e.g., rasagiline and selegiline) with carbidopa and levodopa extended-release capsules may be associated with orthostatic hypotension."
+donepezil,risperidone,risperidone->donepezil,undetermined,no_other_mention,0,
+perampanel,levonorgestrel,levonorgestrel->perampanel,undetermined,reverse_change_stated,6,"dose adjustment of perampanel may be necessary ( 2.3 , 7.2 ) 7.1 contraceptives with concomitant use, perampanel at a dose of 12 mg per day reduced levonorgestrel exposure by approximately 40% [see clinical pharmacology (12.3) ]."
+zolmitriptan,acetaminophen,acetaminophen->zolmitriptan,undetermined,reverse_text_found,5,"however, zolmitriptan delayed the t max of acetaminophen by one hour."
+zolmitriptan,metoclopramide,metoclopramide->zolmitriptan,undetermined,no_other_mention,0,
+zolmitriptan,selegiline,selegiline->zolmitriptan,undetermined,no_other_mention,0,
+darifenacin,ethinyl estradiol,darifenacin->ethinyl estradiol,undetermined,no_other_mention,0,
+darifenacin,levonorgestrel,darifenacin->levonorgestrel,undetermined,no_other_mention,0,
+sildenafil,riociguat,riociguat->sildenafil,undetermined,reverse_text_found,4,"in an exploratory interaction study in 7 patients with pah on stable sildenafil treatment (20 mg three times a day), single doses of riociguat (0.5 mg and 1 mg sequentially) showed additive hemodynamic effects."
+sildenafil,amlodipine,sildenafil->amlodipine,undetermined,reverse_text_found,86,sildenafil monitor for hypotension when sildenafil is co-administered with amlodipine [ ].
+sildenafil,ethinyl estradiol,ethinyl estradiol->sildenafil,undetermined,no_other_mention,0,
+sildenafil,levonorgestrel,levonorgestrel->sildenafil,undetermined,no_other_mention,0,
+sildenafil,magnesium hydroxide,magnesium hydroxide->sildenafil,undetermined,no_other_mention,0,
+sildenafil,atorvastatin,atorvastatin->sildenafil,no_path,no_other_mention,0,
+apixaban,digoxin,apixaban->digoxin,undetermined,no_other_mention,0,
+apixaban,famotidine,famotidine->apixaban,undetermined,no_other_mention,0,
+apixaban,enoxaparin,enoxaparin->apixaban,undetermined,reverse_text_found,2,a 50% to 60% increase in anti-fxa activity was observed when apixaban was coadministered with enoxaparin or naproxen.
+apixaban,naproxen,apixaban->naproxen,undetermined,reverse_text_found,2,a 50% to 60% increase in anti-fxa activity was observed when apixaban was coadministered with enoxaparin or naproxen.
+bedaquiline,clofazimine,bedaquiline->clofazimine,undetermined,reverse_text_found,3,"in study 3, long-term coadministration of clofazimine and sirturo, as part of a combination therapy for up to 24 weeks, did not affect bedaquiline exposure."
+glycerol phenylbutyrate,celecoxib,glycerol phenylbutyrate->celecoxib,undetermined,reverse_text_found,4,"when 200 mg of celecoxib was orally administered with glycerol phenylbutyrate after multiple doses of glycerol phenylbutyrate (4 ml three times a day for 6 days) under fed conditions (a standard breakfast was consumed 5 minutes after celecoxib administration), the mean c max and auc for celecoxib were 13% and 8% lower than after administration of celecoxib alone."
+moxifloxacin,glyburide,moxifloxacin->glyburide,undetermined,reverse_text_found,3,"nonetheless, blood glucose levels were decreased slightly in patients taking glyburide and moxifloxacin in comparison to those taking glyburide alone, suggesting no interference by moxifloxacin on the activity of glyburide."
+moxifloxacin,morphine,morphine->moxifloxacin,undetermined,reverse_text_found,2,morphine no significant effect of morphine sulfate (a single 10 mg intramuscular dose) on the mean auc and cmax of moxifloxacin (400 mg single dose) was observed in a study of 20 healthy male and female volunteers.
+moxifloxacin,probenecid,probenecid->moxifloxacin,undetermined,reverse_text_found,1,probenecid probenecid (500 mg twice daily for two days) did not alter the renal clearance and total amount of moxifloxacin (400 mg single dose) excreted renally in a study of 12 healthy volunteers.
+moxifloxacin,ranitidine,ranitidine->moxifloxacin,undetermined,reverse_text_found,1,ranitidine no significant effect of ranitidine (150 mg twice daily for three days as pretreatment) on the pharmacokinetics of moxifloxacin (400 mg single dose) was detected in a study involving 10 healthy volunteers.
+pramlintide,acetaminophen,pramlintide->acetaminophen,undetermined,no_other_mention,0,
+141400,entecavir,141400->entecavir,undetermined,no_other_mention,0,
+everolimus,alpelisib,alpelisib->everolimus,undetermined,reverse_text_found,1,"no clinically significant differences in pharmacokinetics of the following drugs when coadministered with alpelisib: midazolam (a cyp3a substrate), repaglinide (a cyp2c8 substrate), warfarin (a cyp2c9 substrate), omeprazole (a cyp2c19 substrate), bupropion (a cyp2b6 substrate) and everolimus (a cyp3a and p-gp substrate)."
+levomilnacipran,carbamazepine,carbamazepine->levomilnacipran,undetermined,no_other_mention,0,
+levomilnacipran,alprazolam,alprazolam->levomilnacipran,undetermined,no_other_mention,0,
+dolutegravir,darunavir,darunavir->dolutegravir,no_path,reverse_text_found,18,"etravirine a ↓dolutegravir use of tivicay or tivicay pd with etravirine without coadministration of atazanavir/ritonavir, darunavir/ritonavir, or lopinavir/ritonavir is not recommended."
+riociguat,macitentan,macitentan->riociguat,undetermined,no_other_mention,0,
+riociguat,ethinyl estradiol,riociguat->ethinyl estradiol,undetermined,no_other_mention,0,
+riociguat,levonorgestrel,riociguat->levonorgestrel,undetermined,no_other_mention,0,
+riociguat,midazolam,riociguat->midazolam,undetermined,no_other_mention,0,
+bazedoxifene,atorvastatin,atorvastatin->bazedoxifene,undetermined,reverse_text_found,4,co-administration of bazedoxifene and atorvastatin decreased c max of atorvastatin by 14%.
+macitentan,rosuvastatin,macitentan->rosuvastatin,undetermined,no_other_mention,0,
+macitentan,ethinyl estradiol,macitentan->ethinyl estradiol,undetermined,no_other_mention,0,
+vortioxetine,diazepam,vortioxetine->diazepam,undetermined,no_other_mention,0,
+acebutolol,hydralazine,hydralazine->acebutolol,undetermined,no_other_mention,0,
+acebutolol,hydrochlorothiazide,hydrochlorothiazide->acebutolol,undetermined,reverse_text_found,2,digoxin and hydrochlorothiazide plasma levels were not affected by concomitant acebutolol administration.
+argatroban,erythromycin,erythromycin->argatroban,undetermined,reverse_text_found,2,"these data, together with the lack of effect of erythromycin (a potent cyp3a4/5 inhibitor) on argatroban pharmacokinetics, suggest that cyp3a4/5-mediated metabolism is not an important elimination pathway in vivo."
+empagliflozin,glimepiride,empagliflozin->glimepiride,undetermined,reverse_text_found,5,"empagliflozin pharmacokinetics were similar with and without coadministration of metformin, glimepiride, pioglitazone, sitagliptin, linagliptin, warfarin, verapamil, ramipril, and simvastatin in healthy volunteers and with or without coadministration of hydrochlorothiazide and torsemide in patients with type 2 diabetes (see figure 1)."
+empagliflozin,pioglitazone,empagliflozin->pioglitazone,undetermined,reverse_text_found,6,"empagliflozin pharmacokinetics were similar with and without coadministration of metformin, glimepiride, pioglitazone, sitagliptin, linagliptin, warfarin, verapamil, ramipril, and simvastatin in healthy volunteers and with or without coadministration of hydrochlorothiazide and torsemide in patients with type 2 diabetes (see figure 1)."
+empagliflozin,digoxin,empagliflozin->digoxin,undetermined,reverse_text_found,1,table 5 effect of linagliptin on systemic exposure of coadministered drugs coadministered drug dosing of coadministered drug a dosing of linagliptin a geometric mean ratio (ratio with/without coadministered drug) no effect = 1.0 auc c c max a multiple dose (steady-state) unless otherwise noted b single dose c auc = auc (inf) for single dose treatments and auc = auc (tau) for multiple dose treatmen
+empagliflozin,ramipril,empagliflozin->ramipril,undetermined,reverse_text_found,12,"empagliflozin pharmacokinetics were similar with and without coadministration of metformin, glimepiride, pioglitazone, sitagliptin, linagliptin, warfarin, verapamil, ramipril, and simvastatin in healthy volunteers and with or without coadministration of hydrochlorothiazide and torsemide in patients with type 2 diabetes (see figure 1)."
+empagliflozin,simvastatin,empagliflozin->simvastatin,undetermined,reverse_text_found,13,"empagliflozin pharmacokinetics were similar with and without coadministration of metformin, glimepiride, pioglitazone, sitagliptin, linagliptin, warfarin, verapamil, ramipril, and simvastatin in healthy volunteers and with or without coadministration of hydrochlorothiazide and torsemide in patients with type 2 diabetes (see figure 1)."
+empagliflozin,torsemide,empagliflozin->torsemide,undetermined,reverse_text_found,5,"empagliflozin pharmacokinetics were similar with and without coadministration of metformin, glimepiride, pioglitazone, sitagliptin, linagliptin, warfarin, verapamil, ramipril, and simvastatin in healthy volunteers and with or without coadministration of hydrochlorothiazide and torsemide in patients with type 2 diabetes (see figure 1)."
+empagliflozin,hydrochlorothiazide,empagliflozin->hydrochlorothiazide,undetermined,reverse_text_found,5,"empagliflozin pharmacokinetics were similar with and without coadministration of metformin, glimepiride, pioglitazone, sitagliptin, linagliptin, warfarin, verapamil, ramipril, and simvastatin in healthy volunteers and with or without coadministration of hydrochlorothiazide and torsemide in patients with type 2 diabetes (see figure 1)."
+empagliflozin,sitagliptin,empagliflozin->sitagliptin,undetermined,reverse_text_found,5,"empagliflozin pharmacokinetics were similar with and without coadministration of metformin, glimepiride, pioglitazone, sitagliptin, linagliptin, warfarin, verapamil, ramipril, and simvastatin in healthy volunteers and with or without coadministration of hydrochlorothiazide and torsemide in patients with type 2 diabetes (see figure 1)."
+empagliflozin,metformin,empagliflozin->metformin,undetermined,reverse_change_stated,1,"12.3 pharmacokinetics synjardy administration of 12.5 mg empagliflozin/1,000 mg metformin hcl under fed conditions resulted in a 9% decrease in auc and a 28% decrease in c max for empagliflozin, when compared to fasted conditions."
+eliglustat,ethinyl estradiol,eliglustat->ethinyl estradiol,undetermined,no_other_mention,0,
+eliglustat,norethindrone,eliglustat->norethindrone,undetermined,no_other_mention,0,
+decitabine,venetoclax,decitabine->venetoclax,undetermined,no_other_mention,0,
+mirtazapine,phenytoin,mirtazapine->phenytoin,undetermined,reverse_change_stated,17,"in healthy male patients (n=18), phenytoin (200 mg daily) increased mirtazapine (30 mg daily) clearance about 2-fold, resulting in a decrease in average plasma mirtazapine concentrations of 45%."
+lenvatinib,midazolam,lenvatinib->midazolam,undetermined,no_other_mention,0,
+acetaminophen,selinexor,acetaminophen->selinexor,undetermined,no_other_mention,0,
+acetaminophen,opicapone,acetaminophen->opicapone,undetermined,no_other_mention,0,
+acetaminophen,tizanidine,acetaminophen->tizanidine,undetermined,reverse_text_found,4,tizanidine delayed the t max of acetaminophen by 16 minutes.
+acetaminophen,exenatide,exenatide->acetaminophen,undetermined,reverse_text_found,2,"orally administered drugs (e.g., acetaminophen) clinical impact exenatide slows gastric emptying."
+ivabradine,metformin,ivabradine->metformin,no_path,reverse_change_stated,3,"the geometric mean (90% confidence interval [ci]) ratios of c max and auc inf of metformin, with and without ivabradine were 0.98 [0.83-1.15] and 1.02 [0.86-1.22], respectively."
+brexpiprazole,omeprazole,omeprazole->brexpiprazole,undetermined,no_other_mention,0,
+alirocumab,rosuvastatin,alirocumab->rosuvastatin,undetermined,no_other_mention,0,
+alirocumab,atorvastatin,alirocumab->atorvastatin,undetermined,no_other_mention,0,
+sonidegib,esomeprazole,esomeprazole->sonidegib,undetermined,no_other_mention,0,
+acarbose,rosiglitazone,acarbose->rosiglitazone,undetermined,no_other_mention,0,
+aripiprazole lauroxil,famotidine,famotidine->aripiprazole lauroxil,undetermined,no_other_mention,0,
+lansoprazole,futibatinib,lansoprazole->futibatinib,undetermined,no_other_mention,0,
+lansoprazole,quizartinib,lansoprazole->quizartinib,undetermined,no_other_mention,0,
+lansoprazole,clopidogrel,lansoprazole->clopidogrel,no_path,reverse_text_found,30,no dose adjustment of clopidogrel is necessary when administered with an approved dose of lansoprazole.
+lansoprazole,methotrexate,lansoprazole->methotrexate,no_path,reverse_change_stated,1,lansoprazole may increase serum levels of methotrexate. ( 7.6 ) 7.1 drugs with ph-dependent absorption kinetics lansoprazole causes long-lasting inhibition of gastric acid secretion.
+patiromer,amlodipine,patiromer->amlodipine,undetermined,no_other_mention,0,
+patiromer,clopidogrel,patiromer->clopidogrel,undetermined,no_other_mention,0,
+patiromer,cinacalcet,patiromer->cinacalcet,undetermined,no_other_mention,0,
+patiromer,furosemide,patiromer->furosemide,undetermined,no_other_mention,0,
+patiromer,metoprolol,patiromer->metoprolol,undetermined,no_other_mention,0,
+osimertinib,simvastatin,osimertinib->simvastatin,undetermined,no_other_mention,0,
+alectinib,posaconazole,posaconazole->alectinib,undetermined,no_other_mention,0,
+alectinib,esomeprazole,esomeprazole->alectinib,undetermined,no_other_mention,0,
+alectinib,rifampin,rifampin->alectinib,undetermined,no_other_mention,0,
+brivaracetam,levonorgestrel,brivaracetam->levonorgestrel,undetermined,reverse_text_found,5,"however, co-administration of brivaracetam oral solution 50 mg twice daily with an oral contraceptive containing ethinylestradiol (0.03 mg) and levonorgestrel (0.15 mg) did not significantly influence the pharmacokinetics of either substance."
+ixekizumab,caffeine,ixekizumab->caffeine,undetermined,no_other_mention,0,
+ixekizumab,midazolam,ixekizumab->midazolam,undetermined,no_other_mention,0,
+ixekizumab,omeprazole,ixekizumab->omeprazole,undetermined,no_other_mention,0,
+venetoclax,azithromycin,azithromycin->venetoclax,undetermined,no_other_mention,0,
+venetoclax,cytarabine,cytarabine->venetoclax,undetermined,no_other_mention,0,
+venetoclax,obinutuzumab,obinutuzumab->venetoclax,undetermined,no_other_mention,0,
+amlodipine,cimetidine,cimetidine->amlodipine,undetermined,reverse_text_found,19,"co-administered cimetidine, magnesium-and aluminum hydroxide antacids, sildenafil, and grapefruit juice have no impact on the exposure to amlodipine."
+amlodipine,digoxin,amlodipine->digoxin,undetermined,reverse_text_found,25,coadministration of amlodipine with digoxin did not change serum digoxin levels or digoxin renal clearance in normal volunteers.
+amlodipine,ethanol,amlodipine->ethanol,undetermined,reverse_text_found,1,"impact of amlodipine on other drugs co-administered amlodipine does not affect theexposure to atorvastatin, digoxin, ethanol and the warfarin prothrombinresponse time."
+amlodipine,dofetilide,amlodipine->dofetilide,undetermined,no_other_mention,0,
+amlodipine,atorvastatin,amlodipine->atorvastatin,undetermined,reverse_text_found,56,amlodipine and atorvastatin:
+pimavanserin,carbidopa,pimavanserin->carbidopa,undetermined,reverse_text_found,1,"there is no effect of pimavanserin on the pharmacokinetics of midazolam, a cyp3a4 substrate, or carbidopa/levodopa as shown in figure 2 ."
+pimavanserin,levodopa,pimavanserin->levodopa,undetermined,reverse_text_found,2,figure 2 effects of pimavanserin on the pharmacokinetics of other drugs *auc and c max depict levodopa levels.
+artemether,tafenoquine,tafenoquine->artemether,undetermined,reverse_text_found,1,"no clinically significant effects on tafenoquine pharmacokinetics were observed following coadministration with chloroquine, dihydroartemisinin-piperaquine, or artemether-lumefantrine in healthy subjects."
+butorphanol,sumatriptan,sumatriptan->butorphanol,undetermined,reverse_change_stated,1,"however, in another study in healthy volunteers, the pharmacokinetics of butorphanol were significantly altered (29% decrease in auc and 38% decreases in c max ) when a 1 mg dose of butorphanol tartrate nasal spray was administered 1 minute after a 20 mg dose of sumatriptan nasal spray. (the two drugs were administered in opposite nostrils.) when the butorphanol tartrate nasal spray was administer"
+rucaparib,rosuvastatin,rucaparib->rosuvastatin,undetermined,no_other_mention,0,
+azithromycin,efavirenz,azithromycin->efavirenz,undetermined,reverse_text_found,47,coadministration with efavirenz or fluconazole had a modest effect on the pharmacokinetics of azithromycin.
+azithromycin,fluconazole,azithromycin->fluconazole,undetermined,reverse_text_found,60,there was no significant pharmacokinetic interaction between fluconazole and azithromycin.
+ribociclib,fulvestrant,fulvestrant->ribociclib,undetermined,reverse_text_found,4,"additionally, the combination of ribociclib and fulvestrant resulted in tumor growth inhibition in an estrogen receptor positive breast cancer xenograft model."
+pregabalin,milnacipran,pregabalin->milnacipran,undetermined,no_other_mention,0,
+caffeine,tafenoquine,tafenoquine->caffeine,undetermined,no_other_mention,0,
+caffeine,abrocitinib,abrocitinib->caffeine,undetermined,no_other_mention,0,
+caffeine,leniolisib,leniolisib->caffeine,no_path,no_other_mention,0,
+caffeine,mavorixafor,mavorixafor->caffeine,undetermined,no_other_mention,0,
+caffeine,icotrokinra,caffeine->icotrokinra,undetermined,no_other_mention,0,
+caffeine,posaconazole,posaconazole->caffeine,no_path,no_other_mention,0,
+caffeine,armodafinil,armodafinil->caffeine,no_path,reverse_text_found,1,"however, in a clinical study using caffeine as a probe substrate, no significant effect on cyp1a2 activity was observed. • drugs metabolized by cyp2c19 in vitro data demonstrated that armodafinil is a reversible inhibitor of cyp2c19 activity."
+caffeine,ustekinumab,ustekinumab->caffeine,undetermined,no_other_mention,0,
+calcium carbonate,lusutrombopag,calcium carbonate->lusutrombopag,undetermined,no_other_mention,0,
+calcium carbonate,raloxifene,calcium carbonate->raloxifene,undetermined,no_other_mention,0,
+abacavir,methadone,methadone->abacavir,undetermined,reverse_change_stated,25,"in a trial of 11 hiv‑1–infected subjects receiving methadone‑maintenance therapy (40 mg and 90 mg daily), with 600 mg of abacavir twice daily (twice the currently recommended dose), oral methadone clearance increased 22% (90% ci:"
+midostaurin,dextromethorphan,midostaurin->dextromethorphan,undetermined,no_other_mention,0,
+midostaurin,digoxin,midostaurin->digoxin,undetermined,no_other_mention,0,
+capecitabine,trastuzumab,trastuzumab->capecitabine,undetermined,no_other_mention,0,
+capecitabine,ixabepilone,capecitabine->ixabepilone,undetermined,reverse_change_stated,2,"in patients with cancer who received ixabepilone (40 mg/m 2 ) in combination with capecitabine decreased (1000 mg/m 2 ), ixabepilone cmax decreased by 19% and capecitabine cmax decreased by 27%, and 5-fluorouracil auc increased by 14%; as compared to ixabepilone or capecitabine administered separately."
+efavirenz,pretomanid,pretomanid->efavirenz,undetermined,reverse_change_stated,2,co-administration of 200 mg qd of pretomanid with efavirenz 600 mg qd for 7 days resulted in a decrease of pretomanid mean auc by 35% and c max by 28%.
+efavirenz,abrocitinib,abrocitinib->efavirenz,undetermined,no_other_mention,0,
+lopinavir,pretomanid,lopinavir->pretomanid,undetermined,reverse_change_stated,1,"mean auc and c max of lopinavir were decreased by 14% and 17%, respectively, when given with pretomanid."
+budesonide,ethinyl estradiol,budesonide->ethinyl estradiol,undetermined,reverse_text_found,7,"budesonide does not affect the plasma levels of oral contraceptives (i.e., ethinyl estradiol)."
+letermovir,acyclovir,letermovir->acyclovir,undetermined,reverse_text_found,1,"7.4 drugs without clinically significant interactions with prevymis no clinically significant interactions were observed in adult clinical drug-drug interaction studies of letermovir and acyclovir, digoxin, mycophenolate mofetil, fluconazole, itraconazole, posaconazole, ethinyl estradiol, and levonorgestrel."
+letermovir,digoxin,letermovir->digoxin,undetermined,reverse_text_found,1,"7.4 drugs without clinically significant interactions with prevymis no clinically significant interactions were observed in adult clinical drug-drug interaction studies of letermovir and acyclovir, digoxin, mycophenolate mofetil, fluconazole, itraconazole, posaconazole, ethinyl estradiol, and levonorgestrel."
+semaglutide,omeprazole,omeprazole->semaglutide,undetermined,no_other_mention,0,
+ertugliflozin,glimepiride,ertugliflozin->glimepiride,undetermined,reverse_text_found,1,"ertugliflozin pharmacokinetics were similar with and without coadministration of metformin, glimepiride, sitagliptin, and simvastatin in healthy subjects (see figure 1 )."
+ertugliflozin,simvastatin,ertugliflozin->simvastatin,undetermined,reverse_text_found,1,"ertugliflozin pharmacokinetics were similar with and without coadministration of metformin, glimepiride, sitagliptin, and simvastatin in healthy subjects (see figure 1 )."
+ertugliflozin,sitagliptin,ertugliflozin->sitagliptin,undetermined,reverse_text_found,8,"administration of steglujan with food decreased ertugliflozin c max by 29% and had no meaningful effect on ertugliflozin auc inf , and on sitagliptin auc inf and c max ."
+ertugliflozin,metformin,ertugliflozin->metformin,undetermined,reverse_text_found,10,effects of ertugliflozin on the pharmacokinetics of other drugs figure 1 figure 2 metformin hydrochloride table 4:
+captopril,furosemide,furosemide->captopril,undetermined,no_other_mention,0,
+carbamazepine,selinexor,carbamazepine->selinexor,undetermined,no_other_mention,0,
+carbamazepine,gabapentin,gabapentin->carbamazepine,undetermined,reverse_text_found,2,"likewise, gabapentin pharmacokinetics were unaltered by carbamazepine administration."
+carbamazepine,citalopram,citalopram->carbamazepine,undetermined,reverse_change_stated,3,"although trough citalopram plasma levels were unaffected, given the enzyme-inducing properties of carbamazepine, the possibility that carbamazepine might increase the clearance of citalopram should be considered if the two drugs are coadministered."
+carbamazepine,milnacipran,carbamazepine->milnacipran,undetermined,reverse_text_found,1,no changes were observed in the pharmacokinetics of carbamazepine or its epoxide metabolite due to co-administration with milnacipran hydrochloride.
+carbidopa,istradefylline,istradefylline->carbidopa,undetermined,no_other_mention,0,
+cannabidiol,fenfluramine,fenfluramine->cannabidiol,undetermined,reverse_change_stated,1,"coadministration of a single 0.35 mg/kg dose of fintepla with repeated doses of cannabidiol increased the auc 0-inf of fenfluramine by 59% and the c max by 10%, and decreased the auc 0-inf of norfenfluramine by 22% and the c max by 33%, as compared to fintepla administered alone."
+baricitinib,cyclosporine,cyclosporine->baricitinib,no_path,no_other_mention,0,
+baricitinib,digoxin,baricitinib->digoxin,no_path,no_other_mention,0,
+baricitinib,simvastatin,baricitinib->simvastatin,no_path,no_other_mention,0,
+baricitinib,ethinyl estradiol,baricitinib->ethinyl estradiol,undetermined,no_other_mention,0,
+baricitinib,fluconazole,fluconazole->baricitinib,no_path,no_other_mention,0,
+baricitinib,levonorgestrel,baricitinib->levonorgestrel,undetermined,no_other_mention,0,
+baricitinib,methotrexate,baricitinib->methotrexate,no_path,reverse_change_stated,1,"exposure changes of baricitinib following co-administration with cyp inhibitors or inducers, transporter inhibitors, as well as methotrexate and the proton pump inhibitor, omeprazole, are shown in figure 3 ."
+baricitinib,rifampin,rifampin->baricitinib,no_path,no_other_mention,0,
+encorafenib,oxaliplatin,encorafenib->oxaliplatin,undetermined,no_other_mention,0,
+encorafenib,irinotecan,encorafenib->irinotecan,undetermined,no_other_mention,0,
+binimetinib,midazolam,binimetinib->midazolam,undetermined,no_other_mention,0,
+elagolix,rosuvastatin,rosuvastatin->elagolix,no_path,reverse_text_found,3,"no clinically significant changes in elagolix exposures were observed when elagolix 300 mg twice daily was co-administered with rosuvastatin (20 mg once daily), sertraline (25 mg once daily), or fluconazole (200 mg single dose)."
+elagolix,sertraline,sertraline->elagolix,no_path,reverse_text_found,3,"no clinically significant changes in sertraline, fluconazole, bupropion, or transdermal patch e2/neta 0.51/4.8 mg exposures were observed when co-administered with elagolix 300 mg twice daily."
+elagolix,fluconazole,fluconazole->elagolix,no_path,reverse_text_found,3,"no clinically significant changes in sertraline, fluconazole, bupropion, or transdermal patch e2/neta 0.51/4.8 mg exposures were observed when co-administered with elagolix 300 mg twice daily."
+tafenoquine,desipramine,tafenoquine->desipramine,undetermined,no_other_mention,0,
+tafenoquine,flurbiprofen,tafenoquine->flurbiprofen,undetermined,no_other_mention,0,
+tafenoquine,midazolam,tafenoquine->midazolam,undetermined,no_other_mention,0,
+tafenoquine,lumefantrine,tafenoquine->lumefantrine,undetermined,reverse_text_found,1,"no clinically significant effects on tafenoquine pharmacokinetics were observed following coadministration with chloroquine, dihydroartemisinin-piperaquine, or artemether-lumefantrine in healthy subjects."
+stiripentol,fenfluramine,fenfluramine->stiripentol,undetermined,reverse_change_stated,2,"if coadministration is necessary, consider a fintepla dosage increase. ( 7.1 ) 7.1 effect of other drugs on fintepla stiripentol plus clobazam coadministration of fintepla with stiripentol plus clobazam, with or without valproate, increases fenfluramine plasma concentrations [see clinical pharmacology (12.3) ]."
+lusutrombopag,cyclosporine,cyclosporine->lusutrombopag,undetermined,no_other_mention,0,
+lusutrombopag,midazolam,lusutrombopag->midazolam,undetermined,no_other_mention,0,
+doravirine,pantoprazole,pantoprazole->doravirine,undetermined,reverse_text_found,4,"17 0.68 (0.58, 0.80) 0.86 (0.77, 0.97) 0.50 (0.39, 0.64) based on drug interaction studies conducted with doravirine, no clinically significant drug interactions have been observed following the co-administration of doravirine and the following drugs: dolutegravir, ritonavir, tdf, lamivudine, elbasvir and grazoprevir, ledipasvir and sofosbuvir, ketoconazole, aluminum hydroxide/magnesium hydroxide/"
+doravirine,ethinyl estradiol,doravirine->ethinyl estradiol,undetermined,reverse_text_found,4,"17 0.68 (0.58, 0.80) 0.86 (0.77, 0.97) 0.50 (0.39, 0.64) based on drug interaction studies conducted with doravirine, no clinically significant drug interactions have been observed following the co-administration of doravirine and the following drugs: dolutegravir, ritonavir, tdf, lamivudine, elbasvir and grazoprevir, ledipasvir and sofosbuvir, ketoconazole, aluminum hydroxide/magnesium hydroxide/"
+doravirine,ketoconazole,ketoconazole->doravirine,undetermined,reverse_text_found,5,bid = twice daily azole antifungal agents ketoconazole changes in doravirine pharmacokinetic values are not clinically relevant.
+doravirine,levonorgestrel,doravirine->levonorgestrel,undetermined,reverse_text_found,4,"17 0.68 (0.58, 0.80) 0.86 (0.77, 0.97) 0.50 (0.39, 0.64) based on drug interaction studies conducted with doravirine, no clinically significant drug interactions have been observed following the co-administration of doravirine and the following drugs: dolutegravir, ritonavir, tdf, lamivudine, elbasvir and grazoprevir, ledipasvir and sofosbuvir, ketoconazole, aluminum hydroxide/magnesium hydroxide/"
+doravirine,magnesium hydroxide,magnesium hydroxide->doravirine,undetermined,reverse_text_found,3,"17 0.68 (0.58, 0.80) 0.86 (0.77, 0.97) 0.50 (0.39, 0.64) based on drug interaction studies conducted with doravirine, no clinically significant drug interactions have been observed following the co-administration of doravirine and the following drugs: dolutegravir, ritonavir, tdf, lamivudine, elbasvir and grazoprevir, ledipasvir and sofosbuvir, ketoconazole, aluminum hydroxide/magnesium hydroxide/"
+doravirine,metformin,doravirine->metformin,undetermined,reverse_text_found,4,"17 0.68 (0.58, 0.80) 0.86 (0.77, 0.97) 0.50 (0.39, 0.64) based on drug interaction studies conducted with doravirine, no clinically significant drug interactions have been observed following the co-administration of doravirine and the following drugs: dolutegravir, ritonavir, tdf, lamivudine, elbasvir and grazoprevir, ledipasvir and sofosbuvir, ketoconazole, aluminum hydroxide/magnesium hydroxide/"
+doravirine,midazolam,doravirine->midazolam,undetermined,reverse_text_found,3,"17 0.68 (0.58, 0.80) 0.86 (0.77, 0.97) 0.50 (0.39, 0.64) based on drug interaction studies conducted with doravirine, no clinically significant drug interactions have been observed following the co-administration of doravirine and the following drugs: dolutegravir, ritonavir, tdf, lamivudine, elbasvir and grazoprevir, ledipasvir and sofosbuvir, ketoconazole, aluminum hydroxide/magnesium hydroxide/"
+doravirine,atorvastatin,doravirine->atorvastatin,undetermined,reverse_text_found,4,"17 0.68 (0.58, 0.80) 0.86 (0.77, 0.97) 0.50 (0.39, 0.64) based on drug interaction studies conducted with doravirine, no clinically significant drug interactions have been observed following the co-administration of doravirine and the following drugs: dolutegravir, ritonavir, tdf, lamivudine, elbasvir and grazoprevir, ledipasvir and sofosbuvir, ketoconazole, aluminum hydroxide/magnesium hydroxide/"
+doravirine,ritonavir,ritonavir->doravirine,undetermined,reverse_text_found,4,"15 1.03 (0.94, 1.14) 0.97 (0.87, 1.08) 0.98 (0.88, 1.10) hiv antiviral agents ritonavir , a single doravirine 50 mg dose (0.5 times the recommended approved dose) was administered."
+sarecycline,ethinyl estradiol,sarecycline->ethinyl estradiol,undetermined,no_other_mention,0,
+baloxavir marboxil,oseltamivir,oseltamivir->baloxavir marboxil,undetermined,reverse_text_found,1,"no clinically significant changes in the pharmacokinetics of the following drugs were observed when coadministered with baloxavir marboxil: midazolam (cyp3a4 substrate), digoxin (p-gp substrate), rosuvastatin (bcrp substrate), or oseltamivir."
+baloxavir marboxil,itraconazole,itraconazole->baloxavir marboxil,undetermined,no_other_mention,0,
+baloxavir marboxil,probenecid,probenecid->baloxavir marboxil,undetermined,no_other_mention,0,
+clarithromycin,selinexor,clarithromycin->selinexor,undetermined,no_other_mention,0,
+clarithromycin,fluconazole,fluconazole->clarithromycin,no_path,reverse_text_found,8,no dosage adjustment of clarithromycin is necessary when coadministered with fluconazole.
+erdafitinib,metformin,erdafitinib->metformin,undetermined,no_other_mention,0,
+erdafitinib,midazolam,erdafitinib->midazolam,undetermined,no_other_mention,0,
+clobazam,fenfluramine,fenfluramine->clobazam,undetermined,reverse_change_stated,2,"if coadministration is necessary, consider a fintepla dosage increase. ( 7.1 ) 7.1 effect of other drugs on fintepla stiripentol plus clobazam coadministration of fintepla with stiripentol plus clobazam, with or without valproate, increases fenfluramine plasma concentrations [see clinical pharmacology (12.3) ]."
+sevelamer,digoxin,sevelamer->digoxin,undetermined,reverse_text_found,12,sevelamer carbonate has been studied in human drug-drug interaction studies (9.6 g once daily with a meal) with warfarin and digoxin.
+sevelamer,enalapril,sevelamer->enalapril,undetermined,reverse_text_found,8,"sevelamer hydrochloride, which contains the same active moiety as sevelamer carbonate, has been studied in human drug-drug interaction studies (2.4-2.8 g single dose or three times daily with meals or two times daily without meals) with ciprofloxacin, digoxin, enalapril, iron, metoprolol, mycophenolate mofetil and warfarin."
+sevelamer,metoprolol,sevelamer->metoprolol,undetermined,reverse_text_found,8,"sevelamer hydrochloride, which contains the same active moiety as sevelamer carbonate, has been studied in human drug-drug interaction studies (2.4-2.8 g single dose or three times daily with meals or two times daily without meals) with ciprofloxacin, digoxin, enalapril, iron, metoprolol, mycophenolate mofetil and warfarin."
+darolutamide,midazolam,darolutamide->midazolam,no_path,reverse_change_stated,1,"cyp3a4 substrates concomitant use of darolutamide decreased the mean auc and c max of midazolam (cyp3a4 substrate) by 29% and 32%, respectively."
+darolutamide,docetaxel,docetaxel->darolutamide,path_expected,reverse_text_found,2,docetaxel administration of darolutamide in combination with docetaxel resulted in no clinically relevant changes in the pharmacokinetics of docetaxel in mcspc patients.
+pretomanid,midazolam,pretomanid->midazolam,undetermined,reverse_text_found,1,"co-administration of 400 mg (twice the approved recommended dosage) qd pretomanid for 14 days and a single 2 mg oral dose of midazolam on day 14 resulted in a decrease in midazolam mean auc by 15% and c max by 16%, and an increase in 1-hydroxy midazolam mean auc by 14% and c max by 5%."
+pretomanid,ritonavir,ritonavir->pretomanid,undetermined,reverse_text_found,2,"lopinavir/ritonavir can be co-administered with the combination regimen of pretomanid tablets, bedaquiline, and linezolid."
+lefamulin,digoxin,lefamulin->digoxin,undetermined,no_other_mention,0,
+lefamulin,midazolam,lefamulin->midazolam,undetermined,reverse_change_stated,1,"monitor for reduced efficacy. ( 7.1 ) strong cyp3a inhibitors or p-gp inhibitors avoid xenleta. ( 7.1 ) moderate cyp3a inhibitors or p-gp inhibitors monitor for adverse reactions. ( 7.1 ) cyp3a substrates that prolong the qt interval concomitant use is contraindicated. ( 4.2 , 7.2 ) midazolam and other sensitive cyp3a substrates monitor for adverse reactions. ( 7.2 ) 7.1 effect of other drugs on x"
+istradefylline,levodopa,istradefylline->levodopa,undetermined,no_other_mention,0,
+trastuzumab,cisplatin,trastuzumab->cisplatin,undetermined,no_other_mention,0,
+trastuzumab,paclitaxel,trastuzumab->paclitaxel,undetermined,no_other_mention,0,
+lasmiditan,topiramate,lasmiditan->topiramate,undetermined,reverse_text_found,1,"clinical studies of lasmiditan with sumatriptan, propranolol, or topiramate did not show any significant drug interaction potential."
+lasmiditan,propranolol,lasmiditan->propranolol,undetermined,reverse_text_found,1,"clinical studies of lasmiditan with sumatriptan, propranolol, or topiramate did not show any significant drug interaction potential."
+zanubrutinib,rosuvastatin,zanubrutinib->rosuvastatin,no_path,no_other_mention,0,
+cefiderocol,rosuvastatin,cefiderocol->rosuvastatin,undetermined,no_other_mention,0,
+cefiderocol,furosemide,cefiderocol->furosemide,undetermined,no_other_mention,0,
+cefiderocol,metformin,cefiderocol->metformin,undetermined,no_other_mention,0,
+lumateperone,midazolam,lumateperone->midazolam,undetermined,no_other_mention,0,
+rimegepant,sumatriptan,rimegepant->sumatriptan,undetermined,reverse_text_found,1,"no significant pharmacokinetic interactions were observed when rimegepant was concomitantly administered with oral contraceptives (norelgestromin, ethinyl estradiol), midazolam (a sensitive cyp3a4 substrate), metformin (a mate1 substrate), or sumatriptan [see clinical pharmacology (12.2) ]."
+rimegepant,metformin,rimegepant->metformin,undetermined,reverse_text_found,1,"in a dedicated interaction study, concomitant administration of 75 mg rimegepant at steady state with metformin, a mate1 transporter substrate, at steady state resulted in no clinically significant impact on either metformin pharmacokinetics or on glucose utilization."
+rimegepant,midazolam,rimegepant->midazolam,undetermined,no_other_mention,0,
+bempedoic acid,metformin,bempedoic acid->metformin,undetermined,no_other_mention,0,
+ozanimod,itraconazole,itraconazole->ozanimod,undetermined,no_other_mention,0,
+ozanimod,cyclosporine,cyclosporine->ozanimod,undetermined,no_other_mention,0,
+ozanimod,ethinyl estradiol,ozanimod->ethinyl estradiol,undetermined,no_other_mention,0,
+ozanimod,norethindrone,ozanimod->norethindrone,undetermined,no_other_mention,0,
+ozanimod,pseudoephedrine,ozanimod->pseudoephedrine,undetermined,no_other_mention,0,
+bexarotene,carboplatin,bexarotene->carboplatin,undetermined,reverse_change_stated,6,the co-administration of paclitaxel (200 mg/m 2 iv dose over 3 hours) plus carboplatin (at a dose expected to achieve an auc of 6 mg●min/ml) with targretin (400 mg/m 2 orally once daily) increased the exposure to bexarotene (auc 0-24 and c max ) by 2-fold compared to targretin alone.
+bexarotene,atorvastatin,atorvastatin->bexarotene,undetermined,reverse_change_stated,3,the exposure (auc) to atorvastatin (a substrate for cyp3a4) decreased by half when atorvastatin was coadministered with bexarotene (400 mg/m 2 orally once daily).
+lanthanum carbonate,digoxin,lanthanum carbonate->digoxin,undetermined,reverse_text_found,3,"clinical studies have shown that lanthanum carbonate (three doses of 1,000 mg on the day prior to exposure and one dose of 1,000 mg on the day of co-administration) administered 30 minutes earlier did not alter the pharmacokinetics of oral warfarin (10 mg), digoxin (0.5 mg), or metoprolol (100 mg)."
+lanthanum carbonate,metoprolol,lanthanum carbonate->metoprolol,undetermined,reverse_text_found,3,"clinical studies have shown that lanthanum carbonate (three doses of 1,000 mg on the day prior to exposure and one dose of 1,000 mg on the day of co-administration) administered 30 minutes earlier did not alter the pharmacokinetics of oral warfarin (10 mg), digoxin (0.5 mg), or metoprolol (100 mg)."
+pemigatinib,esomeprazole,esomeprazole->pemigatinib,undetermined,no_other_mention,0,
+pemigatinib,metformin,pemigatinib->metformin,undetermined,no_other_mention,0,
+pemigatinib,ranitidine,ranitidine->pemigatinib,undetermined,no_other_mention,0,
+tucatinib,omeprazole,omeprazole->tucatinib,no_path,no_other_mention,0,
+capmatinib,midazolam,capmatinib->midazolam,no_path,no_other_mention,0,
+opicapone,quinidine,quinidine->opicapone,undetermined,no_other_mention,0,
+ripretinib,pantoprazole,pantoprazole->ripretinib,undetermined,no_other_mention,0,
+selpercatinib,metformin,selpercatinib->metformin,no_path,no_other_mention,0,
+selpercatinib,rifampin,rifampin->selpercatinib,no_path,reverse_text_found,1,coadministration of multiple doses of rifampin (strong cyp3a inducer) decreased the selpercatinib auc 0-inf by 87% and c max by 70%.
+risdiplam,omeprazole,omeprazole->risdiplam,undetermined,reverse_text_found,1,the effect of omeprazole (an acid-reducing agent/proton pump inhibitor) on risdiplam pharmacokinetics was investigated in healthy subjects.
+fludarabine,nelarabine,fludarabine->nelarabine,undetermined,no_other_mention,0,
+vibegron,diltiazem,diltiazem->vibegron,undetermined,no_other_mention,0,
+vibegron,ketoconazole,ketoconazole->vibegron,undetermined,no_other_mention,0,
+vibegron,rifampin,rifampin->vibegron,undetermined,no_other_mention,0,
+relugolix,rosuvastatin,relugolix->rosuvastatin,undetermined,reverse_text_found,1,"no clinically significant differences in the pharmacokinetics of midazolam (sensitive cyp3a substrate), rosuvastatin (bcrp substrate), or dabigatran etexilate (p-gp substrate) were observed upon co-administration with relugolix."
+relugolix,midazolam,relugolix->midazolam,undetermined,reverse_text_found,1,"no clinically significant differences in the pharmacokinetics of midazolam (sensitive cyp3a substrate), rosuvastatin (bcrp substrate), or dabigatran etexilate (p-gp substrate) were observed upon co-administration with relugolix."
+relugolix,atorvastatin,atorvastatin->relugolix,undetermined,no_other_mention,0,
+vericiguat,28004,28004->vericiguat,undetermined,no_other_mention,0,
+vericiguat,ketoconazole,ketoconazole->vericiguat,undetermined,no_other_mention,0,
+vericiguat,6693,6693->vericiguat,undetermined,no_other_mention,0,
+vericiguat,midazolam,vericiguat->midazolam,undetermined,no_other_mention,0,
+vericiguat,rifampin,rifampin->vericiguat,undetermined,no_other_mention,0,
+tepotinib,metformin,tepotinib->metformin,undetermined,no_other_mention,0,
+2478646,rosuvastatin,2478646->rosuvastatin,undetermined,no_other_mention,0,
+2478646,simvastatin,2478646->simvastatin,undetermined,no_other_mention,0,
+2478646,atorvastatin,2478646->atorvastatin,undetermined,no_other_mention,0,
+trilaciclib,itraconazole,itraconazole->trilaciclib,undetermined,no_other_mention,0,
+trilaciclib,topotecan,trilaciclib->topotecan,undetermined,no_other_mention,0,
+trilaciclib,midazolam,trilaciclib->midazolam,undetermined,no_other_mention,0,
+trilaciclib,rifampin,rifampin->trilaciclib,undetermined,no_other_mention,0,
+felbamate,lamotrigine,felbamate->lamotrigine,undetermined,reverse_text_found,15,"drug drug plasma concentration with adjunctive lamotrigine 3 lamotrigine plasma concentration with adjunctive drugs 4 oral contraceptives (e.g., ethinylestradiol/levonorgestrel) 5 ↔ 6 ↓ aripiprazole not assessed ↔ 7 atazanavir/ritonavir ↔ 8 ↓ bupropion not assessed ↔ carbamazepine ↔ ↓ carbamazepine epoxide 9 ? felbamate not assessed ↔ gabapentin not assessed ↔ lacosamide not assessed ↔ levetiracet"
+felbamate,ethinyl estradiol,felbamate->ethinyl estradiol,undetermined,reverse_text_found,5,"a group of 24 nonsmoking, healthy white female volunteers established on an oral contraceptive regimen containing 30 µg ethinyl estradiol and 75 µg gestodene for at least 3 months received 2400 mg/day of felbamate from midcycle (day 15) to midcycle (day 14) of two consecutive oral contraceptive cycles."
+formoterol,ciclesonide,formoterol->ciclesonide,undetermined,reverse_text_found,1,"7 drug interactions in clinical studies, concurrent administration of ciclesonide and other drugs commonly used in the treatment of asthma (albuterol, formoterol) had no effect on pharmacokinetics of des-ciclesonide [see clinical pharmacology ( 12.3 )] ."
+bevacizumab,carboplatin,bevacizumab->carboplatin,undetermined,reverse_text_found,1,"7 drug interactions effects of mvasi on other drugs no clinically meaningful effect on the pharmacokinetics of irinotecan or its active metabolite sn38, interferon-alfa, carboplatin or paclitaxel was observed when bevacizumab was administered in combination with these drugs; however, 3 of the 8 patients receiving bevacizumab with paclitaxel and carboplatin had lower paclitaxel exposure after four "
+bevacizumab,irinotecan,bevacizumab->irinotecan,undetermined,reverse_text_found,1,"7 drug interactions effects of mvasi on other drugs no clinically meaningful effect on the pharmacokinetics of irinotecan or its active metabolite sn38, interferon-alfa, carboplatin or paclitaxel was observed when bevacizumab was administered in combination with these drugs; however, 3 of the 8 patients receiving bevacizumab with paclitaxel and carboplatin had lower paclitaxel exposure after four "
+cimetidine,elacestrant,cimetidine->elacestrant,undetermined,no_other_mention,0,
+cimetidine,sebetralstat,cimetidine->sebetralstat,undetermined,no_other_mention,0,
+cimetidine,oxcarbazepine,cimetidine->oxcarbazepine,undetermined,no_other_mention,0,
+cimetidine,risperidone,cimetidine->risperidone,undetermined,reverse_text_found,27,"cimetidine and ranitidine increased the bioavailability of oral risperidone by 64% and 26%, respectively."
+cimetidine,sertraline,cimetidine->sertraline,no_path,reverse_text_found,20,"cimetidine in a study assessing disposition of sertraline (100 mg) on the second of 8 days of cimetidine administration (800 mg daily), there were significant increases in sertraline mean auc (50%), c max (24%) and half-life (26%) compared to the placebo group."
+cimetidine,venlafaxine,cimetidine->venlafaxine,no_path,reverse_text_found,10,avoid maoi’s 14 days before starting venlafaxine and 7 days after stopping venlafaxine (5.2). • cimetidine:
+cimetidine,zonisamide,cimetidine->zonisamide,undetermined,no_other_mention,0,
+cimetidine,fluconazole,cimetidine->fluconazole,no_path,reverse_text_found,5,"after the administration of cimetidine, there was a significant decrease in fluconazole auc and cmax."
+cimetidine,fosfomycin,cimetidine->fosfomycin,undetermined,reverse_text_found,6,cimetidine does not affect the pharmacokinetics of fosfomycin when coadministered with fosfomycin tromethamine.
+cimetidine,lorazepam,cimetidine->lorazepam,undetermined,no_other_mention,0,
+cimetidine,metformin,metformin->cimetidine,path_expected,reverse_change_stated,30,"consider more frequent monitoring. • drugs that reduce metformin clearance (such as ranolazine, vandetanib, dolutegravir, and cimetidine) may increase the accumulation of metformin."
+cimetidine,famciclovir,cimetidine->famciclovir,undetermined,reverse_text_found,1,"clinical interaction studies of famciclovir with cimetidine and promethazine, in vitro inhibitors of aldehyde oxidase, did not show relevant effects on the formation of penciclovir."
+cimetidine,letrozole,cimetidine->letrozole,undetermined,no_other_mention,0,
+cimetidine,atorvastatin,cimetidine->atorvastatin,no_path,no_other_mention,0,
+gabapentin,lacosamide,lacosamide->gabapentin,undetermined,no_other_mention,0,
+gabapentin,morphine,gabapentin->morphine,undetermined,reverse_change_stated,19,"morphine literature article reported that when a 60 mg controlled-release morphine capsule was administered 2 hours prior to a 600 mg gabapentin (n=12), mean gabapentin auc increased by 44% compared to gabapentin administered without morphine."
+sotorasib,itraconazole,itraconazole->sotorasib,no_path,no_other_mention,0,
+sotorasib,rifampin,rifampin->sotorasib,no_path,reverse_text_found,1,coadministration of repeat doses of rifampin (a strong cyp3a4 inducer) with a single dose of lumakras decreased sotorasib c max by 35% and auc by 51%.
+ciprofloxacin,metronidazole,metronidazole->ciprofloxacin,undetermined,no_other_mention,0,
+cisplatin,pemetrexed,cisplatin->pemetrexed,undetermined,reverse_text_found,3,no clinically significant differences in the pharmacokinetics of the following drugs were observed when used concomitantly with pemetrexed: cisplatin.
+citalopram,digoxin,digoxin->citalopram,undetermined,reverse_text_found,1,"drug-drug interactions based on literature reports no significant changes in digoxin exposure were reported when digoxin was co-administered with the following drugs: alfuzosin, aliskiren, amlodipine, aprepitant, argatroban, aspirin, atorvastatin, benazepril, bisoprolol, black cohosh, bosentan, candesartan, citalopram, clopidogrel, colesevelam, dipyridamole, disopyramide, donepezil, doxazosin, dut"
+citalopram,bupropion,citalopram->bupropion,undetermined,reverse_change_stated,6,"although citalopram is not primarily metabolized by cyp2d6, in one trial bupropion increased the c maxand auc of citalopram by 30% and 40%, respectively."
+citalopram,imipramine,citalopram->imipramine,undetermined,reverse_text_found,2,imipramine and other tricyclic antidepressants (tcas) in vitro studies suggest that citalopram is a relatively weak inhibitor of cyp2d6.
+citalopram,ketoconazole,ketoconazole->citalopram,undetermined,reverse_text_found,11,"combined administration of citalopram (40 mg) and ketoconazole (200 mg) decreased the c max and auc of ketoconazole by 21% and 10%, respectively, and did not significantly affect the pharmacokinetics of citalopram."
+finerenone,gemfibrozil,gemfibrozil->finerenone,undetermined,no_other_mention,0,
+finerenone,midazolam,finerenone->midazolam,undetermined,reverse_text_found,1,concomitant use of multiple finerenone 40 mg doses once daily with midazolam (sensitive cyp3a4 substrate) increased the mean auc by 31% with no effect on c max .
+finerenone,repaglinide,finerenone->repaglinide,undetermined,reverse_text_found,1,"concomitant use of multiple finerenone 40 mg doses once daily with repaglinide (sensitive cyp2c8 substrate) increased the mean auc and c max of repaglinide by 59% and 30%, respectively."
+belumosudil,itraconazole,itraconazole->belumosudil,no_path,no_other_mention,0,
+glimepiride,rosiglitazone,glimepiride->rosiglitazone,no_path,no_other_mention,0,
+asciminib,itraconazole,itraconazole->asciminib,undetermined,reverse_text_found,2,"the asciminib auc inf and c max decreased to 60% and 50%, respectively, following coadministration of a single scemblix dose of 40 mg with multiple doses of itraconazole oral solution containing hydroxypropyl-β-cyclodextrin."
+asciminib,quinidine,quinidine->asciminib,undetermined,no_other_mention,0,
+abrocitinib,rosuvastatin,abrocitinib->rosuvastatin,undetermined,no_other_mention,0,
+abrocitinib,metformin,abrocitinib->metformin,undetermined,no_other_mention,0,
+abrocitinib,midazolam,abrocitinib->midazolam,undetermined,no_other_mention,0,
+clofazimine,cycloserine,cycloserine->clofazimine,undetermined,no_other_mention,0,
+clofazimine,dapsone,dapsone->clofazimine,undetermined,reverse_text_found,2,cross-resistance clofazimine does not show cross-resistance with dapsone or rifampin.
+clofazimine,pyridoxine,pyridoxine->clofazimine,undetermined,no_other_mention,0,
+clofazimine,pyrazinamide,pyrazinamide->clofazimine,undetermined,no_other_mention,0,
+clonazepam,fluoxetine,fluoxetine->clonazepam,undetermined,reverse_text_found,1,"the selective serotonin reuptake inhibitors sertraline (weak cyp3a4 inducer) and fluoxetine (cyp2d6 inhibitor), and the anti-epileptic drug felbamate (cyp2c19 inhibitor and cyp3a4 inducer) do not affect the pharmacokinetics of clonazepam."
+clonazepam,lacosamide,lacosamide->clonazepam,undetermined,no_other_mention,0,
+2599041,carboplatin,2599041->carboplatin,undetermined,no_other_mention,0,
+2599041,irinotecan,2599041->irinotecan,undetermined,no_other_mention,0,
+brincidofovir,midazolam,brincidofovir->midazolam,undetermined,no_other_mention,0,
+mavacamten,ethinyl estradiol,mavacamten->ethinyl estradiol,undetermined,reverse_text_found,1,"combined hormonal contraceptives (chcs) containing a combination of ethinyl estradiol and norethindrone may be used with mavacamten, but if other chcs are used, advise patients to add nonhormonal contraception (such as condoms) or use an alternative contraceptive method that is not affected by cyp450 enzyme induction (e.g., intrauterine system) during concomitant use and for 4 months after the las"
+mavacamten,norethindrone,mavacamten->norethindrone,undetermined,reverse_text_found,1,"combined hormonal contraceptives (chcs) containing a combination of ethinyl estradiol and norethindrone may be used with mavacamten, but if other chcs are used, advise patients to add nonhormonal contraception (such as condoms) or use an alternative contraceptive method that is not affected by cyp450 enzyme induction (e.g., intrauterine system) during concomitant use and for 4 months after the las"
+vonoprazan,diclofenac,diclofenac->vonoprazan,undetermined,no_other_mention,0,
+vonoprazan,meloxicam,meloxicam->vonoprazan,undetermined,no_other_mention,0,
+deucravacitinib,cyclosporine,cyclosporine->deucravacitinib,undetermined,no_other_mention,0,
+deucravacitinib,diflunisal,diflunisal->deucravacitinib,undetermined,no_other_mention,0,
+deucravacitinib,fluvoxamine,fluvoxamine->deucravacitinib,undetermined,no_other_mention,0,
+deucravacitinib,famotidine,famotidine->deucravacitinib,undetermined,no_other_mention,0,
+deucravacitinib,ritonavir,ritonavir->deucravacitinib,undetermined,no_other_mention,0,
+deucravacitinib,pyrimethamine,pyrimethamine->deucravacitinib,undetermined,no_other_mention,0,
+olutasidenib,itraconazole,itraconazole->olutasidenib,undetermined,no_other_mention,0,
+clozapine,risperidone,clozapine->risperidone,undetermined,reverse_change_stated,1,"avoid alcohol. ( 7.1 ) due to hypotensive effects, hypotensive effects of other drugs with this potential may be enhanced. ( 7.2 ) effects of levodopa and dopamine agonists may be antagonized. ( 7.3 ) cimetidine and ranitidine increase the bioavailability of risperidone. ( 7.5 ) clozapine may decrease clearance of risperidone. ( 7.7 ) fluoxetine and paroxetine increase plasma concentrations of ris"
+bexagliflozin,digoxin,bexagliflozin->digoxin,undetermined,no_other_mention,0,
+bexagliflozin,exenatide,exenatide->bexagliflozin,undetermined,no_other_mention,0,
+bexagliflozin,probenecid,probenecid->bexagliflozin,undetermined,no_other_mention,0,
+futibatinib,quinidine,quinidine->futibatinib,undetermined,no_other_mention,0,
+elacestrant,omeprazole,omeprazole->elacestrant,undetermined,no_other_mention,0,
+pirtobrutinib,itraconazole,itraconazole->pirtobrutinib,no_path,reverse_text_found,1,co-administration of a single 200 mg dose of pirtobrutinib with itraconazole (strong cyp3a inhibitor) increased auc of pirtobrutinib by 49%.
+pirtobrutinib,omeprazole,omeprazole->pirtobrutinib,path_possible,reverse_change_stated,1,"pirtobrutinib increased the auc and c max of omeprazole (sensitive cyp2c19 substrate) by 56% and 49%, respectively."
+sparsentan,esomeprazole,esomeprazole->sparsentan,undetermined,no_other_mention,0,
+sparsentan,rosuvastatin,sparsentan->rosuvastatin,undetermined,no_other_mention,0,
+sparsentan,midazolam,sparsentan->midazolam,undetermined,no_other_mention,0,
+sparsentan,pitavastatin,sparsentan->pitavastatin,undetermined,no_other_mention,0,
+omaveloxolone,digoxin,omaveloxolone->digoxin,undetermined,no_other_mention,0,
+omaveloxolone,metformin,omaveloxolone->metformin,undetermined,no_other_mention,0,
+leniolisib,furosemide,leniolisib->furosemide,no_path,no_other_mention,0,
+leniolisib,metformin,leniolisib->metformin,no_path,no_other_mention,0,
+leniolisib,midazolam,leniolisib->midazolam,no_path,no_other_mention,0,
+zavegepant,sumatriptan,zavegepant->sumatriptan,undetermined,reverse_text_found,1,other drugs no significant pharmacokinetic interactions were observed when zavegepant was concomitantly administered with oral contraceptives (ethinyl estradiol) or sumatriptan [see clinical pharmacology (12.2) ] .
+quizartinib,raltegravir,quizartinib->raltegravir,undetermined,no_other_mention,0,
+palovarotene,midazolam,palovarotene->midazolam,undetermined,no_other_mention,0,
+palovarotene,prednisone,prednisone->palovarotene,undetermined,no_other_mention,0,
+momelotinib,midazolam,momelotinib->midazolam,no_path,no_other_mention,0,
+momelotinib,omeprazole,omeprazole->momelotinib,no_path,no_other_mention,0,
+momelotinib,ritonavir,ritonavir->momelotinib,no_path,no_other_mention,0,
+momelotinib,rifampin,rifampin->momelotinib,no_path,reverse_text_found,1,momelotinib c max increased by 40% and auc increased by 57% following concomitant use with a single dose of a oatp1b1/1b3 inhibitor (rifampin).
+etrasimod,ethinyl estradiol,etrasimod->ethinyl estradiol,undetermined,no_other_mention,0,
+etrasimod,levonorgestrel,etrasimod->levonorgestrel,undetermined,no_other_mention,0,
+fruquintinib,itraconazole,itraconazole->fruquintinib,undetermined,no_other_mention,0,
+resmetirom,cyclosporine,cyclosporine->resmetirom,no_path,no_other_mention,0,
+mavorixafor,furosemide,mavorixafor->furosemide,undetermined,no_other_mention,0,
+mavorixafor,losartan,mavorixafor->losartan,undetermined,no_other_mention,0,
+mavorixafor,omeprazole,mavorixafor->omeprazole,undetermined,no_other_mention,0,
+elafibranor,indomethacin,indomethacin->elafibranor,undetermined,no_other_mention,0,
+vorasidenib,lamotrigine,vorasidenib->lamotrigine,undetermined,no_other_mention,0,
+vorasidenib,omeprazole,omeprazole->vorasidenib,undetermined,no_other_mention,0,
+revumenib,fluconazole,fluconazole->revumenib,undetermined,no_other_mention,0,
+crinecerfont,ethinyl estradiol,crinecerfont->ethinyl estradiol,undetermined,no_other_mention,0,
+crinecerfont,levonorgestrel,crinecerfont->levonorgestrel,undetermined,no_other_mention,0,
+crinecerfont,midazolam,crinecerfont->midazolam,undetermined,no_other_mention,0,
+suzetrigine,omeprazole,omeprazole->suzetrigine,undetermined,no_other_mention,0,
+vimseltinib,itraconazole,itraconazole->vimseltinib,undetermined,no_other_mention,0,
+leflunomide,bupropion,leflunomide->bupropion,undetermined,no_other_mention,0,
+leflunomide,metoprolol,leflunomide->metoprolol,undetermined,no_other_mention,0,
+leflunomide,midazolam,leflunomide->midazolam,undetermined,no_other_mention,0,
+leflunomide,omeprazole,leflunomide->omeprazole,undetermined,no_other_mention,0,
+sebetralstat,modafinil,modafinil->sebetralstat,undetermined,no_other_mention,0,
+sebetralstat,eltrombopag,eltrombopag->sebetralstat,undetermined,no_other_mention,0,
+sebetralstat,quinidine,quinidine->sebetralstat,undetermined,no_other_mention,0,
+activated charcoal,nebivolol,activated charcoal->nebivolol,undetermined,no_other_mention,0,
+imlunestrant,dextromethorphan,imlunestrant->dextromethorphan,undetermined,no_other_mention,0,
+imlunestrant,midazolam,imlunestrant->midazolam,undetermined,no_other_mention,0,
+imlunestrant,repaglinide,imlunestrant->repaglinide,undetermined,no_other_mention,0,
+imlunestrant,quinidine,quinidine->imlunestrant,undetermined,no_other_mention,0,
+sevabertinib,esomeprazole,esomeprazole->sevabertinib,undetermined,no_other_mention,0,
+tradipitant,midazolam,tradipitant->midazolam,undetermined,reverse_text_found,1,"the impact of mild, moderate, or severe hepatic impairment on the pharmacokinetics of tradipitant is unknown. [see use in specific populations (8.7) ] drug interaction studies clinical studies midazolam (cyp3a4 substrate) co-administration of tradipitant did not result in clinically significant change in pharmacokinetics of midazolam or 1-oh-midazolam."
+orforglipron,rosuvastatin,rosuvastatin->orforglipron,undetermined,reverse_text_found,1,potential for foundayo to affect other drugs concomitant drug category concomitant drug (dose) orforglipron dosage change in concomitant drug auc c max statin simvastatin (prodrug) (20 mg) 17.2 mg once daily up to ↓16% up to ↓27% simvastatin acid (active metabolite) 17.2 mg once daily ↑2- to 2.5-fold ↑2.3- to 2.5-fold atorvastatin (40 mg) 14.5 mg once daily ↑1.5-fold ↑0.9-fold bcrp substrate rosuv
+orforglipron,atorvastatin,atorvastatin->orforglipron,undetermined,reverse_text_found,1,potential for foundayo to affect other drugs concomitant drug category concomitant drug (dose) orforglipron dosage change in concomitant drug auc c max statin simvastatin (prodrug) (20 mg) 17.2 mg once daily up to ↓16% up to ↓27% simvastatin acid (active metabolite) 17.2 mg once daily ↑2- to 2.5-fold ↑2.3- to 2.5-fold atorvastatin (40 mg) 14.5 mg once daily ↑1.5-fold ↑0.9-fold bcrp substrate rosuv
+baxdrostat,itraconazole,itraconazole->baxdrostat,undetermined,no_other_mention,0,
+ciclesonide,erythromycin,erythromycin->ciclesonide,undetermined,no_other_mention,0,
+daraxonrasib,esomeprazole,esomeprazole->daraxonrasib,undetermined,no_other_mention,0,
+tebipenem pivoxil,magnesium hydroxide,magnesium hydroxide->tebipenem pivoxil,undetermined,no_other_mention,0,
+tebipenem pivoxil,omeprazole,omeprazole->tebipenem pivoxil,undetermined,no_other_mention,0,
+brepocitinib,itraconazole,itraconazole->brepocitinib,undetermined,no_other_mention,0,
+28004,metoprolol,metoprolol->28004,undetermined,no_other_mention,0,
+itraconazole,micafungin,itraconazole->micafungin,undetermined,reverse_text_found,3,"patients receiving sirolimus, nifedipine and itraconazole in combination with micafungin should be monitored for sirolimus, nifedipine and itraconazole toxicity and the sirolimus, nifedipine and itraconazole dosage should be reduced if necessary."
+itraconazole,selegiline,itraconazole->selegiline,undetermined,no_other_mention,0,
+fulvestrant,ketoconazole,ketoconazole->fulvestrant,undetermined,reverse_text_found,4,"although, fulvestrant is metabolized by cyp3a4 in vitro , drug interactions studies with ketoconazole or rifampin did not alter fulvestrant pharmacokinetics."
+imatinib,nilotinib,imatinib->nilotinib,undetermined,reverse_text_found,4,"under the conditions of the assays, nilotinib was able to overcome imatinib resistance resulting from bcr-abl kinase mutations, in 32 out of 33 mutations tested."
+posaconazole,loperamide,loperamide->posaconazole,path_expected,no_other_mention,0,
+posaconazole,lamivudine,posaconazole->lamivudine,undetermined,no_other_mention,0,
+posaconazole,metoclopramide,metoclopramide->posaconazole,undetermined,reverse_text_found,27,no dosage adjustment of posaconazole delayed-release tablets is required when given concomitantly with metoclopramide.
+lamotrigine,risperidone,lamotrigine->risperidone,undetermined,reverse_change_stated,1,"results of in vitro experiments suggest that clearance of lamotrigine is unlikely to be reduced by concomitant administration of amitriptyline, clonazepam, clozapine, fluoxetine, haloperidol, lorazepam, phenelzine, risperidone, sertraline, or trazodone."
+lamotrigine,zonisamide,zonisamide->lamotrigine,undetermined,reverse_text_found,19,the absence of a clinically significant pharmacokinetic interaction between zonisamide and lamotrigine indicates a low potential for zonisamide to interact with substances which are metabolized by udp-gt.
+lamotrigine,ethinyl estradiol,lamotrigine->ethinyl estradiol,undetermined,reverse_text_found,1,"drug drug plasma concentration with adjunctive lamotrigine a lamotrigine plasma concentration with adjunctive drugs b oral contraceptives (e.g., ethinyl estradiol/levonorgestrel) c ↔ d ↓ aripiprazole not assessed ↔ e atazanavir/ritonavir ↔ f ↓ bupropion not assessed ↔ carbamazepine ↔ ↓ carbamazepine epoxide g ? felbamate not assessed ↔ gabapentin not assessed ↔ lacosamide not assessed ↔ levetirace"
+lamotrigine,bupropion,bupropion->lamotrigine,undetermined,reverse_text_found,27,multiple oral doses of bupropion had no statistically significant effects on the single-dose pharmacokinetics of lamotrigine in 12 healthy volunteers.
+lamotrigine,lacosamide,lacosamide->lamotrigine,undetermined,reverse_text_found,14,"drug drug plasma concentration with adjunctive lamotrigine 3 lamotrigine plasma concentration with adjunctive drugs 4 oral contraceptives (e.g., ethinylestradiol/levonorgestrel) 5 ↔ 6 ↓ aripiprazole not assessed ↔ 7 atazanavir/ritonavir ↔ 8 ↓ bupropion not assessed ↔ carbamazepine ↔ ↓ carbamazepine epoxide 9 ? felbamate not assessed ↔ gabapentin not assessed ↔ lacosamide not assessed ↔ levetiracet"
+miglitol,digoxin,miglitol->digoxin,undetermined,reverse_text_found,5,"in a study with healthy volunteers, co-administration of either 50 mg or 100 mg miglitol 3 times daily together with digoxin reduced the average plasma concentrations of digoxin by 19% and 28%, respectively."
+tenofovir disoproxil,entecavir,tenofovir disoproxil->entecavir,undetermined,reverse_text_found,13,"coadministration of entecavir with lamivudine, adefovir dipivoxil, or tenofovir disoproxil fumarate did not result in significant drug interactions."
+cyclophosphamide,docetaxel,docetaxel->cyclophosphamide,undetermined,reverse_text_found,9,"in addition, doxorubicin and cyclophosphamide had no effect on docetaxel plasma clearance when the three drugs were given in combination compared to historical data for docetaxel monotherapy"
+cyclosporine,micafungin,cyclosporine->micafungin,undetermined,reverse_text_found,4,"7.2 effect of micafungin on other drugs cyp3a4 substrates there was no effect of single or multiple doses of micafungin on cyclosporine, tacrolimus, prednisolone, voriconazole and fluconazole pharmacokinetics."
+cyclosporine,sirolimus,sirolimus->cyclosporine,path_possible,reverse_change_stated,30,simultaneous concomitant use of cyclosporine significantly increases blood levels of sirolimus.
+rosuvastatin,37864,37864->rosuvastatin,undetermined,no_other_mention,0,
+cysteamine,omeprazole,omeprazole->cysteamine,undetermined,reverse_text_found,2,omeprazole the effect of concomitant omeprazole on the pharmacokinetics of cysteamine was evaluated following co-administration of single procysbi dose of 600 mg with 20 mg of omeprazole in comparison to administration of procysbi alone in healthy subjects in two separate studies.
+entecavir,lamivudine,lamivudine->entecavir,undetermined,reverse_text_found,37,"the median ec50 value for entecavir against lamivudine-resistant hbv (rtl180m, rtm204v) was 0.026 μm (range 0.010–0.059 μm)."
+vardenafil,nifedipine,vardenafil->nifedipine,undetermined,reverse_text_found,9,nifedipine did not alter the plasma levels of vardenafil when taken in combination.
+nebivolol,ranitidine,ranitidine->nebivolol,no_path,no_other_mention,0,
+nefazodone,pravastatin,nefazodone->pravastatin,no_path,reverse_text_found,1,"since metabolic interactions are unlikely between nefazodone and hmg-coa reductase inhibitors that undergo little or no metabolism by the cyp3a4 isozyme, such as pravastatin or fluvastatin, dosage adjustments should not be necessary."
+nefazodone,phenytoin,nefazodone->phenytoin,no_path,reverse_text_found,1,"however, due to the nonlinear pharmacokinetics of phenytoin, the failure to observe a significant effect on the single-dose pharmacokinetics of phenytoin does not preclude the possibility of a clinically significant interaction with nefazodone when phenytoin is dosed chronically."
+nefazodone,propranolol,propranolol->nefazodone,no_path,reverse_change_stated,1,"propranolol – the coadministration of nefazodone (200 mg bid) and propranolol (40 mg bid) for 5.5 days to healthy male volunteers (n = 18), including 3 poor and 15 extensive cyp2d6 metabolizers, resulted in 30% and 14% reductions in c max and auc of propranolol, respectively, and a 14% reduction in c max for the metabolite, 4-hydroxypropranolol."
+tiagabine,ethanol,tiagabine->ethanol,undetermined,reverse_text_found,1,"because of the possible additive effects of drugs that may depress the nervous system, ethanol or triazolam should be used cautiously in combination with tiagabine."
+norgestimate,rifaximin,rifaximin->norgestimate,undetermined,no_other_mention,0,
+fondaparinux,digoxin,digoxin->fondaparinux,undetermined,reverse_text_found,3,"in addition, fondaparinux sodium neither influenced the pharmacodynamics of warfarin, acetylsalicylic acid, piroxicam, and digoxin, nor the pharmacokinetics of digoxin at steady state."
+fondaparinux,piroxicam,piroxicam->fondaparinux,undetermined,reverse_text_found,2,"in addition, fondaparinux sodium neither influenced the pharmacodynamics of warfarin, acetylsalicylic acid, piroxicam, and digoxin, nor the pharmacokinetics of digoxin at steady state."
+solifenacin,digoxin,solifenacin->digoxin,undetermined,reverse_change_stated,4,"when digoxin was coadministered with solifenacin succinate, the mean cmax and auc increased by 13% and 4%, respectively."
+desipramine,tolcapone,tolcapone->desipramine,undetermined,reverse_text_found,3,"therefore, caution should be exercised when desipramine is administered to parkinson's disease patients being treated with tolcapone tablets and levodopa/carbidopa."
+micafungin,sirolimus,sirolimus->micafungin,undetermined,reverse_text_found,12,sirolimus auc was increased by 21% with no effect on c max in the presence of steady-state micafungin compared with sirolimus alone.
+micafungin,tacrolimus,tacrolimus->micafungin,undetermined,reverse_text_found,4,"7.2 effect of micafungin on other drugs cyp3a4 substrates there was no effect of single or multiple doses of micafungin on cyclosporine, tacrolimus, prednisolone, voriconazole and fluconazole pharmacokinetics."
+micafungin,fluconazole,fluconazole->micafungin,undetermined,reverse_text_found,4,"7.2 effect of micafungin on other drugs cyp3a4 substrates there was no effect of single or multiple doses of micafungin on cyclosporine, tacrolimus, prednisolone, voriconazole and fluconazole pharmacokinetics."
+micafungin,amphotericin b,amphotericin b->micafungin,undetermined,no_other_mention,0,
+micafungin,nifedipine,nifedipine->micafungin,undetermined,reverse_change_stated,2,"nifedipine auc and c max were increased by 18% and 42%, respectively, in the presence of steady-state micafungin compared with nifedipine alone."
+micafungin,ritonavir,ritonavir->micafungin,undetermined,no_other_mention,0,
+micafungin,prednisolone,prednisolone->micafungin,undetermined,reverse_text_found,4,"7.2 effect of micafungin on other drugs cyp3a4 substrates there was no effect of single or multiple doses of micafungin on cyclosporine, tacrolimus, prednisolone, voriconazole and fluconazole pharmacokinetics."
+micafungin,rifampin,rifampin->micafungin,undetermined,no_other_mention,0,
+oxcarbazepine,erythromycin,erythromycin->oxcarbazepine,undetermined,no_other_mention,0,
+dexamethasone,lenalidomide,dexamethasone->lenalidomide,undetermined,reverse_text_found,3,"in mm cells, the combination of lenalidomide and dexamethasone synergizes the inhibition of cell proliferation and the induction of apoptosis."
+dexamethasone,bortezomib,dexamethasone->bortezomib,undetermined,reverse_text_found,16,"effect on other anti-myeloma products coadministration of dexamethasone had no effect on the mean auc inf of lenalidomide, pomalidomide, ixazomib, and bortezomib."
+dexamethasone,irinotecan,dexamethasone->irinotecan,undetermined,reverse_text_found,3,"drug interactions dexamethasone, a moderate cyp3a4 inducer, does not appear to alter the pharmacokinetics of irinotecan."
+dextromethorphan,sorafenib,sorafenib->dextromethorphan,undetermined,no_other_mention,0,
+dextromethorphan,ustekinumab,ustekinumab->dextromethorphan,undetermined,no_other_mention,0,
+dextromethorphan,quinine,quinine->dextromethorphan,undetermined,reverse_text_found,4,"although clinical drug interaction studies have not been performed, antimalarial doses (greater than or equal to 600 mg) of quinine may inhibit the metabolism of other drugs that are cyp2d6 substrates (e.g., flecainide, debrisoquine, dextromethorphan, metoprolol, paroxetine )."
+paroxetine,zaleplon,paroxetine->zaleplon,undetermined,reverse_text_found,3,coadministration of a single dose of zaleplon 20 mg and paroxetine 20 mg daily for 7 days did not produce any interaction on psychomotor performance.
+clopidogrel,pantoprazole,pantoprazole->clopidogrel,undetermined,reverse_text_found,33,no dose adjustment of clopidogrel is necessary when administered with an approved dose of pantoprazole.
+clopidogrel,dexlansoprazole,dexlansoprazole->clopidogrel,undetermined,reverse_text_found,33,"a study of healthy subjects who were cyp2c19 extensive metabolizers, receiving once daily administration of clopidogrel 75 mg alone or concomitantly with dexlansoprazole 60 mg (n=40), for nine days was conducted."
+diazepam,olanzapine,olanzapine->diazepam,undetermined,reverse_change_stated,1,may increase olanzapine levels. ( 7.1 ) 7.1 potential for other drugs to affect olanzapine diazepam — the co-administration of diazepam with olanzapine potentiated the orthostatic hypotension observed with olanzapine [see drug interactions ( 7.2 )] .
+diazepam,fosphenytoin,diazepam->fosphenytoin,undetermined,no_other_mention,0,
+diazepam,dexlansoprazole,dexlansoprazole->diazepam,undetermined,reverse_text_found,3,"although in vitro studies indicated that dexlansoprazole has the potential to inhibit cyp2c19 in vivo , an in vivo drug-drug interaction study in mainly cyp2c19 extensive and intermediate metabolizers has shown that dexlansoprazole does not affect the pharmacokinetics of diazepam (cyp2c19 substrate)."
+diazepam,phenytoin,diazepam->phenytoin,path_expected,reverse_text_found,9,there have also been reports that the metabolic elimination of phenytoin is decreased by diazepam.
+diazepam,propranolol,diazepam->propranolol,no_path,reverse_change_stated,1,"benzodiazepines propranolol can inhibit the metabolism of diazepam, resulting in increased concentrations of diazepam and its metabolites."
+diclofenac,misoprostol,misoprostol->diclofenac,undetermined,reverse_change_stated,1,concomitant use with diclofenac sodium and misoprostol can increase serum concentration and prolong half-life of digoxin.
+foscarnet,ganciclovir,ganciclovir->foscarnet,undetermined,reverse_text_found,18,"cross-resistance cross-resistance has been reported for amino acid substitutions selected in cell culture by ganciclovir, cidofovir or foscarnet."
+didanosine,ganciclovir,didanosine->ganciclovir,undetermined,reverse_change_stated,1,ganciclovir coadministered with didanosine may increase didanosine levels.
+pioglitazone,metformin,pioglitazone->metformin,no_path,reverse_change_stated,12,"limit pioglitazone and metformin hydrochloride dose to 15 mg/850 mg daily. ( 7.1 ) cyp2c8 inducers (e.g., rifampin) may decrease pioglitazone concentrations. ( 7.2 ) carbonic anhydrase inhibitors may increase risk of lactic acidosis."
+digoxin,quinapril,quinapril->digoxin,undetermined,reverse_text_found,1,"drug-drug interactions based on literature reports no significant changes in digoxin exposure were reported when digoxin was co-administered with the following drugs: alfuzosin, aliskiren, amlodipine, aprepitant, argatroban, aspirin, atorvastatin, benazepril, bisoprolol, black cohosh, bosentan, candesartan, citalopram, clopidogrel, colesevelam, dipyridamole, disopyramide, donepezil, doxazosin, dut"
+digoxin,37864,37864->digoxin,undetermined,no_other_mention,0,
+digoxin,orlistat,orlistat->digoxin,undetermined,reverse_text_found,1,"drug-drug interactions based on literature reports no significant changes in digoxin exposure were reported when digoxin was co-administered with the following drugs: alfuzosin, aliskiren, amlodipine, aprepitant, argatroban, aspirin, atorvastatin, benazepril, bisoprolol, black cohosh, bosentan, candesartan, citalopram, clopidogrel, colesevelam, dipyridamole, disopyramide, donepezil, doxazosin, dut"
+digoxin,torsemide,torsemide->digoxin,undetermined,reverse_change_stated,1,"coadministration of digoxin is reported to increase the auc for torsemide by 50%, but dose adjustment of torsemide is not necessary."
+digoxin,trandolapril,trandolapril->digoxin,undetermined,reverse_text_found,2,no clinically significant pharmacokinetic interaction has been found between trandolapril (or its metabolites) and digoxin.
+digoxin,iloprost,iloprost->digoxin,undetermined,no_other_mention,0,
+digoxin,meloxicam,meloxicam->digoxin,undetermined,reverse_change_stated,1,concomitant use with meloxicam can increase serum concentration and prolong half-life of digoxin.
+digoxin,pravastatin,pravastatin->digoxin,no_path,reverse_text_found,21,od = once daily pravastatin dosing regimen name and dose change in auc change in cmax 20 mg bid for 6 days warfarin 5 mg od for 6 days change in mean prothrombin time ↑17% ↑0.4 sec ↑15% 20 mg od for 9 days digoxin 0.2 mg od for 9 days ↑4.6% ↑5.3% 20 mg bid for 4 weeks 10 mg bid for 4 weeks 5 mg bid for 4 weeks antipyrine 1.2 g single dose ↑3% ↑1.6% ↑ less than 1% not reported 20 mg od for 4 days k
+digoxin,felodipine,felodipine->digoxin,no_path,reverse_text_found,3,digoxin when given concomitantly with felodipine the pharmacokinetics of digoxin in patients with heart failure was not significantly altered.
+digoxin,eszopiclone,eszopiclone->digoxin,undetermined,no_other_mention,0,
+digoxin,galantamine,galantamine->digoxin,undetermined,reverse_text_found,4,multiple doses of galantamine at 24 mg/day had no effect on the steady-state pharmacokinetics of digoxin (at a dose of 0.375 mg once daily) when those two drugs were co-administered.
+digoxin,dofetilide,dofetilide->digoxin,undetermined,reverse_text_found,8,antiarrthymics dofetilide concomitant administration with digoxin was associated with a higher rate of torsades de pointes.
+digoxin,losartan,losartan->digoxin,undetermined,reverse_text_found,6,"no clinically significant drug interactions have been found in studies of losartan potassium with hydrochlorothiazide, digoxin, warfarin, cimetidine and phenobarbital."
+digoxin,sitagliptin,sitagliptin->digoxin,undetermined,reverse_text_found,8,sitagliptin is a p-gp substrate but does not inhibit p-gp mediated transport of digoxin.
+digoxin,alprostadil,alprostadil->digoxin,undetermined,reverse_text_found,1,"aspirin, warfarin, digoxin, glyburide several drug-drug interaction studies have been conducted with alprostadil alone or in combination with aspirin, digoxin or warfarin in healthy volunteers and with glyburide in subjects with stable, non-insulin dependent diabetes mellitus."
+digoxin,maraviroc,maraviroc->digoxin,no_path,no_other_mention,0,
+digoxin,lacosamide,lacosamide->digoxin,undetermined,no_other_mention,0,
+digoxin,repaglinide,repaglinide->digoxin,no_path,reverse_text_found,1,"drug-drug interactions based on literature reports no significant changes in digoxin exposure were reported when digoxin was co-administered with the following drugs: alfuzosin, aliskiren, amlodipine, aprepitant, argatroban, aspirin, atorvastatin, benazepril, bisoprolol, black cohosh, bosentan, candesartan, citalopram, clopidogrel, colesevelam, dipyridamole, disopyramide, donepezil, doxazosin, dut"
+digoxin,sapropterin,sapropterin->digoxin,undetermined,no_other_mention,0,
+digoxin,montelukast,montelukast->digoxin,no_path,reverse_text_found,31,"in drug interaction studies, the recommended clinical dose of montelukast did not have clinically important effects on the pharmacokinetics of the following drugs: oral contraceptives (norethindrone 1 mg/ethinyl estradiol 35 mcg), digoxin, and warfarin."
+anidulafungin,tacrolimus,tacrolimus->anidulafungin,undetermined,reverse_text_found,2,no dosage adjustment of tacrolimus or anidulafungin is needed when the two drugs are co-administered [see clinical pharmacology (12.3) ] .
+ezetimibe,fenofibrate,fenofibrate->ezetimibe,undetermined,reverse_text_found,106,"both fenofibrate and ezetimibe may increase cholesterol excretion into the bile, leading to cholelithiasis."
+dihydroergotamine,propranolol,propranolol->dihydroergotamine,undetermined,reverse_text_found,7,"multiple oral doses of the β-adrenoceptor antagonist propranolol, used for preventive treatment of migraine, had no significant influence on the c max , t max or auc of dihydroergotamine doses up to 4 mg [see drug interactions (7.3) ]."
+lenalidomide,temsirolimus,temsirolimus->lenalidomide,undetermined,no_other_mention,0,
+lenalidomide,quinidine,quinidine->lenalidomide,undetermined,no_other_mention,0,
+diltiazem,sirolimus,sirolimus->diltiazem,path_expected,reverse_change_stated,9,diltiazem is a substrate and inhibitor of cyp3a4 and p-gp; sirolimus concentrations should be monitored and a dose adjustment may be necessary [see drug interactions (7.4) ].
+diltiazem,pravastatin,diltiazem->pravastatin,no_path,reverse_text_found,8,diltiazem plasma levels were not significantly affected by lovastatin or pravastatin.
+diltiazem,quinidine,quinidine->diltiazem,no_path,reverse_change_stated,13,"diltiazem significantly increases the auc (0→∞) of quinidine by 51%, t ½ by 36%, and decreases its cl oral by 33%."
+quazepam,bupropion,quazepam->bupropion,undetermined,no_other_mention,0,
+disulfiram,lorazepam,disulfiram->lorazepam,undetermined,no_other_mention,0,
+rifaximin,ethinyl estradiol,rifaximin->ethinyl estradiol,undetermined,no_other_mention,0,
+risperidone,erythromycin,erythromycin->risperidone,undetermined,reverse_text_found,25,erythromycin there were no significant interactions between oral risperidone and erythromycin.
+risperidone,galantamine,risperidone->galantamine,undetermined,no_other_mention,0,
+risperidone,amitriptyline,amitriptyline->risperidone,undetermined,reverse_text_found,23,"dose adjustment is not recommended for risperidone when coadministered with ranitidine, cimetidine, amitriptyline, or erythromycin [see table 18]."
+risperidone,ranitidine,ranitidine->risperidone,undetermined,reverse_text_found,27,"cimetidine and ranitidine increased the bioavailability of oral risperidone by 64% and 26%, respectively."
+risperidone,selegiline,risperidone->selegiline,undetermined,no_other_mention,0,
+aprepitant,vinorelbine,aprepitant->vinorelbine,undetermined,no_other_mention,0,
+aprepitant,palonosetron,aprepitant->palonosetron,undetermined,reverse_text_found,6,"in an interaction study in healthy subjects where palonosetron 0.25 mg (i.v. bolus) was administered on day 1 and oral aprepitant for 3 days (125 mg/80 mg/80 mg), the pharmacokinetics of palonosetron were not significantly altered (auc: no change, c max :"
+aprepitant,docetaxel,aprepitant->docetaxel,no_path,no_other_mention,0,
+aprepitant,cabazitaxel,aprepitant->cabazitaxel,undetermined,no_other_mention,0,
+tolvaptan,furosemide,tolvaptan->furosemide,no_path,reverse_text_found,5,"other drugs co-administration of lovastatin, digoxin, furosemide, and hydrochlorothiazide with samsca has no clinically relevant impact on the exposure to tolvaptan."
+tolvaptan,hydrochlorothiazide,tolvaptan->hydrochlorothiazide,undetermined,reverse_text_found,5,"other drugs co-administration of lovastatin, digoxin, furosemide, and hydrochlorothiazide with samsca has no clinically relevant impact on the exposure to tolvaptan."
+tolvaptan,amiodarone,tolvaptan->amiodarone,path_possible,reverse_text_found,1,"other drugs co-administration of tolvaptan does not appear to alter the pharmacokinetics of warfarin, furosemide, hydrochlorothiazide, or amiodarone (or its active metabolite, desethylamiodarone) to a clinically significant degree."
+bortezomib,melphalan,melphalan->bortezomib,undetermined,reverse_text_found,14,"7.2 drugs without clinically significant interactions with bortezomib no clinically significant drug interactions have been observed when bortezomib was coadministered with dexamethasone, omeprazole, or melphalan in combination with prednisone [see clinical pharmacology ( 12.3 )]."
+bortezomib,omeprazole,omeprazole->bortezomib,undetermined,reverse_text_found,14,"7.2 drugs without clinically significant interactions with bortezomib no clinically significant drug interactions have been observed when bortezomib was coadministered with dexamethasone, omeprazole, or melphalan in combination with prednisone [see clinical pharmacology ( 12.3 )]."
+bortezomib,prednisone,prednisone->bortezomib,undetermined,reverse_text_found,14,"7.2 drugs without clinically significant interactions with bortezomib no clinically significant drug interactions have been observed when bortezomib was coadministered with dexamethasone, omeprazole, or melphalan in combination with prednisone [see clinical pharmacology ( 12.3 )]."
+fosamprenavir,saquinavir,fosamprenavir->saquinavir,undetermined,reverse_text_found,2,saquinavir fosamprenavir: ↓ amprenavir effect on saquinavir is not well established.
+tadalafil,bosentan,tadalafil->bosentan,path_expected,reverse_change_stated,17,"bosentan, a substrate of cyp2c9 and cyp3a and a moderate inducer of cyp3a, cyp2c9 and possibly cyp2c19, reduced tadalafil systemic exposure following multiple-dose coadministration."
+tadalafil,tamsulosin,tadalafil->tamsulosin,undetermined,reverse_text_found,42,tadalafil or placebo was administered 2 hours after tamsulosin following a minimum of seven days of tamsulosin dosing.
+doxorubicin,dexrazoxane,dexrazoxane->doxorubicin,undetermined,reverse_text_found,27,the dexrazoxane dose is dependent upon the dose of doxorubicin [see dosage and administration (2.2) ].
+doxorubicin,docetaxel,docetaxel->doxorubicin,undetermined,reverse_text_found,9,"in addition, doxorubicin and cyclophosphamide had no effect on docetaxel plasma clearance when the three drugs were given in combination compared to historical data for docetaxel monotherapy"
+simvastatin,sitagliptin,sitagliptin->simvastatin,undetermined,reverse_text_found,7,"ertugliflozin pharmacokinetics were similar with and without coadministration of metformin, glimepiride, sitagliptin, and simvastatin in healthy subjects (see figure 1 )."
+sumatriptan,topiramate,topiramate->sumatriptan,undetermined,no_other_mention,0,
+37864,midazolam,37864->midazolam,undetermined,no_other_mention,0,
+orlistat,pravastatin,orlistat->pravastatin,undetermined,reverse_text_found,1,"pravastatin in a 2-way crossover study of 24 normal-weight, mildly hypercholesterolemic patients receiving orlistat 120 mg three times a day for 6 days, orlistat did not aﬀect the pharmacokinetics of pravastatin."
+orlistat,glyburide,orlistat->glyburide,undetermined,no_other_mention,0,
+orlistat,nifedipine,orlistat->nifedipine,undetermined,no_other_mention,0,
+orlistat,phenytoin,orlistat->phenytoin,undetermined,no_other_mention,0,
+topiramate,haloperidol,topiramate->haloperidol,undetermined,no_other_mention,0,
+topiramate,lacosamide,lacosamide->topiramate,undetermined,no_other_mention,0,
+venlafaxine,ethanol,ethanol->venlafaxine,undetermined,reverse_text_found,18,administration of venlafaxine in a stable regimen did not exaggerate the psychomotor and psychometric effects induced by ethanol in these same subjects when they were not receiving venlafaxine.
+zonisamide,ketoconazole,ketoconazole->zonisamide,undetermined,no_other_mention,0,
+zonisamide,lacosamide,lacosamide->zonisamide,undetermined,no_other_mention,0,
+guanfacine,673579,guanfacine->673579,undetermined,no_other_mention,0,
+erythromycin,losartan,erythromycin->losartan,undetermined,reverse_text_found,3,"the auc of active metabolite following oral losartan was not affected by erythromycin, an inhibitor of p450 3a4, but the auc of losartan was increased by 30%."
+erythromycin,fexofenadine,fexofenadine->erythromycin,path_expected,no_other_mention,0,
+estazolam,fluoxetine,fluoxetine->estazolam,undetermined,reverse_text_found,1,drug interaction with fluoxetine a multiple-dose study was conducted to assess the effect of fluoxetine 20 mg bid on the pharmacokinetics of estazolam 2 mg qhs after seven days.
+pantoprazole,cladribine,pantoprazole->cladribine,undetermined,no_other_mention,0,
+pantoprazole,mycophenolic acid,pantoprazole->mycophenolic acid,undetermined,reverse_text_found,25,"co-administration of pantoprazole in healthy subjects and in transplant patients receiving mmf has been reported to reduce the exposure to the active metabolite, mycophenolic acid (mpa), possibly due to a decrease in mmf solubility at an increased gastric ph."
+ethinyl estradiol,cladribine,cladribine->ethinyl estradiol,undetermined,no_other_mention,0,
+ethinyl estradiol,sitagliptin,sitagliptin->ethinyl estradiol,undetermined,reverse_text_found,5,effect of sitagliptin on systemic exposure of coadministered drugs coadministered drug dose of coadministered drug * dose of sitagliptin* geometric mean ratio (ratio with/without sitagliptin) no effect = 1.00 auc † c max digoxin 0.25 mg ‡ once daily for 10 days 100 mg ‡ once daily for 10 days digoxin 1.11 § 1.18 glyburide 1.25 mg 200 mg ‡ once daily for 6 days glyburide 1.09 1.01 simvastatin 20 mg
+ethinyl estradiol,isotretinoin,isotretinoin->ethinyl estradiol,undetermined,reverse_text_found,9,7.3 oral contraceptives it is not known if there is an interaction between isotretinoin capsules with oral contraceptives that do not contain norethindrone and ethinyl estradiol.
+ethinyl estradiol,72611,72611->ethinyl estradiol,undetermined,no_other_mention,0,
+ethinyl estradiol,fesoterodine,fesoterodine->ethinyl estradiol,undetermined,reverse_change_stated,8,fesoterodine increased the auc and c max of ethinyl estradiol by 1 – 3% and decreased the auc and c max of levonorgestrel by 11 – 13% [see drug interactions (7.6) ] .
+ethinyl estradiol,tazarotene,tazarotene->ethinyl estradiol,undetermined,reverse_text_found,7,"in a trial of 27 healthy female subjects between the ages of 20-55 years receiving a combination oral contraceptive tablet containing 1 mg norethindrone and 35 mcg ethinyl estradiol, concomitant use of tazarotene administered as 1.1 mg orally (mean ± sd c max and auc 0-24 of tazarotenic acid were 28.9 ± 9.4 ng/ml and 120.6 ± 28.5 ng·hr/ml) did not affect the pharmacokinetics of norethindrone and e"
+ethinyl estradiol,rosiglitazone,rosiglitazone->ethinyl estradiol,undetermined,no_other_mention,0,
+ethinyl estradiol,alosetron,alosetron->ethinyl estradiol,undetermined,no_other_mention,0,
+ethinyl estradiol,montelukast,montelukast->ethinyl estradiol,undetermined,reverse_text_found,8,"in drug interaction studies, the recommended clinical dose of montelukast did not have clinically important effects on the pharmacokinetics of the following drugs: oral contraceptives (norethindrone 1 mg/ethinyl estradiol 35 mcg), digoxin, and warfarin."
+misoprostol,ibuprofen,misoprostol->ibuprofen,undetermined,reverse_text_found,2,"drug interaction studies between misoprostol and several nonsteroidal anti-inflammatory drugs showed no effect on the kinetics of ibuprofen or diclofenac, and a 20% decrease in aspirin auc, not thought to be clinically significant."
+famotidine,dasatinib,famotidine->dasatinib,no_path,reverse_text_found,12,"concomitant administration of famotidine with dasatinib, delavirdine mesylate, cefditoren and fosamprenavir is not recommended."
+famotidine,nilotinib,famotidine->nilotinib,undetermined,reverse_text_found,3,"no significant change in nilotinib pharmacokinetics was observed when a single 400 mg dose of tasigna was administered 10 hours after and 2 hours before famotidine (an h2 blocker), or administered 2 hours after and 2 hours before an antacid (e.g., aluminum hydroxide, magnesium hydroxide, simethicone)."
+famotidine,aripiprazole,famotidine->aripiprazole,undetermined,reverse_text_found,2,"example: lorazepam 7.2 drugs having no clinically important interactions with aristada based on pharmacokinetic studies with oral aripiprazole, no dosage adjustment of aristada is required when administered concomitantly with famotidine, valproate, or lithium [see clinical pharmacology ( 12.3 )] ."
+cladribine,levonorgestrel,cladribine->levonorgestrel,undetermined,no_other_mention,0,
+cladribine,interferon beta-1a,interferon beta-1a->cladribine,undetermined,no_other_mention,0,
+flecainide,quinidine,quinidine->flecainide,undetermined,reverse_text_found,7,"drugs that inhibit cytochrome p450iid6, such as quinidine , might increase the plasma concentrations of flecainide in patients that are on chronic flecainide therapy; especially if these patients are extensive metabolizers."
+fluconazole,rifabutin,rifabutin->fluconazole,undetermined,reverse_change_stated,13,"there have been reports that an interaction exists when fluconazole is administered concomitantly with rifabutin, leading to increased serum levels of rifabutin up to 80%."
+fluconazole,eprosartan,fluconazole->eprosartan,undetermined,no_other_mention,0,
+ethanol,olanzapine,olanzapine->ethanol,undetermined,reverse_text_found,23,alcohol ethanol (45 mg/70 kg single dose) did not have an effect on olanzapine pharmacokinetics.
+fluoxetine,milnacipran,fluoxetine->milnacipran,undetermined,no_other_mention,0,
+fluoxetine,iloperidone,iloperidone->fluoxetine,undetermined,reverse_change_stated,4,"drug interactions studies cyp2d6 and cyp3a4 inhibitors the effects of fluoxetine and ketoconazole on the exposures of iloperidone, p88, and p95 are summarized in figure 1."
+darunavir,pitavastatin,pitavastatin->darunavir,no_path,reverse_change_stated,5,la = long acting coadministered drug dosage regimen change in auc* change in c max * atazanavir pitavastatin 4 mg qd + atazanavir 300 mg daily for 5 days ↑ 6% ↑ 13% darunavir pitavastatin 4 mg qd on days 1 to 5 and 12 to 16 + darunavir/ritonavir 800 mg/100 mg qd on days 6 to 16 ↑ 3% ↑ 6% lopinavir pitavastatin 4 mg qd on days 1 to 5 and 20 to 24 + lopinavir/ritonavir 400 mg/100 mg bid on days 9 to
+galantamine,memantine,memantine->galantamine,undetermined,reverse_text_found,4,ranitidine had no effect on the pharmacokinetics of galantamine. • memantine :
+galantamine,ranitidine,ranitidine->galantamine,undetermined,reverse_text_found,3,galantamine was administered as a single dose of 4 mg on day 2 of a 3-day treatment with either cimetidine (800 mg daily) or ranitidine (300 mg daily).
+gemfibrozil,raloxifene,gemfibrozil->raloxifene,undetermined,no_other_mention,0,
+dasatinib,omeprazole,omeprazole->dasatinib,no_path,reverse_text_found,6,the administration of a single 100 mg dose of sprycel 22 hours following a 40 mg dose of omeprazole (proton pump inhibitor) at steady state reduced the mean auc of dasatinib by 43% and the mean c max of dasatinib by 42%.
+glyburide,dofetilide,glyburide->dofetilide,undetermined,no_other_mention,0,
+glyburide,sitagliptin,sitagliptin->glyburide,undetermined,reverse_text_found,5,effect of sitagliptin on systemic exposure of coadministered drugs coadministered drug dose of coadministered drug * dose of sitagliptin* geometric mean ratio (ratio with/without sitagliptin) no effect = 1.00 auc † c max digoxin 0.25 mg ‡ once daily for 10 days 100 mg ‡ once daily for 10 days digoxin 1.11 § 1.18 glyburide 1.25 mg 200 mg ‡ once daily for 6 days glyburide 1.09 1.01 simvastatin 20 mg
+glyburide,alprostadil,alprostadil->glyburide,undetermined,reverse_text_found,1,"aspirin, warfarin, digoxin, glyburide several drug-drug interaction studies have been conducted with alprostadil alone or in combination with aspirin, digoxin or warfarin in healthy volunteers and with glyburide in subjects with stable, non-insulin dependent diabetes mellitus."
+glyburide,memantine,glyburide->memantine,undetermined,reverse_text_found,3,"furthermore, memantine did not modify the serum glucose lowering effect of glucovance ® (glyburide and metformin hydrochloride), indicating the absence of a pharmacodynamic interaction."
+dofetilide,medroxyprogesterone,medroxyprogesterone->dofetilide,undetermined,reverse_text_found,1,"in normal female volunteers, hormone replacement therapy (a combination of conjugated estrogens and medroxyprogesterone) did not increase dofetilide exposure."
+dofetilide,omeprazole,omeprazole->dofetilide,undetermined,reverse_text_found,2,"if a patient requires dofetilide and anti-ulcer therapy, it is suggested that omeprazole, ranitidine, or antacids (aluminum and magnesium hydroxides) be used as alternatives to cimetidine, as these agents have no effect on the pharmacokinetic profile of dofetilide."
+dofetilide,propranolol,dofetilide->propranolol,undetermined,no_other_mention,0,
+dofetilide,ranitidine,ranitidine->dofetilide,undetermined,reverse_text_found,2,"if a patient requires dofetilide and anti-ulcer therapy, it is suggested that omeprazole, ranitidine, or antacids (aluminum and magnesium hydroxides) be used as alternatives to cimetidine, as these agents have no effect on the pharmacokinetic profile of dofetilide."
+sorafenib,midazolam,sorafenib->midazolam,undetermined,no_other_mention,0,
+sorafenib,omeprazole,sorafenib->omeprazole,undetermined,reverse_text_found,1,"however, omeprazole, a proton pump inhibitor, administered at a dose of 40 mg once daily for 5 days, did not result in a clinically meaningful change in sorafenib single dose exposure."
+allopurinol,famciclovir,allopurinol->famciclovir,undetermined,no_other_mention,0,
+losartan,ketoconazole,ketoconazole->losartan,undetermined,reverse_text_found,2,"conversion of losartan to its active metabolite after intravenous administration is not affected by ketoconazole, an inhibitor of p450 3a4."
+hydrochlorothiazide,memantine,hydrochlorothiazide->memantine,undetermined,reverse_text_found,3,"drugs eliminated via renal mechanisms because memantine is eliminated in part by tubular secretion, coadministration of drugs that use the same renal cationic system, including hydrochlorothiazide (hctz), triamterene (ta), metformin, cimetidine, ranitidine, quinidine, and nicotine, could potentially result in altered plasma levels of both agents."
+hydrochlorothiazide,irbesartan,hydrochlorothiazide->irbesartan,undetermined,reverse_text_found,29,concomitant nifedipine or hydrochlorothiazide had no effect on irbesartan pharmacokinetics.
+rifabutin,methadone,rifabutin->methadone,undetermined,reverse_text_found,1,alternative treatment for clarithromycin should be considered when treating patients receiving rifabutin anti-tb (tuberculosis) ethambutol 1200 mg 300 mg once a day for 7 days healthy subjects (10) nd isoniazid 300 mg 300 mg once a day for 7 days healthy subjects (6) nd other methadone 20 – 100 mg once a day 300 mg once a day for 13 days hiv infected patients (24) nd ethinylestradiol (ee)/ norethi
+ibuprofen,metformin,ibuprofen->metformin,undetermined,reverse_text_found,199,glyburide 5 mg 500 mg 4 0.78 3 0.63 3 furosemide 40 mg 850 mg 0.87 3 0.69 3 nifedipine 10 mg 850 mg 1.10 4 1.08 propranolol 40 mg 850 mg 1.014 0.94 ibuprofen 400 mg 850 mg 0.975 1.01 5 cimetidine 400 mg 850 mg 0.95 4 1.01 1 all metformin hcl and coadministered drugs were given as single doses.
+ibuprofen,selegiline,ibuprofen->selegiline,undetermined,no_other_mention,0,
+imipramine,olanzapine,olanzapine->imipramine,undetermined,reverse_change_stated,1,"imipramine (75 mg, single dose), a competitive inhibitor of cyp2d6, caused a 19% increase in olanzapine exposure."
+imipramine,asenapine,asenapine->imipramine,undetermined,reverse_text_found,4,"7.2 drugs having no clinically important interactions with asenapine no dosage adjustment of asenapine is necessary when administered concomitantly with paroxetine (see table 12 in drug interactions (7.1) for paroxetine dosage adjustment), imipramine, cimetidine, valporate, lithium, or a cyp3a4 inducer (e.g., carbamazepine, phenytoin, rifampin)."
+topotecan,ranitidine,ranitidine->topotecan,undetermined,no_other_mention,0,
+meclofenamate,propoxyphene,propoxyphene->meclofenamate,undetermined,no_other_mention,0,
+sitagliptin,norethindrone,sitagliptin->norethindrone,undetermined,reverse_text_found,5,effect of sitagliptin on systemic exposure of coadministered drugs coadministered drug dose of coadministered drug * dose of sitagliptin* geometric mean ratio (ratio with/without sitagliptin) no effect = 1.00 auc † c max digoxin 0.25 mg ‡ once daily for 10 days 100 mg ‡ once daily for 10 days digoxin 1.11 § 1.18 glyburide 1.25 mg 200 mg ‡ once daily for 6 days glyburide 1.09 1.01 simvastatin 20 mg
+sitagliptin,rosiglitazone,sitagliptin->rosiglitazone,undetermined,reverse_text_found,5,effect of sitagliptin on systemic exposure of coadministered drugs coadministered drug dose of coadministered drug * dose of sitagliptin* geometric mean ratio (ratio with/without sitagliptin) no effect = 1.00 auc † c max digoxin 0.25 mg ‡ once daily for 10 days 100 mg ‡ once daily for 10 days digoxin 1.11 § 1.18 glyburide 1.25 mg 200 mg ‡ once daily for 6 days glyburide 1.09 1.01 simvastatin 20 mg
+isotretinoin,norethindrone,isotretinoin->norethindrone,undetermined,reverse_text_found,10,7.3 oral contraceptives it is not known if there is an interaction between isotretinoin capsules with oral contraceptives that do not contain norethindrone and ethinyl estradiol.
+isotretinoin,phenytoin,isotretinoin->phenytoin,undetermined,reverse_text_found,3,isotretinoin capsules have not been shown to alter the pharmacokinetics of phenytoin in a study in seven healthy volunteers.
+prasugrel,atorvastatin,atorvastatin->prasugrel,undetermined,no_other_mention,0,
+ketoconazole,eprosartan,ketoconazole->eprosartan,undetermined,no_other_mention,0,
+ketoconazole,fexofenadine,fexofenadine->ketoconazole,path_expected,no_other_mention,0,
+ketoconazole,selegiline,ketoconazole->selegiline,undetermined,reverse_text_found,1,"ketoconazole seven-day treatment with ketoconazole (200 mg per day), a potent inhibitor of cyp3a4, did not affect the steady-state pharmacokinetics of selegiline in subjects who received emsam 6 mg per 24 hours for 7 days and no differences in the pharmacokinetics of ketoconazole were observed [see drug interactions (7.4) and (7.5) ] ."
+olanzapine,lorazepam,lorazepam->olanzapine,undetermined,reverse_text_found,5,"however, this co-administration of lorazepam with olanzapine potentiated the somnolence observed with either drug alone."
+olanzapine,selegiline,olanzapine->selegiline,undetermined,no_other_mention,0,
+maraviroc,levonorgestrel,maraviroc->levonorgestrel,undetermined,no_other_mention,0,
+maraviroc,lamivudine,maraviroc->lamivudine,undetermined,reverse_change_stated,4,treatment-experienced subjects with virologic success by c min quartile (q1 to q4) 150 mg twice daily (with cyp3a inhibitors) 300 mg twice daily (without cyp3a inhibitors) n median c min % subjects with virologic success n median c min % subjects with virologic success placebo 160 - 30.6 35 - 28.6 q1 78 33 52.6 22 13 50.0 q2 77 87 63.6 22 29 68.2 q3 78 166 78.2 22 46 63.6 q4 78 279 74.4 22 97 68.2
+maraviroc,midazolam,maraviroc->midazolam,no_path,no_other_mention,0,
+lacosamide,omeprazole,omeprazole->lacosamide,undetermined,reverse_text_found,9,there was no effect of lacosamide (600 mg/day) on the pharmacokinetics of omeprazole (40 mg single-dose) in healthy subjects.
+lacosamide,phenobarbital,lacosamide->phenobarbital,undetermined,reverse_change_stated,4,"population pharmacokinetics results in patients with partial-onset seizures showed small reductions (15% to 20% lower) in lacosamide plasma concentrations when vimpat was coadministered with carbamazepine, phenobarbital or phenytoin."
+lacosamide,phenytoin,lacosamide->phenytoin,undetermined,reverse_change_stated,4,"population pharmacokinetics results in patients with partial-onset seizures showed small reductions (15% to 20% lower) in lacosamide plasma concentrations when vimpat was coadministered with carbamazepine, phenobarbital or phenytoin."
+levonorgestrel,fesoterodine,fesoterodine->levonorgestrel,undetermined,reverse_change_stated,8,fesoterodine increased the auc and c max of ethinyl estradiol by 1 – 3% and decreased the auc and c max of levonorgestrel by 11 – 13% [see drug interactions (7.6) ] .
+levonorgestrel,alosetron,alosetron->levonorgestrel,undetermined,no_other_mention,0,
+lidocaine,phentolamine,phentolamine->lidocaine,undetermined,no_other_mention,0,
+lorazepam,metoprolol,metoprolol->lorazepam,undetermined,no_other_mention,0,
+lorazepam,metronidazole,metronidazole->lorazepam,undetermined,no_other_mention,0,
+lorazepam,duloxetine,lorazepam->duloxetine,undetermined,no_other_mention,0,
+lorazepam,propoxyphene,propoxyphene->lorazepam,undetermined,no_other_mention,0,
+lorazepam,propranolol,propranolol->lorazepam,undetermined,reverse_change_stated,1,"table 2 impact of propranolol on other drugs other drug effect on their exposure amide anesthetics (lidocaine, bupivacaine, mepivicaine) increased warfarin increased propafenone increased >200% nifedipine increased 80% verapamil none pravastatin, lovastatin decreased 20% fluvastatin none zolmitriptan increased 60% rizatriptan increased 80% thioridazine increased 370% diazepam increased oxazepam, t"
+lorazepam,aripiprazole,lorazepam->aripiprazole,undetermined,reverse_text_found,33,the intensity of sedation was greater with the combination of oral aripiprazole and lorazepam as compared to that observed with aripiprazole alone.
+lorazepam,ranitidine,ranitidine->lorazepam,undetermined,no_other_mention,0,
+memantine,metformin,metformin->memantine,undetermined,reverse_text_found,6,"furthermore, memantine did not modify the serum glucose lowering effect of glucovance ® (glyburide and metformin hydrochloride), indicating the absence of a pharmacodynamic interaction."
+673579,omeprazole,omeprazole->673579,undetermined,no_other_mention,0,
+metformin,propranolol,propranolol->metformin,no_path,reverse_text_found,199,glyburide 5 mg 500 mg 4 0.78 3 0.63 3 furosemide 40 mg 850 mg 0.87 3 0.69 3 nifedipine 10 mg 850 mg 1.10 4 1.08 propranolol 40 mg 850 mg 1.014 0.94 ibuprofen 400 mg 850 mg 0.975 1.01 5 cimetidine 400 mg 850 mg 0.95 4 1.01 1 all metformin hcl and coadministered drugs were given as single doses.
+famciclovir,promethazine,promethazine->famciclovir,undetermined,reverse_text_found,1,"clinical interaction studies of famciclovir with cimetidine and promethazine, in vitro inhibitors of aldehyde oxidase, did not show relevant effects on the formation of penciclovir."
+metoclopramide,tapentadol,metoclopramide->tapentadol,undetermined,no_other_mention,0,
+metoprolol,quinidine,quinidine->metoprolol,no_path,reverse_text_found,12,"drugs that are strong inhibitors of cyp2d6 such as quinidine, fluoxetine, paroxetine, and propafenone were shown to double metoprolol concentrations."
+midazolam,desvenlafaxine,desvenlafaxine->midazolam,undetermined,reverse_text_found,2,"drugs metabolized by cyp3a4 (midazolam) in vitro , desvenlafaxine does not inhibit or induce the cyp3a4 isozyme."
+midazolam,ustekinumab,ustekinumab->midazolam,undetermined,no_other_mention,0,
+midazolam,quinine,quinine->midazolam,undetermined,reverse_text_found,3,this finding indicates that 7-day dosing with quinine sulfate 324 mg every 8 hours did not induce the metabolism of midazolam.
+midazolam,denosumab,denosumab->midazolam,undetermined,reverse_text_found,2,"cytochrome p450 substrates in a study of 17 postmenopausal women with osteoporosis, midazolam (2 mg oral) was administered 2 weeks after a single-dose of denosumab (60 mg subcutaneous injection), which approximates the tmax of denosumab."
+midazolam,cabazitaxel,cabazitaxel->midazolam,undetermined,no_other_mention,0,
+interferon beta-1b,dalfampridine,interferon beta-1b->dalfampridine,undetermined,no_other_mention,0,
+tirofiban,nifedipine,nifedipine->tirofiban,undetermined,no_other_mention,0,
+desvenlafaxine,aripiprazole,desvenlafaxine->aripiprazole,undetermined,reverse_text_found,1,"clinical studies have shown that desvenlafaxine (100 mg daily) does not have a clinically relevant effect on tamoxifen and aripiprazole, compounds that are metabolized by a combination of both cyp2d6 and cyp3a4 enzymes (figure 2)."
+nifedipine,irbesartan,nifedipine->irbesartan,undetermined,reverse_text_found,13,concomitant nifedipine or hydrochlorothiazide had no effect on irbesartan pharmacokinetics.
+nifedipine,rosiglitazone,rosiglitazone->nifedipine,undetermined,no_other_mention,0,
+norethindrone,tazarotene,tazarotene->norethindrone,undetermined,reverse_text_found,7,"in a trial of 27 healthy female subjects between the ages of 20-55 years receiving a combination oral contraceptive tablet containing 1 mg norethindrone and 35 mcg ethinyl estradiol, concomitant use of tazarotene administered as 1.1 mg orally (mean ± sd c max and auc 0-24 of tazarotenic acid were 28.9 ± 9.4 ng/ml and 120.6 ± 28.5 ng·hr/ml) did not affect the pharmacokinetics of norethindrone and e"
+norethindrone,rosiglitazone,rosiglitazone->norethindrone,undetermined,no_other_mention,0,
+norethindrone,montelukast,montelukast->norethindrone,undetermined,reverse_text_found,8,"in drug interaction studies, the recommended clinical dose of montelukast did not have clinically important effects on the pharmacokinetics of the following drugs: oral contraceptives (norethindrone 1 mg/ethinyl estradiol 35 mcg), digoxin, and warfarin."
+omeprazole,tapentadol,omeprazole->tapentadol,undetermined,no_other_mention,0,
+omeprazole,ustekinumab,ustekinumab->omeprazole,undetermined,no_other_mention,0,
+omeprazole,aripiprazole,aripiprazole->omeprazole,undetermined,reverse_text_found,8,"in addition, no dosage adjustment is necessary for substrates of cyp2d6 (e.g., dextromethorphan, fluoxetine, paroxetine, or venlafaxine), cyp2c9 (e.g., warfarin), cyp2c19 (e.g., omeprazole, warfarin), or cyp3a4 (e.g., dextromethorphan) when coadministered with aripiprazole."
+dexlansoprazole,phenytoin,dexlansoprazole->phenytoin,undetermined,reverse_text_found,2,"furthermore, in vivo studies showed that dexlansoprazole did not have an impact on the pharmacokinetics of coadministered phenytoin (cyp2c9 substrate) or theophylline (cyp1a2 substrate)."
+atorvastatin,fenofibrate,fenofibrate->atorvastatin,undetermined,reverse_change_stated,82,effects of co-administered drugs on fenofibric acid systemic exposure from fenofibrate administration co- administered drug dosage regimen of co-administered drug dosage regimen of fenofibrate changes in fenofibric acid exposure auc c max lipid-lowering medications atorvastatin 20 mg once daily for 10 days fenofibrate 160 mg fenofibrate oral tablet once daily for 10 days ↓ 2% ↓ 4% pravastatin 40 m
+eprosartan,ranitidine,ranitidine->eprosartan,undetermined,no_other_mention,0,
+rosiglitazone,ranitidine,ranitidine->rosiglitazone,no_path,no_other_mention,0,
+prednisolone,montelukast,montelukast->prednisolone,undetermined,reverse_text_found,28,"in drug-interaction studies, the recommended clinical dose of montelukast did not have clinically important effects on the pharmacokinetics of the following drugs: theophylline, prednisone and prednisolone."
+prednisolone,cabazitaxel,prednisolone->cabazitaxel,undetermined,no_other_mention,0,
+prednisone,montelukast,montelukast->prednisone,undetermined,reverse_text_found,28,"in drug-interaction studies, the recommended clinical dose of montelukast did not have clinically important effects on the pharmacokinetics of the following drugs: theophylline, prednisone and prednisolone."
+propafenone,quinidine,quinidine->propafenone,no_path,reverse_change_stated,3,a 100 mg dose of quinidine increased steady state concentrations of propafenone 3-fold.
+fexofenadine,montelukast,montelukast->fexofenadine,no_path,reverse_text_found,11,"oral contraceptives, fexofenadine, digoxin and warfarin in drug interaction studies, the recommended clinical dose of montelukast did not have clinically important effects on the pharmacokinetics of the following drugs: oral contraceptives (norethindrone 1 mg/ethinyl estradiol 35 mcg), digoxin and warfarin."
+propranolol,quinidine,quinidine->propranolol,no_path,reverse_change_stated,2,quinidine increases the concentration of propranolol and produces greater degrees of clinical beta-blockade and may cause postural hypotension.
+pseudoephedrine,selegiline,selegiline->pseudoephedrine,undetermined,reverse_text_found,1,"monitor blood pressure if sympathomimetic agents (e.g., phenylpropanolamine (ppa) or pseudoephedrine) are used with emsam, even though selegiline does not appear to affect the pharmacokinetics of ppa or pseudoephedrine [see clinical pharmacology (12.3) ] ."
+quinidine,quinine,quinidine->quinine,undetermined,reverse_text_found,5,"conversely, the pharmacokinetics of quinidine are not significantly affected by caffeine, ciprofloxacin, digoxin, felodipine, omeprazole, or quinine ."

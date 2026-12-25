@@ -1,0 +1,62 @@
+[
+  {
+    "test": "reference",
+    "retrieved": [
+      "patient1",
+      "patient2",
+      "patient3"
+    ],
+    "differences": [
+      "patient1",
+      "patient2",
+      "patient3"
+    ]
+  },
+  {
+    "test": "same dose count",
+    "retrieved": [
+      "patient1",
+      "patient2",
+      "patient3"
+    ],
+    "differences": [
+      "patient2",
+      "patient3"
+    ]
+  },
+  {
+    "test": "same route",
+    "retrieved": [
+      "patient1",
+      "patient2",
+      "patient3"
+    ],
+    "differences": [
+      "patient1",
+      "patient3"
+    ]
+  },
+  {
+    "test": "single analyte part",
+    "retrieved": [
+      "patient1",
+      "patient2",
+      "patient3"
+    ],
+    "differences": [
+      "patient1",
+      "patient2"
+    ]
+  },
+  {
+    "test": "withhold direction annotation",
+    "retrieved": [
+      "patient1",
+      "patient3"
+    ],
+    "differences": [
+      "patient1",
+      "patient3"
+    ]
+  }
+]

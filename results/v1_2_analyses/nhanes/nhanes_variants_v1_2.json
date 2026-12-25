@@ -1,0 +1,337 @@
+{
+ "base": {
+  "variant": "v1.1 condition labels",
+  "unconditional_any": {
+   "n_participants": 717,
+   "weighted_millions": 15.124,
+   "se_millions": 1.067,
+   "pct_of_population": 4.692,
+   "rse_pct": 7.1,
+   "reliable": true
+  },
+  "unconditional_N1": {
+   "n_participants": 553,
+   "weighted_millions": 12.27,
+   "se_millions": 0.858,
+   "pct_of_population": 3.807,
+   "rse_pct": 7.0,
+   "reliable": true
+  },
+  "N1_reverse_undetermined": {
+   "n_participants": 493,
+   "weighted_millions": 10.926,
+   "se_millions": 0.843,
+   "pct_of_population": 3.39,
+   "rse_pct": 7.7,
+   "reliable": true
+  },
+  "N1_reverse_no_path": {
+   "n_participants": 109,
+   "weighted_millions": 2.508,
+   "se_millions": 0.381,
+   "pct_of_population": 0.778,
+   "rse_pct": 15.2,
+   "reliable": true
+  },
+  "N1_reverse_path_expected_or_possible": {
+   "n_participants": 0,
+   "weighted_millions": 0.0,
+   "se_millions": 0.0,
+   "pct_of_population": 0.0,
+   "rse_pct": null,
+   "reliable": false
+  },
+  "unconditional_N2": {
+   "n_participants": 146,
+   "weighted_millions": 3.074,
+   "se_millions": 0.534,
+   "pct_of_population": 0.954,
+   "rse_pct": 17.4,
+   "reliable": true
+  },
+  "conditional_only_any": {
+   "n_participants": 135,
+   "weighted_millions": 3.602,
+   "se_millions": 0.7,
+   "pct_of_population": 1.117,
+   "rse_pct": 19.4,
+   "reliable": true
+  },
+  "unconditional_listed_in_ddinter": {
+   "n_participants": 212,
+   "weighted_millions": 5.354,
+   "se_millions": 0.593,
+   "pct_of_population": 1.661,
+   "rse_pct": 11.1,
+   "reliable": true
+  }
+ },
+ "upper": {
+  "variant": "normal-use rule, review cases kept as restrictions",
+  "unconditional_any": {
+   "n_participants": 722,
+   "weighted_millions": 15.331,
+   "se_millions": 1.133,
+   "pct_of_population": 4.756,
+   "rse_pct": 7.4,
+   "reliable": true
+  },
+  "unconditional_N1": {
+   "n_participants": 558,
+   "weighted_millions": 12.464,
+   "se_millions": 0.917,
+   "pct_of_population": 3.867,
+   "rse_pct": 7.4,
+   "reliable": true
+  },
+  "N1_reverse_undetermined": {
+   "n_participants": 498,
+   "weighted_millions": 11.12,
+   "se_millions": 0.903,
+   "pct_of_population": 3.45,
+   "rse_pct": 8.1,
+   "reliable": true
+  },
+  "N1_reverse_no_path": {
+   "n_participants": 109,
+   "weighted_millions": 2.508,
+   "se_millions": 0.381,
+   "pct_of_population": 0.778,
+   "rse_pct": 15.2,
+   "reliable": true
+  },
+  "N1_reverse_path_expected_or_possible": {
+   "n_participants": 0,
+   "weighted_millions": 0.0,
+   "se_millions": 0.0,
+   "pct_of_population": 0.0,
+   "rse_pct": null,
+   "reliable": false
+  },
+  "unconditional_N2": {
+   "n_participants": 147,
+   "weighted_millions": 3.092,
+   "se_millions": 0.534,
+   "pct_of_population": 0.959,
+   "rse_pct": 17.3,
+   "reliable": true
+  },
+  "conditional_only_any": {
+   "n_participants": 120,
+   "weighted_millions": 3.18,
+   "se_millions": 0.601,
+   "pct_of_population": 0.987,
+   "rse_pct": 18.9,
+   "reliable": true
+  },
+  "unconditional_listed_in_ddinter": {
+   "n_participants": 213,
+   "weighted_millions": 5.372,
+   "se_millions": 0.594,
+   "pct_of_population": 1.667,
+   "rse_pct": 11.0,
+   "reliable": true
+  }
+ },
+ "lower": {
+  "variant": "normal-use rule, review cases treated as normal use",
+  "unconditional_any": {
+   "n_participants": 787,
+   "weighted_millions": 16.99,
+   "se_millions": 1.305,
+   "pct_of_population": 5.271,
+   "rse_pct": 7.7,
+   "reliable": true
+  },
+  "unconditional_N1": {
+   "n_participants": 628,
+   "weighted_millions": 14.182,
+   "se_millions": 1.112,
+   "pct_of_population": 4.4,
+   "rse_pct": 7.8,
+   "reliable": true
+  },
+  "N1_reverse_undetermined": {
+   "n_participants": 569,
+   "weighted_millions": 12.841,
+   "se_millions": 1.096,
+   "pct_of_population": 3.984,
+   "rse_pct": 8.5,
+   "reliable": true
+  },
+  "N1_reverse_no_path": {
+   "n_participants": 110,
+   "weighted_millions": 2.518,
+   "se_millions": 0.382,
+   "pct_of_population": 0.781,
+   "rse_pct": 15.2,
+   "reliable": true
+  },
+  "N1_reverse_path_expected_or_possible": {
+   "n_participants": 0,
+   "weighted_millions": 0.0,
+   "se_millions": 0.0,
+   "pct_of_population": 0.0,
+   "rse_pct": null,
+   "reliable": false
+  },
+  "unconditional_N2": {
+   "n_participants": 147,
+   "weighted_millions": 3.092,
+   "se_millions": 0.534,
+   "pct_of_population": 0.959,
+   "rse_pct": 17.3,
+   "reliable": true
+  },
+  "conditional_only_any": {
+   "n_participants": 37,
+   "weighted_millions": 1.018,
+   "se_millions": 0.272,
+   "pct_of_population": 0.316,
+   "rse_pct": 26.7,
+   "reliable": true
+  },
+  "unconditional_listed_in_ddinter": {
+   "n_participants": 288,
+   "weighted_millions": 7.157,
+   "se_millions": 0.714,
+   "pct_of_population": 2.22,
+   "rse_pct": 10.0,
+   "reliable": true
+  }
+ },
+ "upper_rev_change": {
+  "variant": "as 'upper', and pairs whose labels state a change in the undocumented direction (step 26) moved out of 'undetermined'",
+  "unconditional_any": {
+   "n_participants": 722,
+   "weighted_millions": 15.331,
+   "se_millions": 1.133,
+   "pct_of_population": 4.756,
+   "rse_pct": 7.4,
+   "reliable": true
+  },
+  "unconditional_N1": {
+   "n_participants": 558,
+   "weighted_millions": 12.464,
+   "se_millions": 0.917,
+   "pct_of_population": 3.867,
+   "rse_pct": 7.4,
+   "reliable": true
+  },
+  "N1_reverse_undetermined": {
+   "n_participants": 464,
+   "weighted_millions": 10.242,
+   "se_millions": 0.906,
+   "pct_of_population": 3.178,
+   "rse_pct": 8.8,
+   "reliable": true
+  },
+  "N1_reverse_no_path": {
+   "n_participants": 76,
+   "weighted_millions": 1.517,
+   "se_millions": 0.282,
+   "pct_of_population": 0.471,
+   "rse_pct": 18.6,
+   "reliable": true
+  },
+  "N1_reverse_path_expected_or_possible": {
+   "n_participants": 85,
+   "weighted_millions": 2.432,
+   "se_millions": 0.378,
+   "pct_of_population": 0.755,
+   "rse_pct": 15.6,
+   "reliable": true
+  },
+  "unconditional_N2": {
+   "n_participants": 147,
+   "weighted_millions": 3.092,
+   "se_millions": 0.534,
+   "pct_of_population": 0.959,
+   "rse_pct": 17.3,
+   "reliable": true
+  },
+  "conditional_only_any": {
+   "n_participants": 120,
+   "weighted_millions": 3.18,
+   "se_millions": 0.601,
+   "pct_of_population": 0.987,
+   "rse_pct": 18.9,
+   "reliable": true
+  },
+  "unconditional_listed_in_ddinter": {
+   "n_participants": 213,
+   "weighted_millions": 5.372,
+   "se_millions": 0.594,
+   "pct_of_population": 1.667,
+   "rse_pct": 11.0,
+   "reliable": true
+  }
+ },
+ "upper_rev_anytext": {
+  "variant": "as 'upper', and every pair with any other sentence naming both drugs (step 26) moved out of 'undetermined' (lower bound)",
+  "unconditional_any": {
+   "n_participants": 722,
+   "weighted_millions": 15.331,
+   "se_millions": 1.133,
+   "pct_of_population": 4.756,
+   "rse_pct": 7.4,
+   "reliable": true
+  },
+  "unconditional_N1": {
+   "n_participants": 558,
+   "weighted_millions": 12.464,
+   "se_millions": 0.917,
+   "pct_of_population": 3.867,
+   "rse_pct": 7.4,
+   "reliable": true
+  },
+  "N1_reverse_undetermined": {
+   "n_participants": 82,
+   "weighted_millions": 2.174,
+   "se_millions": 0.486,
+   "pct_of_population": 0.674,
+   "rse_pct": 22.4,
+   "reliable": true
+  },
+  "N1_reverse_no_path": {
+   "n_participants": 12,
+   "weighted_millions": 0.154,
+   "se_millions": 0.058,
+   "pct_of_population": 0.048,
+   "rse_pct": 37.8,
+   "reliable": false
+  },
+  "N1_reverse_path_expected_or_possible": {
+   "n_participants": 491,
+   "weighted_millions": 10.778,
+   "se_millions": 0.746,
+   "pct_of_population": 3.344,
+   "rse_pct": 6.9,
+   "reliable": true
+  },
+  "unconditional_N2": {
+   "n_participants": 147,
+   "weighted_millions": 3.092,
+   "se_millions": 0.534,
+   "pct_of_population": 0.959,
+   "rse_pct": 17.3,
+   "reliable": true
+  },
+  "conditional_only_any": {
+   "n_participants": 120,
+   "weighted_millions": 3.18,
+   "se_millions": 0.601,
+   "pct_of_population": 0.987,
+   "rse_pct": 18.9,
+   "reliable": true
+  },
+  "unconditional_listed_in_ddinter": {
+   "n_participants": 213,
+   "weighted_millions": 5.372,
+   "se_millions": 0.594,
+   "pct_of_population": 1.667,
+   "rse_pct": 11.0,
+   "reliable": true
+  }
+ }
+}

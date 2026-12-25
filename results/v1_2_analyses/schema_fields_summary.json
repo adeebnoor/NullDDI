@@ -1,0 +1,30 @@
+{
+ "script": "24_schema_fields_v1_2.py",
+ "version": "1.2.0",
+ "input_sha256": {
+  "nullddi_statements.csv": "0e4947250e958b9614bb910aa60158a261247205968737e85b560eb57c493257",
+  "nullddi_evidence_sentences.csv": "b58830e4a046751a1e4483e7e4f79516d95c006402d9a1bc7b122714bfcd91f3"
+ },
+ "statements": 1104,
+ "directional": 1032,
+ "directional_by_evidence_type_main": {
+  "clinical_study": 771,
+  "design_not_stated": 261
+ },
+ "directional_without_clinical_study": 261,
+ "directional_by_analyte": {
+  "parent_implied": 913,
+  "other_endpoint": 38,
+  "metabolite_named": 78,
+  "combined": 3
+ },
+ "directional_by_food_state": {
+  "not_stated": 1029,
+  "fed": 3
+ },
+ "combined_measure_statements": [
+  "NDDI-00490 posaconazole -> alectinib",
+  "NDDI-00495 esomeprazole -> alectinib",
+  "NDDI-01016 rifampin -> alectinib"
+ ]
+}

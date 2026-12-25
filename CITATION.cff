@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use NullDDI, please cite the dataset and the paper."
-title: "NullDDI: documented drug non-interactions from US drug labels"
-version: "1.0"
-date-released: 2026-11-20
+title: "NullDDI: documented drug non-interactions from US drug labels (reference, representation examples and analysis code)"
+version: "1.2.0"
+date-released: 2026-12-25
 license: CC-BY-4.0
 type: dataset
 authors:

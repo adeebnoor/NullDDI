@@ -1,0 +1,327 @@
+{
+ "script": "12d_nhanes_reverse_study_v1_2.py",
+ "pairs_N1": 760,
+ "N1_pairs_by_other_direction": {
+  "no_clinical_study": 512,
+  "clinical_study_documented": 149,
+  "uncertain": 99
+ },
+ "N1_pairs_by_fda_x_other": {
+  "fda_undetermined|no_clinical_study": 431,
+  "fda_undetermined|clinical_study_documented": 128,
+  "fda_undetermined|uncertain": 85,
+  "fda_path|clinical_study_documented": 7,
+  "fda_no_path|no_clinical_study": 76,
+  "fda_no_path|uncertain": 12,
+  "fda_path|uncertain": 2,
+  "fda_no_path|clinical_study_documented": 14,
+  "fda_path|no_clinical_study": 5
+ },
+ "units_unmatched": 0,
+ "groups": {
+  "N1_no_clinical_study_ddinter_listed": {
+   "n_participants": 135,
+   "weighted_millions": 2.881,
+   "se_millions": 0.422,
+   "rse_pct": 14.7,
+   "reliable": true
+  },
+  "N1_no_clinical_study_ddinter_major": {
+   "n_participants": 0,
+   "weighted_millions": 0.0,
+   "se_millions": 0.0,
+   "rse_pct": null,
+   "reliable": false
+  },
+  "N1_no_clinical_study_ddinter_major_or_moderate": {
+   "n_participants": 41,
+   "weighted_millions": 0.787,
+   "se_millions": 0.259,
+   "rse_pct": 32.9,
+   "reliable": false
+  },
+  "unconditional_N1": {
+   "n_participants": 558,
+   "weighted_millions": 12.464,
+   "se_millions": 0.917,
+   "rse_pct": 7.4,
+   "reliable": true
+  },
+  "N1_fda_undetermined": {
+   "n_participants": 498,
+   "weighted_millions": 11.12,
+   "se_millions": 0.903,
+   "rse_pct": 8.1,
+   "reliable": true
+  },
+  "N1_clinical_study_documented": {
+   "n_participants": 113,
+   "weighted_millions": 2.8,
+   "se_millions": 0.399,
+   "rse_pct": 14.3,
+   "reliable": true
+  },
+  "N1_no_clinical_study": {
+   "n_participants": 413,
+   "weighted_millions": 8.52,
+   "se_millions": 0.645,
+   "rse_pct": 7.6,
+   "reliable": true
+  },
+  "N1_uncertain": {
+   "n_participants": 99,
+   "weighted_millions": 2.946,
+   "se_millions": 0.403,
+   "rse_pct": 13.7,
+   "reliable": true
+  },
+  "N1_fda_undetermined_and_no_clinical_study": {
+   "n_participants": 348,
+   "weighted_millions": 6.805,
+   "se_millions": 0.563,
+   "rse_pct": 8.3,
+   "reliable": true
+  },
+  "N1_fda_undetermined_and_clinical_study_documented": {
+   "n_participants": 99,
+   "weighted_millions": 2.553,
+   "se_millions": 0.438,
+   "rse_pct": 17.2,
+   "reliable": true
+  }
+ },
+ "N1_no_clinical_study_pairs_used": 54,
+ "N1_no_clinical_study_pairs_used_by_ddinter_level": {
+  "not listed": 32,
+  "Minor": 4,
+  "Unknown": 12,
+  "Moderate": 6
+ },
+ "top_pairs_no_clinical_study": [
+  {
+   "pair": "amlodipine + atorvastatin",
+   "documented": "amlodipine->atorvastatin",
+   "ddinter_level": "",
+   "n_participants": 215,
+   "weighted_thousands": 3833.0,
+   "rse_pct": 12.2,
+   "reliable": true
+  },
+  {
+   "pair": "pioglitazone + metformin",
+   "documented": "pioglitazone->metformin",
+   "ddinter_level": "Unknown",
+   "n_participants": 32,
+   "weighted_thousands": 920.3,
+   "rse_pct": 24.9,
+   "reliable": true
+  },
+  {
+   "pair": "warfarin + atorvastatin",
+   "documented": "atorvastatin->warfarin",
+   "ddinter_level": "Minor",
+   "n_participants": 32,
+   "weighted_thousands": 582.8,
+   "rse_pct": 26.2,
+   "reliable": true
+  },
+  {
+   "pair": "lorazepam + metoprolol",
+   "documented": "metoprolol->lorazepam",
+   "ddinter_level": "",
+   "n_participants": 16,
+   "weighted_thousands": 397.3,
+   "rse_pct": 41.1,
+   "reliable": false
+  },
+  {
+   "pair": "clopidogrel + pantoprazole",
+   "documented": "pantoprazole->clopidogrel",
+   "ddinter_level": "Moderate",
+   "n_participants": 30,
+   "weighted_thousands": 352.8,
+   "rse_pct": 25.4,
+   "reliable": true
+  },
+  {
+   "pair": "lorazepam + duloxetine",
+   "documented": "lorazepam->duloxetine",
+   "ddinter_level": "",
+   "n_participants": 5,
+   "weighted_thousands": 256.9,
+   "rse_pct": 62.1,
+   "reliable": false
+  },
+  {
+   "pair": "warfarin + amlodipine",
+   "documented": "amlodipine->warfarin",
+   "ddinter_level": "Unknown",
+   "n_participants": 12,
+   "weighted_thousands": 245.3,
+   "rse_pct": 43.1,
+   "reliable": false
+  },
+  {
+   "pair": "clonazepam + fluoxetine",
+   "documented": "fluoxetine->clonazepam",
+   "ddinter_level": "",
+   "n_participants": 9,
+   "weighted_thousands": 232.5,
+   "rse_pct": 56.3,
+   "reliable": false
+  },
+  {
+   "pair": "lorazepam + propranolol",
+   "documented": "propranolol->lorazepam",
+   "ddinter_level": "",
+   "n_participants": 5,
+   "weighted_thousands": 204.2,
+   "rse_pct": 63.6,
+   "reliable": false
+  },
+  {
+   "pair": "warfarin + pravastatin",
+   "documented": "pravastatin->warfarin",
+   "ddinter_level": "Minor",
+   "n_participants": 6,
+   "weighted_thousands": 162.2,
+   "rse_pct": 54.5,
+   "reliable": false
+  },
+  {
+   "pair": "fexofenadine + montelukast",
+   "documented": "montelukast->fexofenadine",
+   "ddinter_level": "Unknown",
+   "n_participants": 4,
+   "weighted_thousands": 160.8,
+   "rse_pct": 69.8,
+   "reliable": false
+  },
+  {
+   "pair": "glyburide + sitagliptin",
+   "documented": "sitagliptin->glyburide",
+   "ddinter_level": "Moderate",
+   "n_participants": 2,
+   "weighted_thousands": 140.3,
+   "rse_pct": 94.6,
+   "reliable": false
+  },
+  {
+   "pair": "hydrochlorothiazide + memantine",
+   "documented": "hydrochlorothiazide->memantine",
+   "ddinter_level": "",
+   "n_participants": 6,
+   "weighted_thousands": 139.0,
+   "rse_pct": 44.5,
+   "reliable": false
+  },
+  {
+   "pair": "sumatriptan + topiramate",
+   "documented": "topiramate->sumatriptan",
+   "ddinter_level": "",
+   "n_participants": 6,
+   "weighted_thousands": 116.7,
+   "rse_pct": 54.5,
+   "reliable": false
+  },
+  {
+   "pair": "hydrochlorothiazide + irbesartan",
+   "documented": "hydrochlorothiazide->irbesartan",
+   "ddinter_level": "",
+   "n_participants": 2,
+   "weighted_thousands": 103.7,
+   "rse_pct": 96.2,
+   "reliable": false
+  },
+  {
+   "pair": "warfarin + citalopram",
+   "documented": "citalopram->warfarin",
+   "ddinter_level": "Moderate",
+   "n_participants": 4,
+   "weighted_thousands": 100.2,
+   "rse_pct": 55.4,
+   "reliable": false
+  },
+  {
+   "pair": "apixaban + famotidine",
+   "documented": "famotidine->apixaban",
+   "ddinter_level": "",
+   "n_participants": 3,
+   "weighted_thousands": 98.7,
+   "rse_pct": 84.5,
+   "reliable": false
+  },
+  {
+   "pair": "warfarin + lansoprazole",
+   "documented": "lansoprazole->warfarin",
+   "ddinter_level": "Moderate",
+   "n_participants": 3,
+   "weighted_thousands": 96.6,
+   "rse_pct": 69.9,
+   "reliable": false
+  },
+  {
+   "pair": "sildenafil + atorvastatin",
+   "documented": "atorvastatin->sildenafil",
+   "ddinter_level": "",
+   "n_participants": 9,
+   "weighted_thousands": 93.1,
+   "rse_pct": 46.4,
+   "reliable": false
+  },
+  {
+   "pair": "warfarin + valsartan",
+   "documented": "warfarin->valsartan",
+   "ddinter_level": "Unknown",
+   "n_participants": 6,
+   "weighted_thousands": 92.4,
+   "rse_pct": 48.0,
+   "reliable": false
+  },
+  {
+   "pair": "warfarin + memantine",
+   "documented": "memantine->warfarin",
+   "ddinter_level": "Unknown",
+   "n_participants": 3,
+   "weighted_thousands": 85.0,
+   "rse_pct": 86.7,
+   "reliable": false
+  },
+  {
+   "pair": "ethinyl estradiol + montelukast",
+   "documented": "montelukast->ethinyl estradiol",
+   "ddinter_level": "",
+   "n_participants": 6,
+   "weighted_thousands": 84.7,
+   "rse_pct": 43.2,
+   "reliable": false
+  },
+  {
+   "pair": "brexpiprazole + omeprazole",
+   "documented": "omeprazole->brexpiprazole",
+   "ddinter_level": "",
+   "n_participants": 2,
+   "weighted_thousands": 79.4,
+   "rse_pct": 74.0,
+   "reliable": false
+  },
+  {
+   "pair": "warfarin + duloxetine",
+   "documented": "duloxetine->warfarin",
+   "ddinter_level": "Moderate",
+   "n_participants": 1,
+   "weighted_thousands": 70.3,
+   "rse_pct": 100.0,
+   "reliable": false
+  },
+  {
+   "pair": "ezetimibe + fenofibrate",
+   "documented": "fenofibrate->ezetimibe",
+   "ddinter_level": "",
+   "n_participants": 1,
+   "weighted_thousands": 67.2,
+   "rse_pct": 100.0,
+   "reliable": false
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix sulo:   <https://w3id.org/sulo/> .
+@prefix pro:    <https://w3id.org/ontostart/pro/> .
+@prefix ddi:    <https://w3id.org/ontostart/ddi/> .
+@prefix rxnorm: <http://purl.bioontology.org/ontology/RXNORM/> .
+@prefix obo:    <http://purl.obolibrary.org/obo/> .
+@prefix phkg:   <https://w3id.org/nullddi/example/phkg/> .
+
+# A personal health knowledge graph fragment, modelled the way the SULO paper models
+# a care encounter (Fig. 7): processes, roles, and SOLID quantities. Two patients, each
+# taking a drug pair for which NullDDI holds a documented null result.
+# Fictional patients; the regimens are ordinary clinical ones.
+
+phkg:graph {
+
+  ##### Patient 1: sotorasib + rifampin, both oral, rifampin taken daily
+  phkg:patient1 a sulo:SpatialObject ; dct:identifier "P1" .
+
+  phkg:p1SotorasibUse a ddi:DrugAdministration ;
+    sulo:hasParticipant phkg:p1PatientRole1 , phkg:p1SotorasibConsumedRole ;
+    sulo:hasFeature phkg:p1SotorasibRoute , phkg:p1SotorasibDose , phkg:p1SotorasibDosesPerDay ;
+    sulo:atTime [ a sulo:TimeInterval ;
+       sulo:hasDirectPart [ a sulo:StartTime ; sulo:hasValue "2026-09-01T00:00:00Z"^^xsd:dateTime ] ] .
+  phkg:p1PatientRole1 a obo:OMRSE_00000011 ; sulo:isFeatureOf phkg:patient1 .
+  phkg:p1SotorasibConsumedRole a pro:ConsumedRole ; sulo:isFeatureOf phkg:p1SotorasibPreparation .
+  phkg:p1SotorasibPreparation a ddi:PharmaceuticalPreparation , rxnorm:2550719 ;
+    sulo:hasPart phkg:p1SotorasibIngredient .
+  phkg:p1SotorasibIngredient a rxnorm:2550714 ; sulo:hasFeature [ a ddi:ActiveIngredientRole ] .
+  phkg:p1SotorasibRoute a ddi:OralRoute .
+  phkg:p1SotorasibDose a ddi:Dose ; sulo:hasValue 960 ; sulo:hasPart [ a obo:UO_0000022 ] .
+  phkg:p1SotorasibDosesPerDay a ddi:DosesPerDay ; sulo:hasValue 1 .
+
+  phkg:p1RifampinUse a ddi:DrugAdministration ;
+    sulo:hasParticipant phkg:p1PatientRole2 , phkg:p1RifampinConsumedRole ;
+    sulo:hasFeature phkg:p1RifampinRoute , phkg:p1RifampinDose , phkg:p1RifampinDosesPerDay , phkg:p1RifampinNumberOfDoses ;
+    sulo:atTime [ a sulo:TimeInterval ;
+       sulo:hasDirectPart [ a sulo:StartTime ; sulo:hasValue "2026-09-03T00:00:00Z"^^xsd:dateTime ] ] .
+  phkg:p1PatientRole2 a obo:OMRSE_00000011 ; sulo:isFeatureOf phkg:patient1 .
+  phkg:p1RifampinConsumedRole a pro:ConsumedRole ; sulo:isFeatureOf phkg:p1RifampinPreparation .
+  phkg:p1RifampinPreparation a ddi:PharmaceuticalPreparation , rxnorm:198202 ;
+    sulo:hasPart phkg:p1RifampinIngredient .
+  phkg:p1RifampinIngredient a rxnorm:9384 ; sulo:hasFeature [ a ddi:ActiveIngredientRole ] .
+  phkg:p1RifampinRoute a ddi:OralRoute .
+  phkg:p1RifampinDose a ddi:Dose ; sulo:hasValue 600 ; sulo:hasPart [ a obo:UO_0000022 ] .
+  phkg:p1RifampinDosesPerDay a ddi:DosesPerDay ; sulo:hasValue 1 .
+  phkg:p1RifampinNumberOfDoses a ddi:NumberOfDoses ; sulo:hasValue 28 .   # a course, not one dose
+
+  ##### Patient 2: tiotropium by inhalation + cimetidine orally
+  phkg:patient2 a sulo:SpatialObject ; dct:identifier "P2" .
+
+  phkg:p2TiotropiumUse a ddi:DrugAdministration ;
+    sulo:hasParticipant phkg:p2PatientRole1 , phkg:p2TiotropiumConsumedRole ;
+    sulo:hasFeature phkg:p2TiotropiumRoute , phkg:p2TiotropiumDosesPerDay .
+  phkg:p2PatientRole1 a obo:OMRSE_00000011 ; sulo:isFeatureOf phkg:patient2 .
+  phkg:p2TiotropiumConsumedRole a pro:ConsumedRole ; sulo:isFeatureOf phkg:p2TiotropiumPreparation .
+  phkg:p2TiotropiumPreparation a ddi:PharmaceuticalPreparation , rxnorm:1552009 ;
+    sulo:hasPart phkg:p2TiotropiumIngredient .
+  phkg:p2TiotropiumIngredient a rxnorm:69120 ; sulo:hasFeature [ a ddi:ActiveIngredientRole ] .
+  phkg:p2TiotropiumRoute a ddi:InhalationRoute .
+  phkg:p2TiotropiumDosesPerDay a ddi:DosesPerDay ; sulo:hasValue 1 .
+
+  phkg:p2CimetidineUse a ddi:DrugAdministration ;
+    sulo:hasParticipant phkg:p2PatientRole2 , phkg:p2CimetidineConsumedRole ;
+    sulo:hasFeature phkg:p2CimetidineRoute , phkg:p2CimetidineDose , phkg:p2CimetidineDosesPerDay .
+  phkg:p2PatientRole2 a obo:OMRSE_00000011 ; sulo:isFeatureOf phkg:patient2 .
+  phkg:p2CimetidineConsumedRole a pro:ConsumedRole ; sulo:isFeatureOf phkg:p2CimetidinePreparation .
+  phkg:p2CimetidinePreparation a ddi:PharmaceuticalPreparation , rxnorm:197507 ;
+    sulo:hasPart phkg:p2CimetidineIngredient .
+  phkg:p2CimetidineIngredient a rxnorm:2541 ; sulo:hasFeature [ a ddi:ActiveIngredientRole ] .
+  phkg:p2CimetidineRoute a ddi:OralRoute .
+  phkg:p2CimetidineDose a ddi:Dose ; sulo:hasValue 400 ; sulo:hasPart [ a obo:UO_0000022 ] .
+  phkg:p2CimetidineDosesPerDay a ddi:DosesPerDay ; sulo:hasValue 3 .
+
+  ##### Patient 3: alectinib + rifampin, both oral, rifampin taken daily
+  phkg:patient3 a sulo:SpatialObject ; dct:identifier "P3" .
+
+  phkg:p3AlectinibUse a ddi:DrugAdministration ;
+    sulo:hasParticipant phkg:p3PatientRole1 , phkg:p3AlectinibConsumedRole ;
+    sulo:hasFeature phkg:p3AlectinibRoute , phkg:p3AlectinibDose , phkg:p3AlectinibDosesPerDay .
+  phkg:p3PatientRole1 a obo:OMRSE_00000011 ; sulo:isFeatureOf phkg:patient3 .
+  phkg:p3AlectinibConsumedRole a pro:ConsumedRole ; sulo:isFeatureOf phkg:p3AlectinibPreparation .
+  phkg:p3AlectinibPreparation a ddi:PharmaceuticalPreparation , rxnorm:1727479 ;
+    sulo:hasPart phkg:p3AlectinibIngredient .
+  phkg:p3AlectinibIngredient a rxnorm:1727455 ; sulo:hasFeature [ a ddi:ActiveIngredientRole ] .
+  phkg:p3AlectinibRoute a ddi:OralRoute .
+  phkg:p3AlectinibDose a ddi:Dose ; sulo:hasValue 600 ; sulo:hasPart [ a obo:UO_0000022 ] .
+  phkg:p3AlectinibDosesPerDay a ddi:DosesPerDay ; sulo:hasValue 2 .
+
+  phkg:p3RifampinUse a ddi:DrugAdministration ;
+    sulo:hasParticipant phkg:p3PatientRole2 , phkg:p3RifampinConsumedRole ;
+    sulo:hasFeature phkg:p3RifampinRoute , phkg:p3RifampinDose , phkg:p3RifampinDosesPerDay , phkg:p3RifampinNumberOfDoses .
+  phkg:p3PatientRole2 a obo:OMRSE_00000011 ; sulo:isFeatureOf phkg:patient3 .
+  phkg:p3RifampinConsumedRole a pro:ConsumedRole ; sulo:isFeatureOf phkg:p3RifampinPreparation .
+  phkg:p3RifampinPreparation a ddi:PharmaceuticalPreparation , rxnorm:198202 ;
+    sulo:hasPart phkg:p3RifampinIngredient .
+  phkg:p3RifampinIngredient a rxnorm:9384 ; sulo:hasFeature [ a ddi:ActiveIngredientRole ] .
+  phkg:p3RifampinRoute a ddi:OralRoute .
+  phkg:p3RifampinDose a ddi:Dose ; sulo:hasValue 600 ; sulo:hasPart [ a obo:UO_0000022 ] .
+  phkg:p3RifampinDosesPerDay a ddi:DosesPerDay ; sulo:hasValue 1 .
+  phkg:p3RifampinNumberOfDoses a ddi:NumberOfDoses ; sulo:hasValue 28 .
+}

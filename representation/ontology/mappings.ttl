@@ -1,0 +1,33 @@
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sulo:   <https://w3id.org/sulo/> .
+@prefix ddi:    <https://w3id.org/ontostart/ddi/> .
+@prefix rxnorm: <http://purl.bioontology.org/ontology/RXNORM/> .
+@prefix obo:    <http://purl.obolibrary.org/obo/> .
+@prefix ex:     <https://w3id.org/nullddi/example/> .
+
+# External classes used to type instances, mapped to the ddi/SULO layer as in sulo2snomed.ttl.
+# RxNorm term types: IN -> moiety portion; PIN -> substance portion (salt form);
+# SCD/SBD -> pharmaceutical preparation. Codes checked against RxNav, 27 Nov 2026.
+
+rxnorm:9384    a owl:Class ; rdfs:label "rifampin (IN)" ;    rdfs:subClassOf ddi:MoietyPortion .
+rxnorm:2550714 a owl:Class ; rdfs:label "sotorasib (IN)" ;   rdfs:subClassOf ddi:MoietyPortion .
+rxnorm:1727455 a owl:Class ; rdfs:label "alectinib (IN)" ;   rdfs:subClassOf ddi:MoietyPortion .
+rxnorm:1727454 a owl:Class ; rdfs:label "alectinib hydrochloride (PIN)" ; rdfs:subClassOf ddi:SubstancePortion .
+rxnorm:69120   a owl:Class ; rdfs:label "tiotropium (IN)" ;  rdfs:subClassOf ddi:MoietyPortion .
+rxnorm:2541    a owl:Class ; rdfs:label "cimetidine (IN)" ;  rdfs:subClassOf ddi:MoietyPortion .
+
+rxnorm:198202  a owl:Class ; rdfs:label "rifampin 300 MG Oral Capsule (SCD)" ;  rdfs:subClassOf ddi:PharmaceuticalPreparation .
+rxnorm:2550719 a owl:Class ; rdfs:label "sotorasib 120 MG Oral Tablet (SCD)" ;  rdfs:subClassOf ddi:PharmaceuticalPreparation .
+rxnorm:1727479 a owl:Class ; rdfs:label "alectinib 150 MG Oral Capsule (SCD)" ; rdfs:subClassOf ddi:PharmaceuticalPreparation .
+rxnorm:197507  a owl:Class ; rdfs:label "cimetidine 400 MG Oral Tablet (SCD)" ; rdfs:subClassOf ddi:PharmaceuticalPreparation .
+rxnorm:1552009 a owl:Class ; rdfs:label "28 ACTUAT tiotropium 0.0025 MG/ACTUAT Inhalation Spray [Spiriva] (SBD)" ; rdfs:subClassOf ddi:PharmaceuticalPreparation .
+
+# Metabolite without an RxNorm code
+ex:AlectinibM4 a owl:Class ; rdfs:label "alectinib metabolite M4" ; rdfs:subClassOf ddi:MoietyPortion .
+
+# Units (UO) and roles used by the patient graph (as in the SULO paper, Fig. 7)
+obo:UO_0000022 a owl:Class ; rdfs:label "milligram" ; rdfs:subClassOf sulo:Unit .
+obo:UO_0000023 a owl:Class ; rdfs:label "microgram" ; rdfs:subClassOf sulo:Unit .
+obo:UO_0000186 a owl:Class ; rdfs:label "dimensionless unit" ; rdfs:subClassOf sulo:Unit .
+obo:OMRSE_00000011 a owl:Class ; rdfs:label "patient role" ; rdfs:subClassOf sulo:Role .

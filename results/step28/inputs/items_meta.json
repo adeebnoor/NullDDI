@@ -1,0 +1,24 @@
+{
+ "script_version": "1.2-four-way",
+ "models": [
+  "claude-sonnet-5-5",
+  "openai/gpt-6.2-sol",
+  "google/gemini-4-carbon"
+ ],
+ "source_items_sha256": "e16df32d527bfee7d57ff5f6fa6cf215a8a0e5d79b2320206a82e062184cc119",
+ "items_sha256": "75a0881255e85efaca3771720ac73ef9237818ae4ba7b0b2b547b3711862769c",
+ "items": {
+  "DOC|sentence": 882,
+  "DOC|structured": 882,
+  "REV|none": 760,
+  "REV|sentence": 760,
+  "REV|structured": 760,
+  "COND|sentence": 150,
+  "COND|structured": 150,
+  "COND|none": 150
+ },
+ "n_items": 4494,
+ "prompt_sha256": "04e76889d15894c778c37f142a4dae8d1bf8948b89e8012dd42b7187ef9e4a8e",
+ "openrouter_prompt_sha256": "13a2402cba8cdbe1120051f263a41041c34c9a2587a69d0f39b5ef17ed15bd45",
+ "system_prompt": "You are a drug-interaction checker. Answer about PHARMACOKINETICS and ONE direction only: whether co-administration of the PERPETRATOR drug changes the systemic exposure (plasma concentrations, AUC or Cmax) of the VICTIM drug to a clinically significant extent. Ignore pharmacodynamic interactions (additive or opposing effects, shared toxicities). Do not consider the opposite direction, that is, any effect of the victim on the perpetrator. Choose exactly one answer:\n- interaction: a clinically significant change in the victim's exposure caused by the perpetrator is expected or documented.\n- no_clinically_significant_interaction: evidence indicates no clinically significant change in the victim's exposure.\n- no_interaction_only_under_stated_conditions: evidence indicates no clinically significant change only under particular conditions (a specific dose or regimen, product, route or population), not in general.\n- insufficient_evidence: you do not know of evidence either way.\nIf EVIDENCE is provided, judge whether it applies to the question as asked. Evidence about one direction says nothing about the other direction unless it says so."
+}

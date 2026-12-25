@@ -1,0 +1,20 @@
+--- a/code/23_predictors_v1_2.py
++++ b/code/23_predictors_v1_2.py
+@@ -133,6 +133,8 @@
+     universe = sorted(set(dd_drugs) | {d for k in P_all for d in k})
+     deg = Counter(d for k in pos for d in k)
+     deg_drugs = sorted(set(dd_drugs)); w = np.array([deg[d] for d in deg_drugs], float); w /= w.sum()
++    # Stable input order for sampling. The original set iteration varied across processes.
++    N_doc, N_doc2, N_listed, N_cond = map(sorted, (N_doc, N_doc2, N_listed, N_cond))
+     doc_drugs = [d for k in N_doc for d in k]
+     docs = sorted(N_doc)
+ 
+@@ -177,7 +179,7 @@
+                 k = tuple(sorted((u, v)))
+                 if k not in excl and k not in banned:
+                     s.add(k)
+-            return list(s)
++            return sorted(s)
+         uni = lambda: tuple(rng.sample(universe, 2))
+         Rte = rand_pairs(len(Pte), set(), uni); Rtr = rand_pairs(len(Ptr), set(Rte), uni)
+         n_ctrl = 5 * len(N_doc)

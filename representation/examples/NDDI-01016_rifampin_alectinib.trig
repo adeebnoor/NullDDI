@@ -1,0 +1,88 @@
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix np:     <http://www.nanopub.org/nschema#> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix pav:    <http://purl.org/pav/> .
+@prefix orcid:  <https://orcid.org/> .
+@prefix sulo:   <https://w3id.org/sulo/> .
+@prefix pro:    <https://w3id.org/ontostart/pro/> .
+@prefix ddi:    <https://w3id.org/ontostart/ddi/> .
+@prefix rxnorm: <http://purl.bioontology.org/ontology/RXNORM/> .
+@prefix ex:     <https://w3id.org/nullddi/example/> .
+@prefix nullddi: <https://w3id.org/nullddi/> .
+
+@prefix this: <https://w3id.org/nullddi/np/NDDI-01016> .
+@prefix sub:  <https://w3id.org/nullddi/np/NDDI-01016#> .
+
+sub:Head {
+  this: a np:Nanopublication ;
+    np:hasAssertion sub:assertion ;
+    np:hasProvenance sub:provenance ;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  sub:study a ddi:DDIStudy ;
+    sulo:hasPart sub:rifampinAdministration , sub:alectinibAdministration , sub:measurement ;
+    sulo:hasParticipant sub:precipitantRole , sub:objectDrugRole .
+
+  sub:precipitantRole a ddi:PrecipitantRole ; sulo:isFeatureOf sub:rifampinPreparation .
+  sub:objectDrugRole  a ddi:ObjectDrugRole  ; sulo:isFeatureOf sub:alectinibPreparation .
+
+  sub:rifampinPreparation a ddi:PharmaceuticalPreparation ; sulo:hasPart sub:rifampinIngredient .
+  sub:rifampinIngredient  a rxnorm:9384 ; sulo:hasFeature sub:rifampinActiveIngredientRole .
+  sub:rifampinActiveIngredientRole a ddi:ActiveIngredientRole .
+  sub:alectinibPreparation a ddi:PharmaceuticalPreparation ; sulo:hasPart sub:alectinibIngredient .
+  sub:alectinibIngredient  a rxnorm:1727455 ; sulo:hasFeature sub:alectinibActiveIngredientRole .
+  sub:alectinibActiveIngredientRole a ddi:ActiveIngredientRole .
+
+  # regimen not stated in the sentence: no dose count, route or product recorded
+  sub:rifampinAdministration a ddi:DrugAdministration ;
+    sulo:hasParticipant sub:rifampinConsumedRole .
+  sub:rifampinConsumedRole a pro:ConsumedRole ; sulo:isFeatureOf sub:rifampinPreparation .
+  sub:alectinibAdministration a ddi:DrugAdministration ;
+    sulo:hasParticipant sub:alectinibConsumedRole .
+  sub:alectinibConsumedRole a pro:ConsumedRole ; sulo:isFeatureOf sub:alectinibPreparation .
+
+  # the analyte is a COMBINED portion: alectinib plus its active metabolite M4
+  sub:measurement a ddi:ExposureMeasurement ;
+    sulo:hasParticipant sub:analyteRole , sub:ratioOutputRole .
+  sub:analyteRole a ddi:AnalyteRole ; sulo:isFeatureOf sub:combinedAnalyte .
+  sub:combinedAnalyte a ddi:SubstancePortion ;
+    sulo:hasPart sub:alectinibInPlasma , sub:m4InPlasma ;
+    sulo:hasFeature sub:combinedExposure .
+  sub:alectinibInPlasma a ddi:MoietyPortion , rxnorm:1727455 .
+  sub:m4InPlasma a ddi:MoietyPortion , ex:AlectinibM4 ; sulo:hasFeature sub:m4Activity .
+  sub:m4Activity a ddi:PharmacologicalActivity .
+  sub:combinedExposure a ddi:SystemicExposure .
+  sub:ratioOutputRole a pro:OutputRole ; sulo:isFeatureOf sub:exposureRatio .
+  sub:exposureRatio a ddi:ExposureRatio ; sulo:refersTo sub:combinedExposure .
+
+  sub:assessment a ddi:ClinicalRelevanceAssessment ;
+    sulo:hasParticipant sub:fdaAgentRole , sub:judgementOutputRole .
+  sub:fdaAgentRole a pro:AgentRole ; sulo:isFeatureOf nullddi:FDA .
+  nullddi:FDA a ddi:RegulatoryAgency .
+  sub:judgementOutputRole a pro:OutputRole ; sulo:isFeatureOf sub:judgement .
+  sub:judgement a ddi:NoClinicallyMeaningfulChange ; sulo:refersTo sub:exposureRatio .
+}
+
+sub:provenance {
+  sub:assertion prov:wasDerivedFrom sub:sentence ;
+    prov:wasGeneratedBy nullddi:extraction-v1.0 .
+  sub:sentence a ddi:LabelText ;
+    sulo:hasValue "No clinically meaningful effect on the combined exposure of alectinib plus M4 was observed in clinical studies following co-administration of ALECENSA with a strong CYP3A inhibitor (posaconazole), a strong CYP3A inducer (rifampin), or an acid-reducing agent (esomeprazole)." ;
+    sulo:isPartOf sub:labelSection .
+  sub:labelSection a ddi:LabelText ; dct:title "12.3 Pharmacokinetics" ; sulo:isPartOf sub:label .
+  sub:label a ddi:LabelText ;
+    dct:identifier "42c49deb-713b-427a-9670-08af08adcffb" ; pav:version "29" ;
+    dct:date "2026-08-21"^^xsd:date ;
+    dct:source <https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb> .
+}
+
+sub:pubinfo {
+  this: dct:created "2026-11-27"^^xsd:date ;
+    dct:creator orcid:0000-0002-8251-1853 , orcid:0000-0003-4727-9435 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    prov:wasDerivedFrom nullddi:NDDI-01016 .
+}

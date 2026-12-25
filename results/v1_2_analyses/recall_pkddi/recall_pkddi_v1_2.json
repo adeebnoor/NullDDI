@@ -1,0 +1,72 @@
+{
+ "pkddi_rows": 4277,
+ "rows_mapped": 3373,
+ "rows_unmapped": 904,
+ "reference_rows_0.80_1.25": 2264,
+ "R_text": {
+  "directional_rows": 1529,
+  "named_together": {
+   "in_scope": 1317,
+   "found_directional": 355,
+   "found_pair": 398,
+   "directional_recall_pct": 27.0,
+   "directional_ci": [
+    24.6,
+    29.4
+   ],
+   "pair_recall_pct": 30.2,
+   "pair_ci": [
+    27.8,
+    32.8
+   ]
+  },
+  "named_with_negation": {
+   "in_scope": 971,
+   "found_directional": 333,
+   "found_pair": 376,
+   "directional_recall_pct": 34.3,
+   "directional_ci": [
+    31.4,
+    37.3
+   ],
+   "pair_recall_pct": 38.7,
+   "pair_ci": [
+    35.7,
+    41.8
+   ]
+  }
+ },
+ "R_band": {
+  "directional_rows": 2255,
+  "named_together": {
+   "in_scope": 1897,
+   "found_directional": 430,
+   "found_pair": 506,
+   "directional_recall_pct": 22.7,
+   "directional_ci": [
+    20.8,
+    24.6
+   ],
+   "pair_recall_pct": 26.7,
+   "pair_ci": [
+    24.7,
+    28.7
+   ]
+  },
+  "named_with_negation": {
+   "in_scope": 1333,
+   "found_directional": 404,
+   "found_pair": 479,
+   "directional_recall_pct": 30.3,
+   "directional_ci": [
+    27.9,
+    32.8
+   ],
+   "pair_recall_pct": 35.9,
+   "pair_ci": [
+    33.4,
+    38.5
+   ]
+  }
+ }
+}

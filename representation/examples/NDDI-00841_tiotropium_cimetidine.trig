@@ -1,0 +1,131 @@
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix np:     <http://www.nanopub.org/nschema#> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix pav:    <http://purl.org/pav/> .
+@prefix orcid:  <https://orcid.org/> .
+@prefix sulo:   <https://w3id.org/sulo/> .
+@prefix pro:    <https://w3id.org/ontostart/pro/> .
+@prefix ddi:    <https://w3id.org/ontostart/ddi/> .
+@prefix rxnorm: <http://purl.bioontology.org/ontology/RXNORM/> .
+@prefix obo:    <http://purl.obolibrary.org/obo/> .
+@prefix nullddi: <https://w3id.org/nullddi/> .
+
+# Nanopublication 1: what the section 7 sentence states. It is symmetric:
+# it names no measured drug, so the study gets NO precipitant/object roles.
+# (Release v1.0 assigned tiotropium -> cimetidine, which the label contradicts.)
+@prefix this: <https://w3id.org/nullddi/np/NDDI-00841> .
+@prefix sub:  <https://w3id.org/nullddi/np/NDDI-00841#> .
+
+sub:Head {
+  this: a np:Nanopublication ;
+    np:hasAssertion sub:assertion ;
+    np:hasProvenance sub:provenance ;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  sub:study a ddi:DDIStudy ;
+    sulo:hasPart sub:tiotropiumAdministration , sub:cimetidineAdministration .
+
+  sub:tiotropiumPreparation a ddi:PharmaceuticalPreparation ; sulo:hasPart sub:tiotropiumIngredient .
+  sub:tiotropiumIngredient  a rxnorm:69120 ; sulo:hasFeature sub:tiotropiumActiveIngredientRole .
+  sub:tiotropiumActiveIngredientRole a ddi:ActiveIngredientRole .
+  sub:cimetidinePreparation a ddi:PharmaceuticalPreparation ; sulo:hasPart sub:cimetidineIngredient .
+  sub:cimetidineIngredient  a rxnorm:2541 ; sulo:hasFeature sub:cimetidineActiveIngredientRole .
+  sub:cimetidineActiveIngredientRole a ddi:ActiveIngredientRole .
+
+  sub:tiotropiumAdministration a ddi:DrugAdministration ;
+    sulo:hasParticipant sub:tiotropiumConsumedRole .
+  sub:tiotropiumConsumedRole a pro:ConsumedRole ; sulo:isFeatureOf sub:tiotropiumPreparation .
+  sub:cimetidineAdministration a ddi:DrugAdministration ;
+    sulo:hasParticipant sub:cimetidineConsumedRole .
+  sub:cimetidineConsumedRole a pro:ConsumedRole ; sulo:isFeatureOf sub:cimetidinePreparation .
+
+  # pair-level judgement about the study as a whole
+  sub:assessment a ddi:ClinicalRelevanceAssessment ;
+    sulo:hasParticipant sub:fdaAgentRole , sub:judgementOutputRole .
+  sub:fdaAgentRole a pro:AgentRole ; sulo:isFeatureOf nullddi:FDA .
+  nullddi:FDA a ddi:RegulatoryAgency .
+  sub:judgementOutputRole a pro:OutputRole ; sulo:isFeatureOf sub:judgement .
+  sub:judgement a ddi:NoClinicallyMeaningfulChange ; sulo:refersTo sub:study .
+}
+
+sub:provenance {
+  sub:assertion prov:wasDerivedFrom sub:sentence ;
+    prov:wasGeneratedBy nullddi:extraction-v1.0 .
+  sub:sentence a ddi:LabelText ;
+    sulo:hasValue "No clinically significant interaction occurred between tiotropium and cimetidine or ranitidine [ see Clinical Pharmacology (12.3) ]." ;
+    sulo:isPartOf sub:labelSection .
+  sub:labelSection a ddi:LabelText ; dct:title "7.3 Cimetidine, Ranitidine" ; sulo:isPartOf sub:label .
+  sub:label a ddi:LabelText ;
+    dct:identifier "910fae46-5eaf-427f-b137-e4e775b065c7" ; pav:version "3832" ;
+    dct:source <https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=910fae46-5eaf-427f-b137-e4e775b065c7> .
+}
+
+sub:pubinfo {
+  this: dct:created "2026-11-27"^^xsd:date ;
+    dct:creator orcid:0000-0002-8251-1853 , orcid:0000-0003-4727-9435 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    prov:wasDerivedFrom nullddi:NDDI-00841 .
+}
+
+# Nanopublication 2: an annotation that adds direction and regimen to the study described by the cross-reference,
+# from section 12.3 of the label (flagged by pharmacist reviewer A, checked against the label).
+# Source reconciliation, 2026-12-21. Both sections use SPL 327c6a1c-c62d-40b0-b591-5e5c7b79d44c.
+@prefix this2: <https://w3id.org/nullddi/np/NDDI-00841-direction> .
+@prefix sub2:  <https://w3id.org/nullddi/np/NDDI-00841-direction#> .
+
+sub2:Head {
+  this2: a np:Nanopublication ;
+    np:hasAssertion sub2:assertion ;
+    np:hasProvenance sub2:provenance ;
+    np:hasPublicationInfo sub2:pubinfo .
+}
+
+sub2:assertion {
+  sub:study sulo:hasParticipant sub2:precipitantRole , sub2:objectDrugRole ;
+    sulo:hasPart sub2:measurement .
+  sub2:precipitantRole a ddi:PrecipitantRole ; sulo:isFeatureOf sub:cimetidinePreparation .
+  sub2:objectDrugRole  a ddi:ObjectDrugRole  ; sulo:isFeatureOf sub:tiotropiumPreparation .
+
+  # "tiotropium (14.4 mcg intravenous infusion over 15 minutes) and cimetidine 400 mg three times daily"
+  sub:tiotropiumAdministration sulo:hasFeature sub2:tiotropiumRoute , sub2:tiotropiumDose .
+  sub2:tiotropiumRoute a ddi:IntravenousRoute .
+  sub2:tiotropiumDose a ddi:Dose ; sulo:hasValue 14.4 ; sulo:hasPart sub2:microgram .
+  sub2:microgram a obo:UO_0000023 .
+  sub:cimetidineAdministration sulo:hasFeature sub2:cimetidineDose , sub2:cimetidineDosesPerDay .
+  sub2:cimetidineDose a ddi:Dose ; sulo:hasValue 400 ; sulo:hasPart sub2:milligram .
+  sub2:milligram a obo:UO_0000022 .
+  sub2:cimetidineDosesPerDay a ddi:DosesPerDay ; sulo:hasValue 3 .
+
+  # "a 20% increase in the AUC0-4h ... of tiotropium"
+  sub2:measurement a ddi:ExposureMeasurement ;
+    sulo:hasParticipant sub2:analyteRole , sub2:ratioOutputRole .
+  sub2:analyteRole a ddi:AnalyteRole ; sulo:isFeatureOf sub2:analyte .
+  sub2:analyte a ddi:MoietyPortion , rxnorm:69120 ; sulo:hasFeature sub2:exposure .
+  sub2:exposure a ddi:SystemicExposure .
+  sub2:ratioOutputRole a pro:OutputRole ; sulo:isFeatureOf sub2:aucRatio .
+  sub2:aucRatio a ddi:AUCRatio ; sulo:hasValue 1.20 ; sulo:refersTo sub2:exposure ; sulo:hasPart sub2:ratioUnit .
+  sub2:ratioUnit a obo:UO_0000186 .
+}
+
+sub2:provenance {
+  sub2:assertion prov:wasDerivedFrom sub2:sentence ;
+    prov:wasGeneratedBy nullddi:label-check-2026-12-21 .
+  sub2:sentence a ddi:LabelText ;
+    sulo:hasValue "An interaction study with tiotropium (14.4 mcg intravenous infusion over 15 minutes) and cimetidine 400 mg three times daily or ranitidine 300 mg once daily was conducted. Concomitant administration of cimetidine with tiotropium resulted in a 20% increase in the AUC0-4h, a 28% decrease in the renal clearance of tiotropium and no significant change in the Cmax and amount excreted in urine over 96 hours." ;
+    sulo:isPartOf sub2:labelSection .
+  sub2:labelSection a ddi:LabelText ; dct:title "12.3 Pharmacokinetics" ; sulo:isPartOf sub2:label .
+  sub2:label a ddi:LabelText ;
+    dct:identifier "910fae46-5eaf-427f-b137-e4e775b065c7" ; pav:version "3832" ;
+    dct:source <https://dailymed.nlm.nih.gov/dailymed/downloadzipfile.cfm?setId=910fae46-5eaf-427f-b137-e4e775b065c7> .
+}
+
+sub2:pubinfo {
+  this2: dct:created "2026-11-27"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
+    dct:creator orcid:0000-0003-4727-9435 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> .
+}
