@@ -1,5 +1,7 @@
 # NullDDI — documented drug non-interactions as structured claims
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25629323.svg)](https://doi.org/10.5281/zenodo.25629323)
+
 This repository holds the paper, data and code for
 
 > A. Noor, M. Dumontier. **The missing negative: documented drug non-interactions are structured claims, and resources and algorithms flatten them.** Manuscript prepared for *PNAS* (v1.1, November 2026; not yet peer reviewed).
