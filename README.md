@@ -4,9 +4,9 @@
 
 This repository holds the paper, data and code for
 
-> A. Noor, M. Dumontier. **The missing negative: documented drug non-interactions are structured claims, and resources and algorithms flatten them.** Manuscript prepared for *PNAS* (v1.1, November 2026; not yet peer reviewed).
+> A. Noor, M. Dumontier. **Documented drug non-interactions are directional and conditional claims that resources and models flatten.** Manuscript prepared for *PNAS* (Draft 7.1, December 2026; not yet peer reviewed).
 >
-> **Status:** v1.1 is a working draft under revision with co-author input; v1.2 is in preparation. It has not yet been approved for submission by all authors.
+> **Status:** Release v1.2.0 is deposited in Zenodo. The manuscript is a working draft under co-author review and has not yet been approved for submission by all authors.
 
 Drug-interaction resources record only interactions. NullDDI assembles the non-interactions that US drug labels actually document, extracted from 264,800 openFDA labels by two independent extractors and traced to their sentences:
 
@@ -19,10 +19,13 @@ Drug-interaction resources record only interactions. NullDDI assembles the non-i
 | Folder | What is in it |
 |---|---|
 | [`manuscript/`](manuscript/) | Manuscript and SI Appendix (PDF and Word), with the Markdown sources in `manuscript/source/` |
-| [`figures/`](figures/) | Figures 1–4 (PDF and PNG) |
+| [`figures/`](figures/) | Figures 1–5 (PNG; Figures 2 and 4 also as PDF) |
 | [`data/NullDDI_v1.0/`](data/NullDDI_v1.0/) | The NullDDI v1.0 data release: statements, pairs, evidence sentences, accepted units, data dictionary, checksums (CC BY 4.0) |
+| [`representation/`](representation/) | The representation module, three worked TriG examples, patient graph, queries and checks |
+| [`results/`](results/) | Aggregate analysis results |
+| [`reproducibility/`](reproducibility/) | Replay instructions and ordered reanalysis |
 | [`code/`](code/) | The full pipeline that builds the release and reproduces every analysis in the paper (MIT) |
-| [`VERIFICATION_REPORT.md`](VERIFICATION_REPORT.md) | Every number in the manuscript checked against the run outputs; reference and format checks |
+| [`VERIFICATION_REPORT.md`](VERIFICATION_REPORT.md) | Numbers in manuscript v1.1 (November 2026) checked against the run outputs; reference and format checks |
 
 Start with [`data/NullDDI_v1.0/README.md`](data/NullDDI_v1.0/README.md) to use the data, and [`code/README.md`](code/README.md) to rerun the pipeline.
 
